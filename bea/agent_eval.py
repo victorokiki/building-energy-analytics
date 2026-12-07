@@ -64,7 +64,16 @@ def main() -> None:
     rows = []
     for i, (q, sql, kind) in enumerate(CASES, 1):
         expected = con.execute(sql).fetchone()[0]
-        a = Analyst(anthropic.Anthropic(), con, out=out / f"q{i}").ask(q)
+        try:
+            a = Analyst(anthropic.Anthropic(), con, out=out / f"q{i}").ask(q)
+        except anthropic.AuthenticationError:
+            raise SystemExit("No valid credentials. Run `ant auth login`, or set ANTHROPIC_API_KEY.")
+        except anthropic.BadRequestError as e:
+            raise SystemExit(f"The API refused the request: {e.message}")
+        except anthropic.APIStatusError as e:
+            raise SystemExit(f"API error {e.status_code}: {e.message}")
+        except anthropic.APIConnectionError:
+            raise SystemExit("Could not reach the API; check the connection.")
         ok = a.stop == "end_turn" and passes(a.text, expected, kind)
         rows.append({"question": q, "expected": expected, "passed": ok, "stop": a.stop, "tool_calls": len(a.steps),
                      "input_tokens": a.usage["input_tokens"], "output_tokens": a.usage["output_tokens"]})

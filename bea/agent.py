@@ -343,6 +343,8 @@ def main() -> None:
         a = analyst.ask(args.question)
     except anthropic.AuthenticationError:
         raise SystemExit("No valid credentials. Run `ant auth login`, or set ANTHROPIC_API_KEY.")
+    except anthropic.BadRequestError as e:
+        raise SystemExit(f"The API refused the request: {e.message}")
     except anthropic.RateLimitError:
         raise SystemExit("Rate limited after retries; try again shortly.")
     except anthropic.APIStatusError as e:
