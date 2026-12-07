@@ -1,0 +1,329 @@
+{
+  "quality": {
+    "chilledwater": {
+      "ok": {
+        "readings": 6428800,
+        "share": 0.6602
+      },
+      "site_unit": {
+        "readings": 1508698,
+        "share": 0.1549
+      },
+      "zero_run": {
+        "readings": 1088904,
+        "share": 0.1118
+      },
+      "missing": {
+        "readings": 676512,
+        "share": 0.0695
+      },
+      "stuck": {
+        "readings": 32977,
+        "share": 0.0034
+      },
+      "spike": {
+        "readings": 1005,
+        "share": 0.0001
+      },
+      "daily": {
+        "readings": 24,
+        "share": 0.0
+      }
+    },
+    "electricity": {
+      "ok": {
+        "readings": 23285849,
+        "share": 0.8411
+      },
+      "missing": {
+        "readings": 1312095,
+        "share": 0.0474
+      },
+      "zero": {
+        "readings": 1159758,
+        "share": 0.0419
+      },
+      "daily": {
+        "readings": 1146360,
+        "share": 0.0414
+      },
+      "stuck": {
+        "readings": 779687,
+        "share": 0.0282
+      },
+      "spike": {
+        "readings": 683,
+        "share": 0.0
+      }
+    }
+  },
+  "sites_quarantined": [
+    [
+      "chilledwater",
+      "Eagle",
+      86,
+      24818.0
+    ]
+  ],
+  "site_check": [
+    [
+      "chilledwater",
+      "Bobcat",
+      20,
+      2.0
+    ],
+    [
+      "chilledwater",
+      "Bull",
+      95,
+      91.9
+    ],
+    [
+      "chilledwater",
+      "Cockatoo",
+      68,
+      13.2
+    ],
+    [
+      "chilledwater",
+      "Crow",
+      5,
+      17.8
+    ],
+    [
+      "chilledwater",
+      "Eagle",
+      86,
+      24818.0
+    ],
+    [
+      "chilledwater",
+      "Fox",
+      101,
+      86.0
+    ],
+    [
+      "chilledwater",
+      "Hog",
+      86,
+      20.6
+    ],
+    [
+      "chilledwater",
+      "Moose",
+      15,
+      6.6
+    ],
+    [
+      "chilledwater",
+      "Panther",
+      25,
+      80.3
+    ],
+    [
+      "chilledwater",
+      "Peacock",
+      26,
+      59.8
+    ],
+    [
+      "chilledwater",
+      "Swan",
+      20,
+      30.9
+    ],
+    [
+      "electricity",
+      "Bear",
+      92,
+      10.1
+    ],
+    [
+      "electricity",
+      "Bobcat",
+      35,
+      10.2
+    ],
+    [
+      "electricity",
+      "Bull",
+      123,
+      10.5
+    ],
+    [
+      "electricity",
+      "Cockatoo",
+      117,
+      11.3
+    ],
+    [
+      "electricity",
+      "Crow",
+      5,
+      21.8
+    ],
+    [
+      "electricity",
+      "Eagle",
+      104,
+      17.4
+    ],
+    [
+      "electricity",
+      "Fox",
+      137,
+      13.6
+    ],
+    [
+      "electricity",
+      "Gator",
+      66,
+      9.2
+    ],
+    [
+      "electricity",
+      "Hog",
+      149,
+      12.2
+    ],
+    [
+      "electricity",
+      "Lamb",
+      146,
+      3.2
+    ],
+    [
+      "electricity",
+      "Moose",
+      13,
+      15.5
+    ],
+    [
+      "electricity",
+      "Mouse",
+      7,
+      18.9
+    ],
+    [
+      "electricity",
+      "Panther",
+      105,
+      17.3
+    ],
+    [
+      "electricity",
+      "Peacock",
+      45,
+      11.8
+    ],
+    [
+      "electricity",
+      "Rat",
+      304,
+      15.8
+    ],
+    [
+      "electricity",
+      "Robin",
+      52,
+      17.3
+    ],
+    [
+      "electricity",
+      "Shrew",
+      9,
+      13.3
+    ],
+    [
+      "electricity",
+      "Swan",
+      19,
+      12.4
+    ],
+    [
+      "electricity",
+      "Wolf",
+      36,
+      9.9
+    ]
+  ],
+  "eui_2017": {
+    "buildings": 1192,
+    "median_kwh_m2": 123.7,
+    "by_use": {
+      "Parking": {
+        "buildings": 22,
+        "median_kwh_m2": 14.4
+      },
+      "Lodging/residential": {
+        "buildings": 133,
+        "median_kwh_m2": 86.7
+      },
+      "Office": {
+        "buildings": 242,
+        "median_kwh_m2": 124.8
+      },
+      "Education": {
+        "buildings": 453,
+        "median_kwh_m2": 128.5
+      },
+      "Other": {
+        "buildings": 12,
+        "median_kwh_m2": 130.4
+      },
+      "Warehouse/storage": {
+        "buildings": 10,
+        "median_kwh_m2": 130.8
+      },
+      "Public services": {
+        "buildings": 117,
+        "median_kwh_m2": 137.6
+      },
+      "Entertainment/public assembly": {
+        "buildings": 127,
+        "median_kwh_m2": 138.1
+      },
+      "Retail": {
+        "buildings": 11,
+        "median_kwh_m2": 147.0
+      },
+      "Healthcare": {
+        "buildings": 19,
+        "median_kwh_m2": 171.2
+      }
+    }
+  },
+  "baseload_2017": {
+    "buildings": 695,
+    "median_ratio": 0.64,
+    "share_above_0_7": 0.404
+  },
+  "chilled_water_2017": {
+    "buildings": 343,
+    "r2_at_least_0_75": 246,
+    "median_balance_c": 12.5,
+    "median_slope_wh_m2_k": 153.4
+  },
+  "forecast_2017": {
+    "buildings": 1085,
+    "test_hours": 9345323,
+    "baseline_median_cvrmse": 0.236,
+    "baseline_median_abs_nmbe": 0.053,
+    "baseline_meets_g14": 617,
+    "model_median_cvrmse": 0.21,
+    "model_median_abs_nmbe": 0.051,
+    "model_meets_g14": 689,
+    "whole_set_cvrmse": {
+      "baseline": 0.485,
+      "model": 0.406
+    }
+  },
+  "excess_2017": {
+    "buildings": 279,
+    "runs": 747,
+    "excess_mwh": 18959.8,
+    "runs_90_days_or_more": 16,
+    "excess_mwh_in_runs_under_90_days": 10586.9
+  },
+  "runtime_s": 177
+}
