@@ -1,0 +1,148 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "eb8dfb0af993035d8dc0",
+  "position": {
+    "x": 900,
+    "y": 250,
+    "z": 6000,
+    "height": 790,
+    "width": 980,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "buildings"
+                    }
+                  },
+                  "Property": "building_id"
+                }
+              },
+              "queryRef": "buildings.building_id",
+              "nativeQueryRef": "building_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "buildings"
+                    }
+                  },
+                  "Property": "primary_use"
+                }
+              },
+              "queryRef": "buildings.primary_use",
+              "nativeQueryRef": "primary_use"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "buildings"
+                    }
+                  },
+                  "Property": "electricity_eui_2017"
+                }
+              },
+              "queryRef": "buildings.electricity_eui_2017",
+              "nativeQueryRef": "electricity_eui_2017"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "buildings"
+                    }
+                  },
+                  "Property": "night_to_midday_ratio"
+                }
+              },
+              "queryRef": "buildings.night_to_midday_ratio",
+              "nativeQueryRef": "night_to_midday_ratio"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "buildings"
+                    }
+                  },
+                  "Property": "model_cvrmse"
+                }
+              },
+              "queryRef": "buildings.model_cvrmse",
+              "nativeQueryRef": "model_cvrmse"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "buildings"
+                    }
+                  },
+                  "Property": "meets_guideline_14"
+                }
+              },
+              "queryRef": "buildings.meets_guideline_14",
+              "nativeQueryRef": "meets_guideline_14"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "buildings"
+                  }
+                },
+                "Property": "electricity_eui_2017"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Each building'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "3ed92c7ee5f698319ce0",
+  "position": {
+    "x": 40,
+    "y": 85,
+    "z": 1000,
+    "height": 45,
+    "width": 1840,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Building Data Genome 2, real hourly meter data. Only readings that passed the quality checks are summed. Electricity intensity uses buildings with at least 90% good hours in 2017, and is shown only for groups of 10 or more buildings.",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

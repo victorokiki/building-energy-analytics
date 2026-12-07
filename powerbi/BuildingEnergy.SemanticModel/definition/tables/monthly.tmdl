@@ -1,0 +1,64 @@
+table monthly
+	lineageTag: 70863888-1f3b-ac9d-9c8c-742c79502811
+
+	measure 'Electricity MWh' = DIVIDE(CALCULATE(SUM(monthly[kwh_ok]), monthly[meter] = "electricity"), 1000)
+		formatString: #,0
+		lineageTag: c90e931e-ddf3-b30a-b855-79fb6a9987ed
+
+	measure 'Chilled water MWh' = DIVIDE(CALCULATE(SUM(monthly[kwh_ok]), monthly[meter] = "chilledwater"), 1000)
+		formatString: #,0
+		lineageTag: e18ea35a-7ef7-c99d-c693-d8f46edcd953
+
+	column building_id
+		dataType: string
+		lineageTag: 16c9a126-2b10-f38e-8cd0-9567b2ccdfcb
+		summarizeBy: none
+		sourceColumn: building_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column meter
+		dataType: string
+		lineageTag: 20433bc6-a8cc-9043-9485-cbc1020537ee
+		summarizeBy: none
+		sourceColumn: meter
+
+		annotation SummarizationSetBy = Automatic
+
+	column month
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 1dec4848-d119-a7d3-7aaf-1fbb1766d27e
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+	column kwh_ok
+		dataType: double
+		formatString: #,0
+		lineageTag: d79b91b0-ad96-a077-5a07-8aacdaec9519
+		summarizeBy: sum
+		sourceColumn: kwh_ok
+
+		annotation SummarizationSetBy = Automatic
+
+	column hours_ok
+		dataType: int64
+		lineageTag: 18981c21-9056-c948-604f-05edad2bff6e
+		summarizeBy: sum
+		sourceColumn: hours_ok
+
+		annotation SummarizationSetBy = Automatic
+
+	partition monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\monthly.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"building_id", type text}, {"meter", type text}, {"month", type date}, {"kwh_ok", type number}, {"hours_ok", Int64.Type}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

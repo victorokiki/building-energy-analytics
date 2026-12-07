@@ -1,0 +1,38 @@
+table sites
+	lineageTag: d27edbd1-8c3b-df9c-e1d0-13c6626ba26c
+
+	column site_id
+		dataType: string
+		lineageTag: 97e283cf-d9ed-a206-4e09-06096839538e
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column timezone
+		dataType: string
+		lineageTag: cd86bce3-dd1f-23eb-722b-222332cbd4ce
+		summarizeBy: none
+		sourceColumn: timezone
+
+		annotation SummarizationSetBy = Automatic
+
+	column buildings
+		dataType: int64
+		lineageTag: 4911b63d-22a5-26a3-6531-2373a39c19aa
+		summarizeBy: sum
+		sourceColumn: buildings
+
+		annotation SummarizationSetBy = Automatic
+
+	partition sites = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\sites.csv"),[Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"site_id", type text}, {"timezone", type text}, {"buildings", Int64.Type}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

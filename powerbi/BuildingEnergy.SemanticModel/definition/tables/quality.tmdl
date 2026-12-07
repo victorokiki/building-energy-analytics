@@ -1,0 +1,54 @@
+table quality
+	lineageTag: d66636b2-53cb-346d-bb62-40e30def3618
+
+	measure 'Total readings' = SUM(quality[readings])
+		formatString: #,0
+		lineageTag: b4751c29-aa93-deb3-7ea1-962ad719acc3
+
+	measure 'Good electricity readings' = DIVIDE(CALCULATE(SUM(quality[readings]), quality[meter] = "electricity", quality[quality] = "ok"), CALCULATE(SUM(quality[readings]), quality[meter] = "electricity"))
+		formatString: 0.0%
+		lineageTag: 56180903-e2e9-5706-de04-7fb720da6743
+
+	column meter
+		dataType: string
+		lineageTag: 1d533719-c15f-b8c8-566b-7f830e0396c3
+		summarizeBy: none
+		sourceColumn: meter
+
+		annotation SummarizationSetBy = Automatic
+
+	column site_id
+		dataType: string
+		lineageTag: 8611d067-ab19-a361-e6ed-5530a88febfc
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column quality
+		dataType: string
+		lineageTag: aae1dfab-624c-2f21-9076-4b2f2948d523
+		summarizeBy: none
+		sourceColumn: quality
+
+		annotation SummarizationSetBy = Automatic
+
+	column readings
+		dataType: int64
+		lineageTag: 12a20cc4-198f-22f8-f3ee-1ef9dd5e12da
+		summarizeBy: sum
+		sourceColumn: readings
+
+		annotation SummarizationSetBy = Automatic
+
+	partition quality = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\quality.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"meter", type text}, {"site_id", type text}, {"quality", type text}, {"readings", Int64.Type}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

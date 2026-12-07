@@ -1,0 +1,189 @@
+table buildings
+	lineageTag: a1b0311b-ca82-400b-4a60-354551734dce
+
+	measure 'Buildings' = DISTINCTCOUNT(buildings[building_id])
+		formatString: #,0
+		lineageTag: 7c96f8a5-be45-02cc-36d4-75f20bd271e0
+
+	measure 'Median electricity intensity' = IF(COUNT(buildings[electricity_eui_2017]) >= 10, MEDIAN(buildings[electricity_eui_2017]))
+		formatString: #,0
+		lineageTag: 95c1fde0-f800-f444-72ea-4d5971eb32b3
+
+	measure 'Electricity intensity' = MEDIAN(buildings[electricity_eui_2017])
+		formatString: #,0
+		lineageTag: 41227417-5c9a-b122-c2e1-afe5470dc5b3
+
+	measure 'Intensity where night use is known' = IF(COUNT(buildings[night_to_midday_ratio]) > 0, MEDIAN(buildings[electricity_eui_2017]))
+		formatString: #,0
+		lineageTag: 45cfd390-cd0e-9283-c98e-18a8e675e8c2
+
+	measure 'Median night to midday' = MEDIAN(buildings[night_to_midday_ratio])
+		formatString: 0.00
+		lineageTag: d44751b5-4c64-cee3-fc89-6c516bc2bf8f
+
+	measure 'Median balance point' = MEDIAN(buildings[chw_balance_point_c])
+		formatString: 0.0
+		lineageTag: c8371f0f-6bca-1004-b73a-ff73c52837fa
+
+	measure 'Buildings forecast' = CALCULATE(COUNTROWS(buildings), NOT ISBLANK(buildings[model_cvrmse]))
+		formatString: #,0
+		lineageTag: 787365d9-6f65-066d-7842-c2a8841258ef
+
+	measure 'Meeting Guideline 14' = CALCULATE(COUNTROWS(buildings), buildings[meets_guideline_14] = "Yes")
+		formatString: #,0
+		lineageTag: 9b1c2dec-593f-c383-0a16-8ce3d9d4917d
+
+	measure 'Median forecast CV(RMSE)' = MEDIAN(buildings[model_cvrmse])
+		formatString: 0.0%
+		lineageTag: f187fbc8-cd20-dea3-7224-a5c92e315354
+
+	column building_id
+		dataType: string
+		lineageTag: 2ec002a9-af82-ff2e-c2d5-eca58098743a
+		summarizeBy: none
+		sourceColumn: building_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column site_id
+		dataType: string
+		lineageTag: c60803f3-a3e1-8007-62a0-77e5e7effb88
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column primary_use
+		dataType: string
+		lineageTag: e1b473ad-f824-322c-4d4c-93d6137fbd67
+		summarizeBy: none
+		sourceColumn: primary_use
+
+		annotation SummarizationSetBy = Automatic
+
+	column sqm
+		dataType: double
+		formatString: #,0
+		lineageTag: 39f57243-d634-5b0e-a6f2-c42b113e2eee
+		summarizeBy: sum
+		sourceColumn: sqm
+
+		annotation SummarizationSetBy = Automatic
+
+	column year_built
+		dataType: int64
+		lineageTag: 3b2ee3c6-1546-a4ea-ecc3-e389d57d0ee3
+		summarizeBy: none
+		sourceColumn: year_built
+
+		annotation SummarizationSetBy = Automatic
+
+	column electricity_ok_share_2017
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 047ff161-e32e-68e2-db19-cca4b97ad8fd
+		summarizeBy: none
+		sourceColumn: electricity_ok_share_2017
+
+		annotation SummarizationSetBy = Automatic
+
+	column chilledwater_ok_share_2017
+		dataType: double
+		formatString: 0.0%
+		lineageTag: a27f1507-fc50-d98d-27a6-713813f9a20d
+		summarizeBy: none
+		sourceColumn: chilledwater_ok_share_2017
+
+		annotation SummarizationSetBy = Automatic
+
+	column electricity_eui_2017
+		dataType: double
+		formatString: #,0
+		lineageTag: 2860f782-b7bd-d819-8aaf-bc8567821f9d
+		summarizeBy: none
+		sourceColumn: electricity_eui_2017
+
+		annotation SummarizationSetBy = Automatic
+
+	column night_to_midday_ratio
+		dataType: double
+		formatString: 0.00
+		lineageTag: d7817141-e9d2-9d3c-5552-ad68419fff00
+		summarizeBy: none
+		sourceColumn: night_to_midday_ratio
+
+		annotation SummarizationSetBy = Automatic
+
+	column chw_balance_point_c
+		dataType: double
+		formatString: 0.0
+		lineageTag: ab4a4e2e-f625-6807-e19c-de683d6cf54d
+		summarizeBy: none
+		sourceColumn: chw_balance_point_c
+
+		annotation SummarizationSetBy = Automatic
+
+	column chw_slope_wh_m2_k
+		dataType: double
+		formatString: #,0
+		lineageTag: 9951db52-2a51-7475-0e68-f60c9c2312d9
+		summarizeBy: none
+		sourceColumn: chw_slope_wh_m2_k
+
+		annotation SummarizationSetBy = Automatic
+
+	column chw_fit_r2
+		dataType: double
+		formatString: 0.00
+		lineageTag: 35d8e067-5f7d-f8c4-2c2f-4647dfe27cf8
+		summarizeBy: none
+		sourceColumn: chw_fit_r2
+
+		annotation SummarizationSetBy = Automatic
+
+	column baseline_cvrmse
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 94232a15-1475-62a4-2410-6b1d4291cd3a
+		summarizeBy: none
+		sourceColumn: baseline_cvrmse
+
+		annotation SummarizationSetBy = Automatic
+
+	column model_cvrmse
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 46e68111-cd0e-cc63-6854-1f9ca272b147
+		summarizeBy: none
+		sourceColumn: model_cvrmse
+
+		annotation SummarizationSetBy = Automatic
+
+	column model_nmbe
+		dataType: double
+		formatString: 0.0%
+		lineageTag: ba77eefc-fbd9-d659-091c-abc4ea955c20
+		summarizeBy: none
+		sourceColumn: model_nmbe
+
+		annotation SummarizationSetBy = Automatic
+
+	column meets_guideline_14
+		dataType: string
+		lineageTag: cced51c0-7ab3-3d45-8cdc-ad3264c3cc4d
+		summarizeBy: none
+		sourceColumn: meets_guideline_14
+
+		annotation SummarizationSetBy = Automatic
+
+	partition buildings = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\buildings.csv"),[Delimiter=",", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"building_id", type text}, {"site_id", type text}, {"primary_use", type text}, {"sqm", type number}, {"year_built", Int64.Type}, {"electricity_ok_share_2017", type number}, {"chilledwater_ok_share_2017", type number}, {"electricity_eui_2017", type number}, {"night_to_midday_ratio", type number}, {"chw_balance_point_c", type number}, {"chw_slope_wh_m2_k", type number}, {"chw_fit_r2", type number}, {"baseline_cvrmse", type number}, {"model_cvrmse", type number}, {"model_nmbe", type number}, {"meets_guideline_14", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

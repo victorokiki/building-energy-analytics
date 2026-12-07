@@ -4,7 +4,8 @@ Each reading gets one flag, the first that applies:
   missing    no value
   invalid    text that is not a number
   negative   below zero: these meters only count consumption
-  spike      more than SPIKE_X times the building's own 99th percentile
+  implausible  more than MAX_WH_M2_H per square metre of floor in one hour: no building meter delivers that
+  spike      more than SPIKE_X times the building's own 99th percentile (of its plausible readings)
   zero       an electricity reading of exactly zero: a whole building never uses nothing
   zero_run   zero for ZERO_RUN_H hours or more in a row on other meters (a chiller off for a night is normal; a day is not)
   daily      the same non-zero value for whole days from midnight (24, 48, ... hours): a daily total spread over the hours,
@@ -26,13 +27,19 @@ STUCK_H = 24
 # A site's median reading per square metre above this cannot be real (Wh per m2 per hour, assumed). Office buildings peak at
 # about 100 W/m2 of cooling load; a median above 150 for either meter means the units are wrong.
 SITE_MAX_WH_M2 = {"electricity": 150.0, "chilledwater": 150.0}
+# No reading can exceed this per square metre of floor in one hour (Wh, assumed): ten times a typical office's peak cooling
+# load, and data-centre level for electricity. Added after one building's chilled water read 194,000 Wh/m2 for most of a
+# month: sustained faults like that raise the building's own 99th percentile, so the spike test alone missed them.
+MAX_WH_M2_H = 1000.0
 USABLE_SHARE = 0.75  # a building's meter is used for a year when at least this share of its hours are ok
 
 
 def flag(con) -> None:
     con.execute(f"""
         create or replace table reading_checked as
-        with p as (select meter, building_id, quantile_cont(kwh, 0.99) p99 from fact_reading where kwh > 0 group by all),
+        with a as (select building_id, sqm from dim_building),
+        p as (select r.meter, r.building_id, quantile_cont(r.kwh, 0.99) p99 from fact_reading r join a using (building_id)
+              where r.kwh > 0 and r.kwh * 1000 / a.sqm <= {MAX_WH_M2_H} group by all),
         x as (select r.*, case when kwh is not distinct from lag(kwh) over w then 0 else 1 end chg
               from fact_reading r window w as (partition by meter, building_id order by ts)),
         y as (select *, sum(chg) over (partition by meter, building_id order by ts rows unbounded preceding) run_id from x),
@@ -42,13 +49,14 @@ def flag(con) -> None:
                case when z.raw is null then 'missing'
                     when z.kwh is null then 'invalid'
                     when z.kwh < 0 then 'negative'
+                    when z.kwh * 1000 / a.sqm > {MAX_WH_M2_H} then 'implausible'
                     when z.kwh > {SPIKE_X} * p.p99 then 'spike'
                     when z.kwh = 0 and z.meter = 'electricity' then 'zero'
                     when z.kwh = 0 and z.run_len >= {ZERO_RUN_H} then 'zero_run'
                     when z.kwh > 0 and z.run_len >= 24 and z.run_len % 24 = 0 and hour(z.run_start) = 0 then 'daily'
                     when z.kwh > 0 and z.run_len >= {STUCK_H} then 'stuck'
                     else 'ok' end quality
-        from z left join p using (meter, building_id)
+        from z left join p using (meter, building_id) left join a using (building_id)
         order by z.meter, z.building_id, z.ts""")
 
     # Sites whose meter is implausible per square metre
@@ -56,7 +64,7 @@ def flag(con) -> None:
         create or replace table site_check as
         select r.meter, b.site_id, count(distinct r.building_id) buildings, median(r.kwh / b.sqm) * 1000 median_wh_m2
         from reading_checked r join dim_building b using (building_id)
-        where r.quality = 'ok' and r.kwh > 0 group by all order by all""")
+        where r.quality in ('ok', 'implausible') and r.kwh > 0 group by all order by all""")  # a unit error makes most of a site implausible
     limits = " or ".join(f"(meter = '{m}' and median_wh_m2 > {v})" for m, v in SITE_MAX_WH_M2.items())
     bad = con.execute(f"select meter, site_id, median_wh_m2 from site_check where {limits}").fetchall()
     for meter, site, wh in bad:

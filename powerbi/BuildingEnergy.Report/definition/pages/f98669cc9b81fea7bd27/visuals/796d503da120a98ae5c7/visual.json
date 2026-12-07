@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "796d503da120a98ae5c7",
+  "position": {
+    "x": 40,
+    "y": 290,
+    "z": 4000,
+    "height": 750,
+    "width": 1840,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "scatterChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "daily_site"
+                    }
+                  },
+                  "Property": "day"
+                }
+              },
+              "queryRef": "daily_site.day",
+              "nativeQueryRef": "day"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "daily_site"
+                    }
+                  },
+                  "Property": "Mean temperature"
+                }
+              },
+              "queryRef": "daily_site.Mean temperature",
+              "nativeQueryRef": "Mean temperature"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "daily_site"
+                    }
+                  },
+                  "Property": "Chilled water MWh per day"
+                }
+              },
+              "queryRef": "daily_site.Chilled water MWh per day",
+              "nativeQueryRef": "Chilled water MWh per day"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Daily chilled water against mean outdoor temperature'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

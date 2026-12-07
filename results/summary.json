@@ -2,8 +2,8 @@
   "quality": {
     "chilledwater": {
       "ok": {
-        "readings": 6428800,
-        "share": 0.6602
+        "readings": 6388048,
+        "share": 0.6561
       },
       "site_unit": {
         "readings": 1508698,
@@ -17,13 +17,17 @@
         "readings": 676512,
         "share": 0.0695
       },
+      "implausible": {
+        "readings": 41510,
+        "share": 0.0043
+      },
       "stuck": {
         "readings": 32977,
         "share": 0.0034
       },
       "spike": {
-        "readings": 1005,
-        "share": 0.0001
+        "readings": 247,
+        "share": 0.0
       },
       "daily": {
         "readings": 24,
@@ -32,7 +36,7 @@
     },
     "electricity": {
       "ok": {
-        "readings": 23285849,
+        "readings": 23285095,
         "share": 0.8411
       },
       "missing": {
@@ -51,8 +55,12 @@
         "readings": 779687,
         "share": 0.0282
       },
+      "implausible": {
+        "readings": 806,
+        "share": 0.0
+      },
       "spike": {
-        "readings": 683,
+        "readings": 631,
         "share": 0.0
       }
     }
@@ -62,7 +70,7 @@
       "chilledwater",
       "Eagle",
       86,
-      24818.0
+      24856.8
     ]
   ],
   "site_check": [
@@ -76,7 +84,7 @@
       "chilledwater",
       "Bull",
       95,
-      91.9
+      92.0
     ],
     [
       "chilledwater",
@@ -94,7 +102,7 @@
       "chilledwater",
       "Eagle",
       86,
-      24818.0
+      24856.8
     ],
     [
       "chilledwater",
@@ -300,30 +308,30 @@
   },
   "chilled_water_2017": {
     "buildings": 343,
-    "r2_at_least_0_75": 246,
+    "r2_at_least_0_75": 245,
     "median_balance_c": 12.5,
     "median_slope_wh_m2_k": 153.4
   },
   "forecast_2017": {
     "buildings": 1085,
-    "test_hours": 9345323,
+    "test_hours": 9344974,
     "baseline_median_cvrmse": 0.236,
     "baseline_median_abs_nmbe": 0.053,
     "baseline_meets_g14": 617,
-    "model_median_cvrmse": 0.21,
+    "model_median_cvrmse": 0.208,
     "model_median_abs_nmbe": 0.051,
-    "model_meets_g14": 689,
+    "model_meets_g14": 680,
     "whole_set_cvrmse": {
-      "baseline": 0.485,
-      "model": 0.406
+      "baseline": 0.482,
+      "model": 0.404
     }
   },
   "excess_2017": {
-    "buildings": 279,
-    "runs": 747,
-    "excess_mwh": 18959.8,
+    "buildings": 285,
+    "runs": 768,
+    "excess_mwh": 18901.7,
     "runs_90_days_or_more": 16,
-    "excess_mwh_in_runs_under_90_days": 10586.9
+    "excess_mwh_in_runs_under_90_days": 11326.7
   },
-  "runtime_s": 177
+  "runtime_s": 182
 }

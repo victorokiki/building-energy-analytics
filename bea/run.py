@@ -64,7 +64,7 @@ def main() -> None:
         where median_wh_m2 > 150 order by meter, site_id""").fetchall()
     summary["site_check"] = con.execute("select meter, site_id, buildings, round(median_wh_m2, 1) from site_check order by all").fetchall()
     colours = {"ok": BLUE, "missing": "#c9d1de", "zero": "#f2c14e", "zero_run": "#e8833a", "daily": "#9b7fd1",
-               "stuck": "#5b4b8a", "spike": "#d1495b", "site_unit": "#7a1f2b", "negative": "#333333", "invalid": "#999999"}
+               "stuck": "#5b4b8a", "implausible": "#b0306a", "spike": "#d1495b", "site_unit": "#7a1f2b", "negative": "#333333", "invalid": "#999999"}
     fig, ax = plt.subplots(figsize=(7, 3.2))
     seen = set(q.quality)
     for i, meter in enumerate(["electricity", "chilledwater"]):

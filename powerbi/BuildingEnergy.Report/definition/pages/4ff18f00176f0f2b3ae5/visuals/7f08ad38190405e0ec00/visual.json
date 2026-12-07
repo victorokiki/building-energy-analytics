@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "7f08ad38190405e0ec00",
+  "position": {
+    "x": 40,
+    "y": 590,
+    "z": 4000,
+    "height": 450,
+    "width": 1840,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "quality"
+                    }
+                  },
+                  "Property": "site_id"
+                }
+              },
+              "queryRef": "quality.site_id",
+              "nativeQueryRef": "site_id"
+            }
+          ]
+        },
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "quality"
+                    }
+                  },
+                  "Property": "quality"
+                }
+              },
+              "queryRef": "quality.quality",
+              "nativeQueryRef": "quality"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "quality"
+                    }
+                  },
+                  "Property": "Total readings"
+                }
+              },
+              "queryRef": "quality.Total readings",
+              "nativeQueryRef": "Total readings"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Readings by site and flag'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

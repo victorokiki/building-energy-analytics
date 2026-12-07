@@ -20,7 +20,7 @@ def write_wide(path, columns: dict[str, list], start=START, hours=HOURS, timesta
             w.writerow([t.strftime("%Y-%m-%d %H:%M:%S"), *["" if v[i] is None else v[i] for v in columns.values()]])
 
 
-def write_raw(raw, elec: dict, chw: dict | None = None, extra_meta=()):
+def write_raw(raw, elec: dict, chw: dict | None = None, extra_meta=(), sqm: dict | None = None):
     raw.mkdir(exist_ok=True)
     buildings = sorted(set(elec) | set(chw or {}) | set(extra_meta))
     with open(raw / "metadata.csv", "w", newline="") as f:
@@ -28,7 +28,7 @@ def write_raw(raw, elec: dict, chw: dict | None = None, extra_meta=()):
         w.writerow(["building_id", "site_id", "primaryspaceusage", "sub_primaryspaceusage", "sqm", "timezone", "lat", "lng",
                     "yearbuilt", "numberoffloors"])
         for b in buildings:
-            w.writerow([b, b.split("_")[0], "Office", "Office", 1000, "US/Pacific", 49.0, -123.0, 2000, 3])
+            w.writerow([b, b.split("_")[0], "Office", "Office", (sqm or {}).get(b, 1000), "US/Pacific", 49.0, -123.0, 2000, 3])
     with open(raw / "weather.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["timestamp", "site_id", "airTemperature", "cloudCoverage", "dewTemperature", "precipDepth1HR",
@@ -108,8 +108,8 @@ def test_a_little_text_is_flagged_but_a_lot_fails(raw, tmp_path):
         pipeline.run(raw, tmp_path / "w2.duckdb")
 
 
-def flags(raw, tmp_path, elec, chw=None):
-    write_raw(raw, elec, chw)
+def flags(raw, tmp_path, elec, chw=None, sqm=None):
+    write_raw(raw, elec, chw, sqm=sqm)
     con = pipeline.run(raw, tmp_path / "q.duckdb")
     quality.flag(con)
     return con, lambda meter, b, h: con.execute(
@@ -121,7 +121,7 @@ def test_quality_flags(tmp_path):
     e = normal()
     e[2] = None  # missing
     e[5] = -1.0  # negative
-    e[9] = 5000.0  # spike: far above three times the 99th percentile
+    e[9] = 5000.0  # spike: far above three times the 99th percentile; the building is 10,000 m2, so under the physical limit
     e[12] = 0.0  # zero electricity
     stuck = normal(60)
     stuck[30:56] = [61.5] * 26  # 26 hours unchanged, from 06:00
@@ -130,7 +130,8 @@ def test_quality_flags(tmp_path):
     c = normal(30)
     c[0:5] = [0.0] * 5  # off for five hours: fine
     c[40:65] = [0.0] * 25  # off for 25 hours: a dead meter
-    con, q = flags(tmp_path / "raw", tmp_path, {"Site_office_A": e, "Site_office_S": stuck, "Site_office_D": daily}, {"Site_office_A": c})
+    con, q = flags(tmp_path / "raw", tmp_path, {"Site_office_A": e, "Site_office_S": stuck, "Site_office_D": daily}, {"Site_office_A": c},
+                   sqm={"Site_office_A": 10_000})
     assert q("electricity", "Site_office_A", 2) == "missing"
     assert q("electricity", "Site_office_A", 5) == "negative"
     assert q("electricity", "Site_office_A", 9) == "spike"
@@ -144,9 +145,20 @@ def test_quality_flags(tmp_path):
     assert q("chilledwater", "Site_office_A", 50) == "zero_run"
 
 
+def test_a_sustained_impossible_reading_is_caught_even_when_it_raises_the_percentile(tmp_path):
+    # 1000 m2 buildings: 50 kWh is 50 Wh/m2. A fault of 200,000 kWh (200,000 Wh/m2) for 30 of 72 hours lifts the building's
+    # own 99th percentile, so the spike test alone would pass it; the physical limit does not.
+    e = normal()
+    e[20:50] = [200_000.0] * 30
+    con, q = flags(tmp_path / "raw", tmp_path, {"Site_office_A": e, "Site_office_B": normal(60), "Site_office_C": normal(70)})
+    assert q("electricity", "Site_office_A", 30) == "implausible"
+    assert q("electricity", "Site_office_A", 10) == "ok"
+
+
 def test_a_site_with_impossible_readings_per_square_metre_is_quarantined(tmp_path):
-    # 1000 m2 buildings: 50 kWh an hour is 50 Wh/m2 (plausible); 500,000 kWh is 500,000 Wh/m2 (a unit error)
-    con, q = flags(tmp_path / "raw", tmp_path, {"Good_office_A": normal(), "Bad_office_B": normal(500_000)})
+    # 1000 m2 buildings: 50 kWh an hour is 50 Wh/m2 (plausible); 400 kWh every hour is possible once, but not as the median
+    # of a whole site (the 150 Wh/m2 site limit): a unit error
+    con, q = flags(tmp_path / "raw", tmp_path, {"Good_office_A": normal(), "Bad_office_B": normal(400)})
     assert q("electricity", "Good_office_A", 10) == "ok"
     assert q("electricity", "Bad_office_B", 10) == "site_unit"
     assert quality.usable(con, "electricity", (2016,)) == ["Good_office_A"]

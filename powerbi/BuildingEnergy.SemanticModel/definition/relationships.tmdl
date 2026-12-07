@@ -1,0 +1,19 @@
+relationship ac90f075-033f-6461-f11f-e725c2317765
+	fromColumn: buildings.site_id
+	toColumn: sites.site_id
+
+relationship ecd90e69-a1e0-224a-c606-d6d952e88a66
+	fromColumn: monthly.building_id
+	toColumn: buildings.building_id
+
+relationship 4b0a24aa-bb2c-6ee9-8331-bc271c4ed7b3
+	fromColumn: daily_site.site_id
+	toColumn: sites.site_id
+
+relationship bc8edb38-0e40-8563-f7bc-cf466c419fcd
+	fromColumn: quality.site_id
+	toColumn: sites.site_id
+
+relationship dc4f7735-7bf5-c296-c03f-d8f27255a140
+	fromColumn: excess_runs.building_id
+	toColumn: buildings.building_id

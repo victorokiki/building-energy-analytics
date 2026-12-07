@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "BuildingEnergy"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "93d99b5d-3930-b49f-548c-5679156c65c9"
+  }
+}

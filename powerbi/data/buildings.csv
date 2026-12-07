@@ -1,0 +1,1637 @@
+building_id,site_id,primary_use,sqm,year_built,electricity_ok_share_2017,chilledwater_ok_share_2017,electricity_eui_2017,night_to_midday_ratio,chw_balance_point_c,chw_slope_wh_m2_k,chw_fit_r2,baseline_cvrmse,model_cvrmse,model_nmbe,meets_guideline_14
+Bear_assembly_Angel,Bear,Entertainment/public assembly,22117.0,1933,0.9957,,186.8825,,,,,,,,
+Bear_assembly_Beatrice,Bear,Entertainment/public assembly,2802.0,1958,0.9957,,130.9141,,,,,0.3188,0.3138,-0.0121,No
+Bear_assembly_Danial,Bear,Entertainment/public assembly,7680.3,2016,0.9957,,182.6379,,,,,,,,
+Bear_assembly_Diana,Bear,Entertainment/public assembly,121.2,1995,0.9888,,61.8119,,,,,0.2638,0.4182,-0.0138,No
+Bear_assembly_Genia,Bear,Entertainment/public assembly,24256.1,1923,0.9879,,94.7147,,,,,0.259,0.2332,0.0175,Yes
+Bear_assembly_Harry,Bear,Entertainment/public assembly,5511.6,1932,0.9908,,27.5105,,,,,,,,
+Bear_assembly_Jose,Bear,Entertainment/public assembly,3361.2,1966,0.9957,,666.2013,,,,,0.1506,0.1154,-0.0028,Yes
+Bear_assembly_Roxy,Bear,Entertainment/public assembly,1106.5,1903,0.9695,,123.5654,,,,,0.7134,0.6919,0.0771,No
+Bear_assembly_Ruby,Bear,Entertainment/public assembly,11538.3,1927,0.9955,,53.3536,,,,,0.1573,0.153,0.0522,Yes
+Bear_education_Alfredo,Bear,Education,609.8,1909,0.9945,,2.5535,0.5,,,,0.4554,0.7035,-0.4566,No
+Bear_education_Alvaro,Bear,Education,10181.1,1994,0.9936,,347.6928,0.6968,,,,0.1251,0.1204,-0.07,Yes
+Bear_education_Arnold,Bear,Education,186.7,1957,0.9685,,25.5512,1.3473,,,,0.6351,0.6929,0.0258,No
+Bear_education_Augusta,Bear,Education,14017.9,1959,0.9934,,72.8352,0.3513,,,,0.1647,0.1733,0.0314,Yes
+Bear_education_Austin,Bear,Education,2031.4,1911,0.9957,,87.7581,0.2157,,,,0.2424,0.2274,-0.0459,Yes
+Bear_education_Babara,Bear,Education,8749.1,1964,0.9857,,374.4937,0.8779,,,,0.0804,0.0704,0.0164,Yes
+Bear_education_Benita,Bear,Education,13142.2,1907,0.954,,369.7527,0.8558,,,,0.1462,0.1403,0.1168,No
+Bear_education_Benjamin,Bear,Education,786.2,,0.9936,,12.351,0.7646,,,,,,,
+Bear_education_Bob,Bear,Education,28360.3,1952,0.9999,,40.6026,0.4074,,,,0.1743,0.1701,0.0423,Yes
+Bear_education_Bonita,Bear,Education,389.2,1929,0.9887,,3.9418,0.5196,,,,0.5744,0.7941,-0.4764,No
+Bear_education_Bulah,Bear,Education,20504.0,2011,0.9959,,583.9891,0.84,,,,0.1013,0.0912,0.0435,Yes
+Bear_education_Carlo,Bear,Education,1314.6,1974,0.9929,,26.4053,0.2785,,,,,,,
+Bear_education_Chad,Bear,Education,39101.5,1930,0.9998,,237.5568,0.7671,,,,0.1525,0.1586,0.1308,No
+Bear_education_Chana,Bear,Education,3781.7,1958,0.9957,,49.518,0.6121,,,,0.1491,0.1459,0.0269,Yes
+Bear_education_Chun,Bear,Education,4292.5,1941,0.9918,,219.1422,0.6257,,,,0.3248,0.3187,0.1585,No
+Bear_education_Clint,Bear,Education,3836.6,1959,0.9957,,125.4096,0.7029,,,,0.1162,0.1036,-0.0277,Yes
+Bear_education_Curtis,Bear,Education,4104.6,1917,0.9925,,146.7442,0.7294,,,,0.0988,0.1017,0.0373,Yes
+Bear_education_Danna,Bear,Education,9663.4,1960,0.9998,,94.5191,0.5264,,,,0.2115,0.1999,0.052,Yes
+Bear_education_Darrell,Bear,Education,5234.4,1905,0.9999,,61.7197,0.2606,,,,0.347,0.3367,-0.0983,No
+Bear_education_Deborah,Bear,Education,791.2,1920,0.445,,,,,,,,,,
+Bear_education_Deena,Bear,Education,1716.3,1923,0.9354,,42.7574,0.4615,,,,0.2321,0.2266,-0.0538,Yes
+Bear_education_Derek,Bear,Education,6331.0,1948,0.9937,,255.257,0.7959,,,,0.1527,0.1504,0.0182,Yes
+Bear_education_Destiny,Bear,Education,5157.6,1978,0.9999,,191.0967,0.3931,,,,0.3416,0.3126,-0.2268,No
+Bear_education_Elise,Bear,Education,20664.8,1964,0.9999,,63.1582,0.4271,,,,0.2246,0.2339,0.0641,Yes
+Bear_education_Fannie,Bear,Education,10788.0,1996,0.9798,,349.7018,0.8792,,,,0.1282,0.1204,-0.003,Yes
+Bear_education_Gavin,Bear,Education,7158.6,1917,0.9993,,112.2493,0.841,,,,0.0747,0.1006,0.0753,Yes
+Bear_education_Herb,Bear,Education,2212.5,1914,0.9954,,48.5455,0.4659,,,,0.2157,0.1891,-0.0852,Yes
+Bear_education_Herman,Bear,Education,371.6,1910,0.9957,,6.3894,0.4643,,,,0.3984,0.5318,-0.1683,No
+Bear_education_Holly,Bear,Education,722.9,1910,0.9877,,15.0228,0.8317,,,,0.3426,0.3359,-0.0343,No
+Bear_education_Irene,Bear,Education,2415.1,1954,0.9957,,306.0843,0.9114,,,,0.3771,0.3763,-0.0798,No
+Bear_education_Iris,Bear,Education,5456.5,1923,0.9999,,78.0501,0.3976,,,,0.2854,0.2908,0.1492,No
+Bear_education_Katy,Bear,Education,13752.6,1924,0.9995,,82.5348,0.5004,,,,0.2011,0.1967,0.1023,No
+Bear_education_Lashanda,Bear,Education,10945.3,1959,0.9957,,64.225,0.3653,,,,0.2318,0.2475,0.1779,No
+Bear_education_Laurette,Bear,Education,4079.4,1912,0.9998,,108.9051,0.8689,,,,0.0746,0.0854,0.0187,Yes
+Bear_education_Leonel,Bear,Education,6988.9,1993,0.9999,,150.8689,0.1457,,,,0.2415,0.2234,0.0402,Yes
+Bear_education_Lewis,Bear,Education,4588.3,1931,0.9957,,44.1589,0.4138,,,,0.1535,0.1462,-0.0106,Yes
+Bear_education_Lidia,Bear,Education,2824.3,,0.9957,,37.6255,0.4,,,,0.2722,0.2516,-0.0879,Yes
+Bear_education_Lila,Bear,Education,11483.9,1961,0.9999,,162.0927,0.6254,,,,0.0574,0.0572,-0.0086,Yes
+Bear_education_Liliana,Bear,Education,19143.0,1950,0.908,,213.8556,0.7444,,,,0.1478,0.1377,-0.1109,No
+Bear_education_Lorie,Bear,Education,11212.8,2012,0.9947,,319.2251,0.7317,,,,0.0897,0.0865,0.039,Yes
+Bear_education_Mara,Bear,Education,11903.3,1966,0.9997,,365.0549,0.8856,,,,0.0624,0.062,-0.0437,Yes
+Bear_education_Marie,Bear,Education,4739.9,1924,0.9999,,43.2362,0.3452,,,,0.2079,0.1999,-0.0125,Yes
+Bear_education_Marsha,Bear,Education,10304.7,1941,0.9952,,73.1473,0.5843,,,,0.1205,0.1189,-0.0143,Yes
+Bear_education_Marta,Bear,Education,4455.1,1980,0.999,,82.3936,0.2376,,,,0.2491,0.2471,0.0247,Yes
+Bear_education_Maryjane,Bear,Education,7998.1,1964,0.9993,,364.2971,0.6409,,,,0.1725,0.137,0.0213,Yes
+Bear_education_Merrill,Bear,Education,3235.3,1999,0.9853,,58.9586,0.4519,,,,,,,
+Bear_education_Millie,Bear,Education,661.7,1909,0.9805,,44.1057,1.0191,,,,0.1734,0.1685,-0.0586,Yes
+Bear_education_Nanette,Bear,Education,6150.5,2015,0.9957,,160.67,0.4314,,,,0.2291,0.2146,0.0305,Yes
+Bear_education_Oscar,Bear,Education,2186.3,1906,0.9953,,43.3172,0.4652,,,,0.2627,0.2342,-0.1337,No
+Bear_education_Owen,Bear,Education,17949.0,1964,0.9993,,71.9158,0.3594,,,,0.1593,0.1546,-0.0271,Yes
+Bear_education_Paola,Bear,Education,12802.6,1967,0.9999,,106.8577,0.4126,,,,0.2005,0.2069,0.0975,Yes
+Bear_education_Patricia,Bear,Education,16996.0,1963,0.9954,,330.5196,0.8058,,,,0.0665,0.0655,0.0281,Yes
+Bear_education_Pattie,Bear,Education,8032.9,2014,0.9952,,209.5509,0.8124,,,,0.2359,0.2455,0.229,No
+Bear_education_Rebecca,Bear,Education,14279.2,1990,0.9947,,459.4324,0.8189,,,,0.1146,0.1216,-0.0931,Yes
+Bear_education_Sandy,Bear,Education,1351.0,1920,0.9897,,45.048,0.75,,,,0.1638,0.1636,0.0781,Yes
+Bear_education_Santos,Bear,Education,1349.3,1964,0.8884,,,,,,,0.7059,0.6871,0.0584,No
+Bear_education_Sharon,Bear,Education,5261.7,1953,0.9997,,186.9252,0.7589,,,,0.0633,0.0798,0.0229,Yes
+Bear_education_Shelley,Bear,Education,22378.8,1962,0.9999,,61.5334,0.4415,,,,0.1524,0.1437,-0.0563,Yes
+Bear_education_Tara,Bear,Education,733.9,1923,0.9953,,37.6751,0.4752,,,,0.3379,0.3087,-0.1384,No
+Bear_education_Thuy,Bear,Education,25122.2,1971,0.9999,,79.6714,0.4314,,,,0.1677,0.1633,-0.0132,Yes
+Bear_education_Val,Bear,Education,16469.9,1964,0.9992,,195.3966,0.7703,,,,0.0672,0.0668,-0.0321,Yes
+Bear_education_Wade,Bear,Education,10552.8,1958,0.9014,,47.6635,0.5798,,,,0.1587,0.1602,0.0316,Yes
+Bear_education_Wilton,Bear,Education,28273.4,2006,0.9991,,493.5385,0.8375,,,,0.093,0.0954,0.034,Yes
+Bear_education_Wm,Bear,Education,8679.0,1948,0.9998,,50.6634,0.5714,,,,0.1152,0.1223,0.0175,Yes
+Bear_education_Yuri,Bear,Education,3793.7,1931,0.9957,,40.9477,0.1875,,,,0.2475,0.2386,-0.0017,Yes
+Bear_education_Yvette,Bear,Education,1423.8,1954,0.9953,,70.505,0.4583,,,,0.239,0.2382,0.0914,Yes
+Bear_education_Zandra,Bear,Education,14372.7,2009,0.9888,,588.7052,0.9059,,,,0.081,0.0935,-0.0228,Yes
+Bear_lodging_Dannie,Bear,Lodging/residential,2137.9,1930,0.9957,,36.2641,,,,,0.3638,0.3206,0.0557,No
+Bear_lodging_Erick,Bear,Lodging/residential,6688.5,2004,0.9957,,64.8905,,,,,0.312,0.2627,0.0416,Yes
+Bear_lodging_Esperanza,Bear,Lodging/residential,8078.8,1942,0.9934,,31.2137,,,,,,,,
+Bear_lodging_Evan,Bear,Lodging/residential,17205.6,1930,0.9957,,86.7143,,,,,0.139,0.1357,-0.0621,Yes
+Bear_parking_Bridget,Bear,Parking,36.0,1955,0.9905,,4045.9288,,,,,,,,
+Bear_parking_Bruce,Bear,Parking,28441.3,2007,0.9892,,12.6572,,,,,0.1027,0.086,-0.0398,Yes
+Bear_parking_Gordon,Bear,Parking,9154.6,1989,0.9953,,26.709,,,,,0.0219,0.0594,0.0217,Yes
+Bear_public_Arlean,Bear,Public services,12131.4,1970,0.9918,,116.795,,,,,0.3631,0.3608,0.2386,No
+Bear_public_Jocelyn,Bear,Public services,6382.5,1930,0.9999,,64.3264,,,,,0.125,0.1089,-0.0393,Yes
+Bear_public_Lowell,Bear,Public services,12299.8,1949,0.9999,,144.8719,,,,,0.0896,0.0728,-0.0059,Yes
+Bear_public_Orville,Bear,Public services,2700.0,2004,0.9999,,118.1745,,,,,0.2498,0.2163,-0.0085,Yes
+Bear_public_Rayna,Bear,Public services,15469.7,1917,0.9999,,61.4779,,,,,0.2261,0.2215,-0.0402,Yes
+Bear_public_Valorie,Bear,Public services,17598.2,1994,0.9999,,103.1482,,,,,0.2992,0.2893,0.1351,No
+Bear_science_Alison,Bear,Technology/science,4945.6,1942,0.9971,,186.7728,,,,,0.0606,0.0698,0.0502,Yes
+Bear_science_Eleanor,Bear,Technology/science,3081.3,1963,0.9946,,107.5275,,,,,0.3574,0.3448,0.0948,No
+Bear_utility_Sidney,Bear,Utility,2176.9,1999,0.9955,,208.6074,,,,,0.0386,0.0582,0.0068,Yes
+Bobcat_assembly_Adam,Bobcat,Entertainment/public assembly,2053.2,,0.7401,0.0018,,,,,,,,,
+Bobcat_assembly_Billy,Bobcat,Entertainment/public assembly,19859.1,,0.7493,0.4741,,,,,,,,,
+Bobcat_assembly_Camilla,Bobcat,Entertainment/public assembly,3696.4,,0.7417,0.0019,,,,,,,,,
+Bobcat_assembly_Franklin,Bobcat,Entertainment/public assembly,15047.4,,0.8813,0.0,,,,,,0.565,0.5454,-0.115,No
+Bobcat_education_Alissa,Bobcat,Education,11254.8,,0.8832,0.4451,,,,,,0.1801,0.1666,-0.0349,Yes
+Bobcat_education_Angela,Bobcat,Education,8802.7,,0.8826,0.883,,,20.0,18.3045,0.6599,0.2109,0.2156,0.0396,Yes
+Bobcat_education_Barbra,Bobcat,Education,2538.0,,0.0126,,,,,,,,,,
+Bobcat_education_Coleman,Bobcat,Education,10551.9,,0.8823,,,,,,,0.1771,0.173,-0.057,Yes
+Bobcat_education_Dylan,Bobcat,Education,17358.0,,0.8216,0.4782,,,,,,0.1516,0.1465,-0.0144,Yes
+Bobcat_education_Emile,Bobcat,Education,5003.3,,0.0064,0.2414,,,,,,,,,
+Bobcat_education_Hollis,Bobcat,Education,8173.2,,0.7401,,,,,,,,,,
+Bobcat_education_Jayne,Bobcat,Education,6259.5,,0.7596,0.0539,,,,,,0.355,0.3362,-0.0779,No
+Bobcat_education_Karin,Bobcat,Education,6052.1,,0.1979,0.2131,,,,,,,,,
+Bobcat_education_Marisha,Bobcat,Education,6913.8,,0.5522,0.4741,,,,,,,,,
+Bobcat_education_Miki,Bobcat,Education,16116.7,,0.4092,0.5599,,,,,,,,,
+Bobcat_education_Monte,Bobcat,Education,2147.2,,0.7229,0.461,,,,,,,,,
+Bobcat_education_Rafael,Bobcat,Education,1314.9,,,,,,,,,,,,
+Bobcat_education_Rodrick,Bobcat,Education,11088.0,,0.0,,,,,,,,,,
+Bobcat_education_Rosalva,Bobcat,Education,7836.0,,0.7594,0.4638,,,,,,0.226,0.23,-0.044,Yes
+Bobcat_education_Seth,Bobcat,Education,17179.3,,0.0752,0.1459,,,,,,,,,
+Bobcat_education_Toni,Bobcat,Education,2033.8,,0.7632,0.0663,,,,,,0.1769,0.1809,-0.0814,Yes
+Bobcat_education_Whitney,Bobcat,Education,6957.1,,0.7476,0.0021,,,,,,,,,
+Bobcat_lodging_Darin,Bobcat,Lodging/residential,8220.1,,0.8818,,,,,,,0.2446,0.222,-0.0537,Yes
+Bobcat_lodging_Melaine,Bobcat,Lodging/residential,3294.8,,0.8822,,,,,,,0.2032,0.1851,-0.0143,Yes
+Bobcat_lodging_Nickolas,Bobcat,Lodging/residential,4834.1,,0.8825,,,,,,,0.3773,0.3668,-0.3054,No
+Bobcat_office_Alma,Bobcat,Office,1060.9,,0.878,,,,,,,0.3743,0.3502,0.0444,No
+Bobcat_office_Justine,Bobcat,Office,2445.7,,0.8769,,,,,,,,,,
+Bobcat_office_Kassandra,Bobcat,Office,4003.6,,0.7997,0.1846,,,,,,0.273,0.2589,0.1097,No
+Bobcat_office_Melody,Bobcat,Office,2503.6,,0.8822,,,,,,,,,,
+Bobcat_office_Nikita,Bobcat,Office,3895.7,,0.883,,,,,,,0.2882,0.2546,-0.0839,Yes
+Bobcat_other_Howard,Bobcat,Other,428.0,,0.8492,0.8303,,,11.0,264.7181,0.6064,1.5943,1.6417,0.0717,No
+Bobcat_other_Jovita,Bobcat,Other,416.4,,0.8564,0.5525,,,,,,1.3062,0.7657,-0.0192,No
+Bobcat_other_Timothy,Bobcat,Other,938.6,,0.8809,,,,,,,0.3349,0.2641,0.1014,No
+Bobcat_public_Angie,Bobcat,Public services,14777.3,,0.0,0.0023,,,,,,,,,
+Bobcat_science_Tammy,Bobcat,Technology/science,10150.9,,0.4579,0.2807,,,,,,,,,
+Bobcat_warehouse_Charlie,Bobcat,Warehouse/storage,2213.2,,0.0614,,,,,,,,,,
+Bull_assembly_Amalia,Bull,Entertainment/public assembly,52377.0,,0.9896,0.9981,86.215,,14.5,110.7961,0.8836,0.2643,0.2736,-0.1858,No
+Bull_assembly_Beau,Bull,Entertainment/public assembly,46789.1,,0.9895,0.9979,97.8714,,14.5,108.4477,0.4908,0.3692,0.3716,0.0087,No
+Bull_assembly_Brandon,Bull,Entertainment/public assembly,4140.1,,0.9885,0.9978,150.9969,,19.0,500.7277,0.872,0.2065,0.2554,-0.1858,No
+Bull_assembly_Daryl,Bull,Entertainment/public assembly,1491.3,,0.9507,,222.9918,,,,,0.7881,0.7896,-0.0158,No
+Bull_assembly_Dorethea,Bull,Entertainment/public assembly,3234.8,,0.9897,0.9982,49.3874,,8.5,101.4644,0.8525,0.2163,0.2934,-0.1987,No
+Bull_assembly_Freda,Bull,Entertainment/public assembly,15849.9,,,0.9982,,,4.5,95.9663,0.9088,,,,
+Bull_assembly_Freddie,Bull,Entertainment/public assembly,21815.4,,0.9896,0.9985,84.0743,,11.5,133.586,0.751,0.3078,0.3047,-0.1429,No
+Bull_assembly_Gerri,Bull,Entertainment/public assembly,11079.8,,0.9897,0.9985,111.4687,,8.0,115.8042,0.6912,0.2767,0.2889,-0.1418,No
+Bull_assembly_Gigi,Bull,Entertainment/public assembly,39620.5,,0.9855,0.9982,78.2353,,15.5,74.2476,0.6862,0.3069,0.3123,-0.0397,No
+Bull_assembly_Goldie,Bull,Entertainment/public assembly,4864.1,,0.9897,0.9981,115.8493,,7.5,155.4648,0.8726,0.2633,0.2467,0.1649,No
+Bull_assembly_Katia,Bull,Entertainment/public assembly,6142.8,,0.9836,,177.4583,,,,,0.6981,0.6705,-0.0806,No
+Bull_assembly_Lance,Bull,Entertainment/public assembly,24355.6,,0.9895,0.9981,159.6365,,13.0,224.1158,0.8929,0.076,0.0762,-0.0068,Yes
+Bull_assembly_Lesa,Bull,Entertainment/public assembly,1892.6,,0.9866,0.9955,48.5604,,15.0,211.57,0.8941,0.2563,0.242,-0.0497,Yes
+Bull_assembly_Maren,Bull,Entertainment/public assembly,11345.5,,0.8868,0.997,,,18.5,205.8441,0.6666,0.1614,0.1662,-0.0802,Yes
+Bull_assembly_Nathanial,Bull,Entertainment/public assembly,23436.5,,0.965,0.9804,82.0131,,12.5,95.9084,0.7941,0.0828,0.0853,0.0239,Yes
+Bull_assembly_Newton,Bull,Entertainment/public assembly,527.9,,0.8929,,,,,,,0.6167,0.6705,-0.2554,No
+Bull_assembly_Nick,Bull,Entertainment/public assembly,32032.8,,0.9896,,253.9939,,,,,0.1286,0.1003,-0.0319,Yes
+Bull_assembly_Vanessa,Bull,Entertainment/public assembly,12776.2,,0.9896,0.9979,98.3986,,7.0,147.5251,0.8615,0.1707,0.1791,0.1108,No
+Bull_education_Annette,Bull,Education,6484.5,,0.9873,0.9977,172.4549,0.9202,16.0,557.773,0.9247,,,,
+Bull_education_Antonia,Bull,Education,37099.0,,0.9812,0.9974,110.1028,0.7754,15.5,144.4322,0.8218,0.236,0.2235,-0.0654,Yes
+Bull_education_Arthur,Bull,Education,22083.2,,0.9897,0.9979,160.0714,0.7564,13.0,88.2233,0.8829,0.0639,0.0703,-0.019,Yes
+Bull_education_Barry,Bull,Education,18440.1,,0.9854,0.9968,479.7134,0.9014,12.5,449.8534,0.8242,0.0613,0.0628,0.0221,Yes
+Bull_education_Bernice,Bull,Education,14481.9,,0.8909,0.9983,,,15.5,458.2327,0.9076,0.0627,0.074,-0.0503,Yes
+Bull_education_Brady,Bull,Education,3636.5,,0.9897,,77.9991,0.3448,,,,0.2184,0.2241,-0.0869,Yes
+Bull_education_Brain,Bull,Education,21365.2,,0.9886,0.9982,145.1996,0.7869,16.0,282.9643,0.9167,0.1385,0.1493,-0.1306,No
+Bull_education_Brandi,Bull,Education,2901.6,,0.9898,,88.3882,0.4681,,,,0.1835,0.1872,0.0946,Yes
+Bull_education_Brenda,Bull,Education,14652.9,,0.9874,0.9983,86.4662,0.719,13.0,176.2951,0.9048,0.1463,0.1438,-0.0398,Yes
+Bull_education_Bryon,Bull,Education,4723.7,,0.9895,0.9983,64.8494,0.5098,13.5,137.7627,0.9276,0.1278,0.1317,-0.0311,Yes
+Bull_education_Carl,Bull,Education,25622.0,,0.9889,0.9982,217.8532,0.8722,17.5,369.3714,0.8034,0.0635,0.0669,0.0192,Yes
+Bull_education_Clarice,Bull,Education,5132.0,,0.9896,,56.8176,0.8108,,,,0.1908,0.1901,0.0967,Yes
+Bull_education_Clarita,Bull,Education,18546.0,,0.9618,0.9979,163.7439,0.7696,12.5,183.1794,0.7279,0.0657,0.0687,0.0302,Yes
+Bull_education_Dakota,Bull,Education,3585.9,,0.99,,137.3614,0.3483,,,,0.1863,0.1743,0.0077,Yes
+Bull_education_Dan,Bull,Education,11941.4,,0.9896,0.9981,128.4721,0.7642,14.5,233.0211,0.8661,0.0911,0.0862,-0.0158,Yes
+Bull_education_Dania,Bull,Education,5215.3,,0.9898,0.9984,65.4441,0.66,11.0,159.6042,0.8697,0.184,0.19,-0.1296,No
+Bull_education_Delia,Bull,Education,28356.2,,0.989,0.9981,260.8587,0.8271,14.5,972.3611,0.8917,,,,
+Bull_education_Dora,Bull,Education,15672.4,,0.9855,0.9984,66.7541,0.4277,7.5,84.8465,0.7799,0.227,0.2188,0.0767,Yes
+Bull_education_Dottie,Bull,Education,39822.6,,0.9619,0.9753,272.8805,0.8967,13.5,667.5448,0.8498,0.2224,0.2454,-0.132,No
+Bull_education_Elva,Bull,Education,5631.9,,0.9898,0.9981,90.1435,0.7183,14.5,154.2388,0.8742,0.1074,0.1298,-0.0457,Yes
+Bull_education_Fabiola,Bull,Education,10370.1,,0.9896,0.9986,157.4206,0.5168,13.5,199.136,0.8207,0.1262,0.1256,0.0081,Yes
+Bull_education_Geneva,Bull,Education,2321.8,,0.9737,0.9984,119.7336,0.5476,13.0,360.5618,0.8971,0.3554,0.3522,0.0579,No
+Bull_education_Genie,Bull,Education,13675.8,,0.99,0.9983,79.3982,0.5349,11.5,184.0136,0.9067,0.13,0.123,-0.0189,Yes
+Bull_education_Gregory,Bull,Education,17333.1,,0.989,0.9981,36.542,0.5769,17.0,73.3363,0.9067,0.1466,0.1343,-0.0346,Yes
+Bull_education_Hayley,Bull,Education,17997.4,,0.9896,0.9985,83.3077,0.7794,14.5,180.422,0.9394,0.1171,0.1134,0.0038,Yes
+Bull_education_Jae,Bull,Education,16463.9,,0.9898,0.9983,277.1877,0.8656,14.5,415.0103,0.9184,0.0723,0.0721,-0.045,Yes
+Bull_education_Jeffery,Bull,Education,2783.5,,0.9889,,1778.9435,0.9913,,,,0.0883,0.0836,0.0653,Yes
+Bull_education_Joseph,Bull,Education,15519.9,,0.99,0.9979,66.9608,0.4737,13.0,123.8084,0.8766,0.1557,0.156,-0.0422,Yes
+Bull_education_Juan,Bull,Education,26212.8,,0.9887,0.9982,75.8493,0.5364,17.5,243.2802,0.8841,0.1787,0.1707,0.0694,Yes
+Bull_education_Kendra,Bull,Education,16640.3,,0.9895,0.9978,247.6321,0.559,15.0,419.8438,0.8845,0.1515,0.1461,0.0079,Yes
+Bull_education_Krista,Bull,Education,22263.1,,0.99,0.9985,105.6268,0.5193,17.5,210.1173,0.8972,0.1929,0.1929,-0.145,No
+Bull_education_Kristal,Bull,Education,18853.5,,0.9896,0.9984,187.5801,0.7953,15.5,481.4597,0.895,0.0533,0.057,-0.0279,Yes
+Bull_education_Lenny,Bull,Education,4294.9,,0.9892,0.9983,71.9074,0.7143,8.0,105.6157,0.9098,0.1508,0.1654,-0.0331,Yes
+Bull_education_Linnie,Bull,Education,14307.0,,0.9897,0.9986,116.7556,0.4694,11.0,216.7135,0.789,0.2155,0.2043,-0.0456,Yes
+Bull_education_Luke,Bull,Education,15458.6,,0.9898,0.9981,165.617,0.5823,12.5,217.8067,0.8614,0.1713,0.1659,-0.0571,Yes
+Bull_education_Lydia,Bull,Education,11712.9,,0.9307,0.9981,90.5369,0.7219,13.5,101.944,0.7901,0.3344,0.3299,0.2553,No
+Bull_education_Lyn,Bull,Education,2418.5,,0.987,0.9987,93.4803,0.5667,17.0,169.1018,0.9042,0.183,0.1819,0.0167,Yes
+Bull_education_Magaret,Bull,Education,7954.6,,0.9895,0.9984,81.496,0.4815,10.0,181.1388,0.9193,0.2827,0.2822,0.0494,Yes
+Bull_education_Mario,Bull,Education,8477.8,,0.9897,0.9985,105.4949,0.4342,11.0,157.3741,0.8744,0.1829,0.1992,-0.0303,Yes
+Bull_education_Matilda,Bull,Education,10069.9,,0.9898,0.9971,77.0085,0.6429,3.0,89.4203,0.2885,0.3204,0.3357,-0.1432,No
+Bull_education_Mervin,Bull,Education,20255.1,,0.9897,0.9982,79.184,0.6816,10.0,98.5061,0.8813,0.1386,0.1398,-0.0417,Yes
+Bull_education_Miquel,Bull,Education,22820.4,,0.99,0.9878,97.3113,0.5237,13.0,172.3227,0.9126,0.1352,0.1314,-0.042,Yes
+Bull_education_Miranda,Bull,Education,10008.4,,0.9894,0.9981,141.703,0.7892,12.0,36.0901,0.8389,0.1222,0.1192,-0.0575,Yes
+Bull_education_Myra,Bull,Education,5527.5,,0.9897,0.9983,76.1399,0.4783,12.0,176.3544,0.9124,0.2457,0.2566,-0.0195,Yes
+Bull_education_Nichole,Bull,Education,19058.2,,0.9897,0.9983,93.455,0.6544,13.0,128.2397,0.8833,0.1115,0.118,0.0334,Yes
+Bull_education_Nina,Bull,Education,12131.0,,0.9896,0.9982,183.3922,0.7708,12.0,393.9441,0.9177,0.0755,0.0804,0.0259,Yes
+Bull_education_Nolan,Bull,Education,8512.6,,0.99,,68.8771,0.6905,,,,0.1119,0.1158,0.0111,Yes
+Bull_education_Olive,Bull,Education,5370.8,,0.9893,0.9985,122.4022,0.4505,15.5,191.5244,0.9206,0.3443,0.3037,0.1871,No
+Bull_education_Pablo,Bull,Education,4810.3,,0.9897,0.9983,72.1028,0.4407,7.0,91.3012,0.877,0.1624,0.1574,0.0633,Yes
+Bull_education_Pamela,Bull,Education,20904.5,,0.9895,0.9979,75.8625,0.5983,14.5,119.5081,0.9031,0.0988,0.0987,0.0428,Yes
+Bull_education_Patrina,Bull,Education,5054.4,,0.9898,0.9975,32.4587,0.5417,13.0,139.8443,0.8778,0.2381,0.2371,0.0212,Yes
+Bull_education_Racheal,Bull,Education,36560.1,,0.9897,0.9981,138.2509,0.6846,13.5,211.7177,0.9348,0.0735,0.0871,-0.027,Yes
+Bull_education_Reina,Bull,Education,9434.8,,0.9898,0.9981,79.4258,0.5893,7.0,85.261,0.7155,0.2282,0.2202,0.1199,No
+Bull_education_Reynaldo,Bull,Education,4384.2,,0.9895,0.9978,68.2402,0.6136,14.5,113.0181,0.8249,0.188,0.1952,0.0898,Yes
+Bull_education_Roland,Bull,Education,20071.7,,0.9893,0.9986,103.096,0.5083,13.5,234.2467,0.9441,0.1389,0.1333,0.0171,Yes
+Bull_education_Roseann,Bull,Education,10241.2,,0.9876,0.9979,215.2772,0.8421,15.5,690.4713,0.891,0.0642,0.0696,-0.0011,Yes
+Bull_education_Sebastian,Bull,Education,5117.7,,0.9897,0.9982,65.8304,0.4576,8.0,101.3174,0.781,0.1417,0.1393,-0.0102,Yes
+Bull_education_Shona,Bull,Education,1352.8,,0.9869,,1233.2216,0.9793,,,,0.0436,0.0493,0.0025,Yes
+Bull_education_Stewart,Bull,Education,7212.2,,0.9896,0.9927,146.7147,0.7692,16.5,312.8697,0.8147,0.1277,0.1412,-0.1001,No
+Bull_education_Summer,Bull,Education,3509.4,,0.9808,,78.3432,0.6047,,,,0.1426,0.1387,0.004,Yes
+Bull_education_Tracey,Bull,Education,24014.6,,0.9896,0.9984,68.7805,0.5423,11.5,93.2501,0.904,0.1538,0.1552,-0.0044,Yes
+Bull_education_Venita,Bull,Education,4882.9,,0.9896,0.9984,68.0279,0.64,15.0,138.8282,0.9395,0.1088,0.1147,-0.0255,Yes
+Bull_education_Violeta,Bull,Education,10330.3,,0.9837,0.9983,85.8827,0.5035,16.0,214.3923,0.8679,0.7341,1.1386,-0.7697,No
+Bull_lodging_Abby,Bull,Lodging/residential,1054.4,,0.9895,,109.5189,,,,,0.1531,0.1953,-0.032,Yes
+Bull_lodging_Allen,Bull,Lodging/residential,748.0,,0.9897,,105.7353,,,,,0.5478,0.3288,-0.081,No
+Bull_lodging_Anibal,Bull,Lodging/residential,4160.6,,0.8086,0.8849,,,13.0,68.076,0.4601,0.2405,0.2384,-0.0772,Yes
+Bull_lodging_Caren,Bull,Lodging/residential,16509.6,,0.9886,0.9979,67.3101,,6.5,91.6066,0.8732,0.3128,0.3074,-0.2437,No
+Bull_lodging_Carie,Bull,Lodging/residential,3683.5,,0.9897,0.9267,131.6201,,7.5,192.5145,0.8685,0.1221,0.11,0.0127,Yes
+Bull_lodging_Charlotte,Bull,Lodging/residential,750.6,,0.9897,,115.2388,,,,,0.5173,0.3375,-0.1749,No
+Bull_lodging_Danielle,Bull,Lodging/residential,4188.6,,0.8485,0.7621,,,15.0,127.4988,0.7679,0.2349,0.2103,-0.1087,No
+Bull_lodging_Dave,Bull,Lodging/residential,21733.4,,0.9896,0.9981,131.7848,,11.0,267.5241,0.9022,0.1654,0.1362,-0.0007,Yes
+Bull_lodging_Elena,Bull,Lodging/residential,1043.0,,0.9893,,52.1206,,,,,0.2753,0.2679,-0.0566,Yes
+Bull_lodging_Graciela,Bull,Lodging/residential,961.2,,0.9747,,105.6764,,,,,0.1807,0.2603,-0.1119,No
+Bull_lodging_Hugo,Bull,Lodging/residential,8062.7,,0.99,0.9981,77.6961,,13.0,188.9276,0.92,0.1792,0.1475,-0.0044,Yes
+Bull_lodging_Jeremiah,Bull,Lodging/residential,5326.5,,0.9896,0.9979,99.0129,,1.5,136.7148,0.7984,0.226,0.1936,0.0439,Yes
+Bull_lodging_Leonard,Bull,Lodging/residential,3831.4,,0.9897,0.9978,79.6327,,9.5,131.7012,0.7354,0.175,0.1609,0.0404,Yes
+Bull_lodging_Lettie,Bull,Lodging/residential,3683.4,,0.9894,0.9983,81.6833,,10.0,117.7058,0.92,0.1792,0.1647,0.0013,Yes
+Bull_lodging_Melissa,Bull,Lodging/residential,27992.3,,0.9896,0.9979,80.404,,12.5,133.8817,0.9004,0.1388,0.1231,0.0345,Yes
+Bull_lodging_Perry,Bull,Lodging/residential,6480.4,,0.9897,0.9982,71.2991,,15.5,178.1915,0.9084,0.1893,0.1577,-0.0029,Yes
+Bull_lodging_Terence,Bull,Lodging/residential,3780.9,,0.8541,0.8757,,,11.0,134.507,0.5982,0.2204,0.2011,0.0446,Yes
+Bull_lodging_Travis,Bull,Lodging/residential,69275.1,,0.9873,0.9978,102.8627,,13.0,121.0117,0.8116,0.1405,0.1241,-0.0601,Yes
+Bull_lodging_Xavier,Bull,Lodging/residential,750.6,,0.9897,,109.8927,,,,,0.5499,0.3333,0.0107,No
+Bull_office_Anne,Bull,Office,1499.0,,0.9887,0.9979,118.8073,0.8261,3.5,110.3144,0.7566,0.0855,0.1268,-0.0527,Yes
+Bull_office_Chantel,Bull,Office,9654.9,,0.9852,0.9981,143.3006,0.7706,15.0,209.672,0.8657,0.2681,0.261,0.1443,No
+Bull_office_Claudia,Bull,Office,2272.7,,0.9896,,129.2193,0.9714,,,,0.0573,0.0968,-0.0225,Yes
+Bull_office_Debbie,Bull,Office,4782.9,,0.99,0.9982,54.1296,0.4,15.5,212.9834,0.8767,0.1612,0.1722,-0.0156,Yes
+Bull_office_Efren,Bull,Office,8005.2,,0.9896,0.9696,54.2072,0.3571,12.0,148.4458,0.6882,0.21,0.199,-0.0415,Yes
+Bull_office_Ella,Bull,Office,821.0,,0.9868,,748.3654,1.0441,,,,0.1462,0.1289,-0.0493,Yes
+Bull_office_Hilton,Bull,Office,743.6,,0.9881,,75.9555,0.75,,,,0.1457,0.1861,-0.0453,Yes
+Bull_office_Ivette,Bull,Office,3229.1,,0.9888,,66.5206,0.7,,,,0.1656,0.1387,0.0391,Yes
+Bull_office_Lilla,Bull,Office,16890.2,,0.9898,0.9979,240.2051,0.6726,13.0,104.7887,0.8507,0.0839,0.0826,-0.0151,Yes
+Bull_office_Mai,Bull,Office,792.0,,0.0748,0.9929,,,12.0,56.6507,0.5563,,,,
+Bull_office_Marco,Bull,Office,3165.4,,0.9889,,150.7456,0.6,,,,0.3014,0.2433,-0.0077,Yes
+Bull_office_Myron,Bull,Office,5583.1,,0.9799,0.9986,103.4329,0.5,10.5,267.4513,0.9484,0.1301,0.1309,0.0454,Yes
+Bull_office_Nicolas,Bull,Office,1943.3,,0.9758,,85.9927,1.2222,,,,0.2094,0.2439,-0.1442,No
+Bull_office_Rob,Bull,Office,30885.3,,0.9897,0.9986,77.3453,0.5285,12.5,125.9883,0.9404,0.1193,0.1225,-0.0235,Yes
+Bull_office_Sally,Bull,Office,7705.3,,0.9773,0.9977,97.7622,0.428,12.0,112.8073,0.519,0.2168,0.2218,-0.0738,Yes
+Bull_office_Trevor,Bull,Office,3546.4,,0.9805,0.9978,128.3724,0.6338,14.5,179.1623,0.8794,,,,
+Bull_office_Yvonne,Bull,Office,18019.5,,0.9896,0.9892,78.843,0.4958,9.0,117.7278,0.9274,0.12,0.1186,-0.0334,Yes
+Bull_public_Hyun,Bull,Public services,45791.7,,0.9895,0.9985,85.8609,,7.5,109.3221,0.8749,0.0962,0.1095,0.0184,Yes
+Bull_public_Jefferson,Bull,Public services,6015.4,,0.9896,0.9978,56.1266,,12.0,59.8962,0.7565,0.17,0.1703,-0.0096,Yes
+Bull_services_Jeanmarie,Bull,Services,32149.6,,0.99,,9.7686,,,,,0.5373,0.5302,-0.4989,No
+Bull_services_Juanita,Bull,Services,44779.2,,0.9894,,24.0775,,,,,0.106,0.1102,-0.06,Yes
+Bull_services_Nadine,Bull,Services,36198.8,,0.9898,,26.9627,,,,,0.1656,0.1731,-0.1474,No
+Bull_services_Rachelle,Bull,Services,34691.5,,0.99,,22.5864,,,,,0.3785,0.3863,-0.3543,No
+Bull_services_Winford,Bull,Services,19904.7,,0.99,,18.4197,,,,,0.3461,0.3326,-0.2735,No
+Cockatoo_assembly_Britt,Cockatoo,Entertainment/public assembly,1435.4,1948,0.0354,,,,,,,,,,
+Cockatoo_assembly_Doyle,Cockatoo,Entertainment/public assembly,18491.1,1949,0.9871,0.9301,120.0094,,4.0,5.0507,0.8369,0.1692,0.1555,-0.0091,Yes
+Cockatoo_assembly_Ed,Cockatoo,Entertainment/public assembly,8833.1,1975,0.9871,,137.7665,,,,,0.4051,0.4615,-0.3162,No
+Cockatoo_assembly_Emilio,Cockatoo,Entertainment/public assembly,6381.8,1956,0.9869,0.6155,346.0603,,,,,0.2239,0.198,-0.0877,Yes
+Cockatoo_assembly_Evelyn,Cockatoo,Entertainment/public assembly,1822.7,1914,0.9838,,33.0322,,,,,0.577,0.5641,-0.1043,No
+Cockatoo_assembly_Fernanda,Cockatoo,Entertainment/public assembly,7074.8,1963,0.9871,,103.2672,,,,,0.1683,0.14,-0.011,Yes
+Cockatoo_assembly_Genoveva,Cockatoo,Entertainment/public assembly,1519.1,2002,0.9868,0.5154,80.0471,,,,,0.3343,0.3096,-0.1012,No
+Cockatoo_assembly_Griselda,Cockatoo,Entertainment/public assembly,2671.9,2007,0.9871,0.9538,128.2263,,10.5,257.163,0.8851,0.2625,0.2749,0.0597,Yes
+Cockatoo_assembly_Heath,Cockatoo,Entertainment/public assembly,10361.5,1988,0.9871,,84.4365,,,,,0.7625,0.7661,-0.6205,No
+Cockatoo_assembly_Meredith,Cockatoo,Entertainment/public assembly,8696.5,1951,0.9854,0.9744,75.5126,,10.5,35.3055,0.8304,0.3338,0.3425,0.2309,No
+Cockatoo_assembly_Mimi,Cockatoo,Entertainment/public assembly,1046.6,1997,0.4917,,,,,,,,,,
+Cockatoo_assembly_Pierre,Cockatoo,Entertainment/public assembly,4941.9,1953,0.9871,,28.3971,,,,,0.183,0.1873,0.1148,No
+Cockatoo_assembly_Ralph,Cockatoo,Entertainment/public assembly,14416.4,1915,0.9869,,11.9495,,,,,,,,
+Cockatoo_assembly_Rodger,Cockatoo,Entertainment/public assembly,7621.3,1975,0.9871,0.9743,88.0717,,15.0,90.9612,0.0917,0.2976,0.3074,-0.2511,No
+Cockatoo_assembly_Tabitha,Cockatoo,Entertainment/public assembly,1589.0,1953,0.9864,0.9413,70.0979,,8.0,1022.3606,0.9654,0.2683,0.2866,0.1294,No
+Cockatoo_assembly_Valencia,Cockatoo,Entertainment/public assembly,14112.0,1990,0.9869,,59.6407,,,,,0.6347,0.5239,-0.2304,No
+Cockatoo_education_Amira,Cockatoo,Education,2641.4,1933,0.9739,,161.1775,0.7951,,,,0.3074,0.3035,0.0727,No
+Cockatoo_education_Arlen,Cockatoo,Education,3745.0,1913,0.985,,185.4795,0.5993,,,,0.2721,0.2648,-0.1168,No
+Cockatoo_education_Brendan,Cockatoo,Education,10856.1,1978,0.9871,0.4392,53.5944,0.6914,,,,0.1332,0.1452,-0.106,No
+Cockatoo_education_Brigitte,Cockatoo,Education,25998.0,2008,0.987,0.9242,243.201,0.6773,10.0,25.9172,0.932,0.0505,0.0515,0.0214,Yes
+Cockatoo_education_Charity,Cockatoo,Education,21726.6,1921,0.9865,0.9712,104.4618,0.8244,1.5,5.6206,0.7726,0.0929,0.0949,-0.0742,Yes
+Cockatoo_education_Christi,Cockatoo,Education,2158.3,,0.7108,0.9539,,,7.5,25.1196,0.6264,,,,
+Cockatoo_education_Claudine,Cockatoo,Education,2609.1,1913,0.987,,128.1373,1.0507,,,,0.1304,0.1209,-0.0377,Yes
+Cockatoo_education_Clifton,Cockatoo,Education,5292.6,1967,0.9864,0.9318,2.1983,0.8333,9.0,57.2351,0.953,0.067,0.0974,0.0114,Yes
+Cockatoo_education_Collin,Cockatoo,Education,5248.7,1957,0.9865,,366.2334,0.6712,,,,0.1776,0.1722,0.1247,No
+Cockatoo_education_Deloris,Cockatoo,Education,3079.5,1967,0.9868,,211.8135,0.8159,,,,0.0911,0.0969,-0.0338,Yes
+Cockatoo_education_Doreen,Cockatoo,Education,8477.7,,0.9871,0.2226,94.376,0.6803,,,,0.1265,0.1441,0.0622,Yes
+Cockatoo_education_Erik,Cockatoo,Education,13051.8,1961,0.9841,0.9717,111.4378,0.7581,8.0,58.7193,0.9046,0.114,0.0854,0.005,Yes
+Cockatoo_education_Ernesto,Cockatoo,Education,11568.4,1967,,,,,,,,,,,
+Cockatoo_education_Eunice,Cockatoo,Education,12195.5,2010,0.9862,0.9736,284.2058,0.5551,11.5,167.2271,0.9047,0.1047,0.099,0.0208,Yes
+Cockatoo_education_Evangeline,Cockatoo,Education,9795.1,2014,0.74,0.0,,,,,,,,,
+Cockatoo_education_Flora,Cockatoo,Education,13913.3,2004,0.9871,0.7542,545.1341,0.9438,8.5,3.7851,0.8494,0.0406,0.0497,-0.008,Yes
+Cockatoo_education_Gussie,Cockatoo,Education,2800.4,1951,0.9865,,963.1776,0.7738,,,,0.0745,0.0818,0.0491,Yes
+Cockatoo_education_Helene,Cockatoo,Education,3130.4,1948,0.987,0.946,300.4505,0.7832,10.0,567.9718,0.9469,0.223,0.2365,-0.1832,No
+Cockatoo_education_Jack,Cockatoo,Education,2918.5,1912,0.9868,,20.6882,0.4977,,,,0.2789,0.2871,-0.192,No
+Cockatoo_education_Janet,Cockatoo,Education,29946.4,1995,0.9871,0.9744,290.9498,0.7691,10.5,160.8894,0.9407,0.0718,0.0622,-0.0062,Yes
+Cockatoo_education_Joeann,Cockatoo,Education,10360.4,1968,0.9784,,321.0639,0.4828,,,,0.2764,0.2688,-0.0795,Yes
+Cockatoo_education_Joel,Cockatoo,Education,887.4,1961,0.9871,,57.1805,0.6544,,,,0.1863,0.1827,-0.1027,No
+Cockatoo_education_Jon,Cockatoo,Education,10589.8,1923,0.9869,0.9743,86.45,0.6101,10.5,110.3025,0.9064,0.3308,0.3291,-0.1611,No
+Cockatoo_education_Julia,Cockatoo,Education,3758.9,2002,0.9854,,78.1425,0.6918,,,,0.1835,0.1835,0.0474,Yes
+Cockatoo_education_Julio,Cockatoo,Education,9116.1,2011,0.9871,,164.349,0.9244,,,,0.1266,0.1245,-0.0348,Yes
+Cockatoo_education_June,Cockatoo,Education,9811.7,1967,0.9871,0.9716,92.2012,0.6857,12.0,178.9973,0.9014,0.0758,0.0888,-0.005,Yes
+Cockatoo_education_Latrice,Cockatoo,Education,1940.7,1976,0.1282,0.9537,,,11.0,646.9552,0.9516,,,,
+Cockatoo_education_Laurence,Cockatoo,Education,4403.4,1912,0.987,0.9743,144.4784,0.5182,11.5,601.4869,0.9438,0.4076,0.4151,0.0433,No
+Cockatoo_education_Lionel,Cockatoo,Education,11660.0,1974,0.9871,0.9232,250.2526,0.8036,11.0,78.9784,0.9226,0.0667,0.0573,-0.0076,Yes
+Cockatoo_education_Magdalena,Cockatoo,Education,846.4,1958,0.9869,0.5377,110.0709,0.7267,,,,0.4921,0.4818,-0.0371,No
+Cockatoo_education_Marva,Cockatoo,Education,10123.7,1990,0.9871,,138.9828,0.3958,,,,0.1773,0.1799,0.04,Yes
+Cockatoo_education_Maynard,Cockatoo,Education,443.4,,0.9868,0.0,407.7927,0.705,,,,0.369,0.3685,-0.0005,No
+Cockatoo_education_Mayra,Cockatoo,Education,11546.8,1904,0.9871,0.9743,52.7959,0.5692,9.0,46.9159,0.9258,,,,
+Cockatoo_education_Melanie,Cockatoo,Education,3240.0,1993,0.9866,,48.8172,0.5391,,,,0.4981,0.5806,0.0617,No
+Cockatoo_education_Minh,Cockatoo,Education,4697.8,,0.9829,0.9743,83.6795,0.8134,11.5,8.4956,0.8941,0.17,0.1624,0.0124,Yes
+Cockatoo_education_Nelda,Cockatoo,Education,6930.5,1984,0.9871,0.9742,143.9866,0.807,12.5,149.2624,0.9268,0.196,0.1987,-0.1626,No
+Cockatoo_education_Noah,Cockatoo,Education,16163.5,1986,,,,,,,,,,,
+Cockatoo_education_Oliver,Cockatoo,Education,16780.6,1933,0.9871,,86.5406,0.7068,,,,0.1044,0.0967,-0.0078,Yes
+Cockatoo_education_Orlando,Cockatoo,Education,15887.2,1930,0.9871,0.9719,131.5059,0.7178,7.0,17.1576,0.8715,0.1162,0.1126,0.0203,Yes
+Cockatoo_education_Priscilla,Cockatoo,Education,1513.3,1957,,0.9742,,,10.5,207.1764,0.8657,,,,
+Cockatoo_education_Rita,Cockatoo,Education,1704.0,1960,0.987,0.9712,66.7436,0.4723,11.5,160.6795,0.9287,0.1981,0.2029,0.039,Yes
+Cockatoo_education_Shawn,Cockatoo,Education,4453.2,,0.9871,,241.4947,0.6754,,,,0.1681,0.1705,0.0333,Yes
+Cockatoo_education_Sheryl,Cockatoo,Education,14927.0,1968,0.9871,,269.701,0.7717,,,,0.0666,0.0659,-0.0517,Yes
+Cockatoo_education_Terrence,Cockatoo,Education,18954.9,2010,0.9856,0.9742,206.6149,0.8094,11.5,128.6811,0.9317,0.0858,0.0881,0.0619,Yes
+Cockatoo_education_Tyler,Cockatoo,Education,19928.2,1990,0.987,,331.7194,0.8693,,,,0.0531,0.0625,-0.0489,Yes
+Cockatoo_education_Victoria,Cockatoo,Education,399.3,,0.9848,,104.8483,0.9086,,,,0.2301,0.2076,0.0059,Yes
+Cockatoo_health_Ashlie,Cockatoo,Healthcare,4223.8,1990,,0.9742,,,5.0,94.1778,0.9158,,,,
+Cockatoo_industrial_Elina,Cockatoo,Manufacturing/industrial,735.7,1970,,0.5679,,,,,,,,,
+Cockatoo_industrial_Nathaniel,Cockatoo,Manufacturing/industrial,10360.4,1968,0.9784,,71.268,,,,,0.4907,0.4303,0.0093,No
+Cockatoo_industrial_Sarita,Cockatoo,Manufacturing/industrial,1050.0,1937,0.9871,,129.565,,,,,0.2263,0.2451,0.0818,Yes
+Cockatoo_lodging_Aimee,Cockatoo,Lodging/residential,1966.6,1928,0.9865,0.9741,152.7322,,9.5,75.0235,0.7448,0.2112,0.186,0.0309,Yes
+Cockatoo_lodging_Albert,Cockatoo,Lodging/residential,9162.5,,0.9871,0.5454,70.3056,,,,,0.2143,0.174,0.0733,Yes
+Cockatoo_lodging_Alicia,Cockatoo,Lodging/residential,3673.2,1953,0.987,0.6224,54.7101,,,,,0.2332,0.2451,-0.1472,No
+Cockatoo_lodging_Ana,Cockatoo,Lodging/residential,1885.1,1925,0.987,0.4938,61.7442,,,,,0.2882,0.2511,0.0315,Yes
+Cockatoo_lodging_Carmen,Cockatoo,Lodging/residential,3761.8,1975,0.9871,,42.7701,,,,,0.3292,0.2883,0.0826,Yes
+Cockatoo_lodging_Cletus,Cockatoo,Lodging/residential,15497.5,1929,0.9863,0.3389,46.9223,,,,,0.2036,0.178,-0.0244,Yes
+Cockatoo_lodging_Elvia,Cockatoo,Lodging/residential,13962.8,1987,0.9871,,163.2483,,,,,0.1347,0.1296,0.0172,Yes
+Cockatoo_lodging_Emory,Cockatoo,Lodging/residential,15681.2,1946,0.9864,0.9743,44.9955,,12.5,164.0908,0.9061,0.2252,0.1852,-0.0017,Yes
+Cockatoo_lodging_Eric,Cockatoo,Lodging/residential,3830.9,1975,0.9871,,44.1942,,,,,0.3479,0.3059,-0.0035,No
+Cockatoo_lodging_Fritz,Cockatoo,Lodging/residential,1856.6,1914,,0.5347,,,,,,,,,
+Cockatoo_lodging_Homer,Cockatoo,Lodging/residential,12046.2,1941,0.9871,,195.7683,,,,,0.0688,0.0729,0.0189,Yes
+Cockatoo_lodging_Jarrod,Cockatoo,Lodging/residential,6100.3,1975,0.913,0.0,64.5151,,,,,1.0586,1.0091,-0.7581,No
+Cockatoo_lodging_Javier,Cockatoo,Lodging/residential,12411.3,1961,0.9871,,65.8316,,,,,0.2058,0.1893,-0.0138,Yes
+Cockatoo_lodging_Jim,Cockatoo,Lodging/residential,6131.5,1975,0.9871,0.9581,69.6499,,18.0,1.2157,0.017,0.1859,0.1616,-0.1011,No
+Cockatoo_lodging_Jimmie,Cockatoo,Lodging/residential,2766.2,2001,0.8842,,,,,,,0.1126,0.1061,-0.0417,Yes
+Cockatoo_lodging_Johnathan,Cockatoo,Lodging/residential,3774.6,1975,0.9871,,21.123,,,,,0.2345,0.1724,0.033,Yes
+Cockatoo_lodging_Josephine,Cockatoo,Lodging/residential,7287.1,2004,0.9862,,96.8117,,,,,0.3198,0.281,-0.0106,Yes
+Cockatoo_lodging_Judi,Cockatoo,Lodging/residential,1846.5,1932,0.9871,,73.7382,,,,,0.3779,0.3615,0.0662,No
+Cockatoo_lodging_Katharine,Cockatoo,Lodging/residential,5707.9,1903,0.987,0.9715,41.6081,,20.0,85.5174,0.291,0.2414,0.2123,0.0448,Yes
+Cockatoo_lodging_Kerri,Cockatoo,Lodging/residential,8949.9,1913,0.9152,0.4848,18.0026,,,,,,,,
+Cockatoo_lodging_Kyle,Cockatoo,Lodging/residential,13275.9,2007,0.9871,0.963,154.5705,,12.5,54.3101,0.9319,0.2228,0.1922,0.0146,Yes
+Cockatoo_lodging_Lana,Cockatoo,Lodging/residential,4541.2,1902,0.9862,0.8868,64.9856,,9.5,103.8948,0.9369,0.2477,0.2008,-0.0083,Yes
+Cockatoo_lodging_Linwood,Cockatoo,Lodging/residential,3837.1,1975,0.9871,,40.5214,,,,,0.3147,0.274,-0.0432,Yes
+Cockatoo_lodging_Lynne,Cockatoo,Lodging/residential,12683.3,2005,0.9871,0.0,88.2505,,,,,0.2063,0.1976,0.0131,Yes
+Cockatoo_lodging_Mandy,Cockatoo,Lodging/residential,1698.0,1965,0.9866,,62.6694,,,,,0.1706,0.1887,-0.0129,Yes
+Cockatoo_lodging_Olga,Cockatoo,Lodging/residential,3758.0,1975,0.9871,,164.2874,,,,,0.4785,0.298,-0.0173,Yes
+Cockatoo_lodging_Raphael,Cockatoo,Lodging/residential,7724.0,2006,0.9871,0.9741,112.0134,,9.5,96.4211,0.9455,0.2639,0.232,0.0666,Yes
+Cockatoo_lodging_Tesha,Cockatoo,Lodging/residential,2239.2,1964,0.9866,,83.6122,,,,,0.2399,0.242,0.0026,Yes
+Cockatoo_lodging_Tessie,Cockatoo,Lodging/residential,15727.5,2006,0.9868,0.9741,128.7872,,12.0,49.3724,0.9143,0.2619,0.2279,0.0205,Yes
+Cockatoo_office_Ada,Cockatoo,Office,4952.0,1981,0.959,,765.1762,0.811,,,,,,,
+Cockatoo_office_Alton,Cockatoo,Office,3972.1,,0.9871,0.9711,221.1422,0.5868,0.0,63.1373,0.9351,0.1573,0.1597,0.0523,Yes
+Cockatoo_office_Christy,Cockatoo,Office,17376.7,1973,0.9869,,101.7812,0.6688,,,,0.1507,0.1565,0.1154,No
+Cockatoo_office_Delores,Cockatoo,Office,7861.0,1963,0.9871,0.9718,80.7305,0.6396,10.5,24.4045,0.8903,0.1005,0.1034,-0.0018,Yes
+Cockatoo_office_Elbert,Cockatoo,Office,3772.9,,0.985,0.8576,66.1926,0.6166,9.5,55.895,0.9108,0.1825,0.1742,-0.0829,Yes
+Cockatoo_office_Gail,Cockatoo,Office,2909.4,1913,0.9866,0.9716,61.9,0.5044,12.5,265.3876,0.8433,0.2724,0.2444,-0.0889,Yes
+Cockatoo_office_Georgia,Cockatoo,Office,14672.4,1932,0.9871,0.9742,141.2101,0.6895,0.0,4.4709,0.7083,0.1281,0.1283,-0.0686,Yes
+Cockatoo_office_Giovanni,Cockatoo,Office,10710.6,1957,0.9866,0.9679,101.9824,0.6877,6.5,47.4021,0.9039,0.1712,0.1636,-0.1116,No
+Cockatoo_office_Jimmy,Cockatoo,Office,1369.8,1910,0.9871,0.9272,79.728,0.4325,12.0,220.8745,0.8975,0.4088,0.3865,-0.2053,No
+Cockatoo_office_Jodie,Cockatoo,Office,2884.9,1915,0.9865,0.8951,161.6283,0.718,7.5,1.733,0.6235,0.1819,0.1312,0.0001,Yes
+Cockatoo_office_Kristin,Cockatoo,Office,4603.6,1963,0.9865,0.9693,217.6665,0.8146,12.5,242.971,0.9455,0.1017,0.105,0.0812,Yes
+Cockatoo_office_Laila,Cockatoo,Office,10254.6,1985,0.9871,0.9743,188.104,0.7489,7.5,95.7469,0.9227,0.0603,0.0681,-0.0233,Yes
+Cockatoo_office_Lorraine,Cockatoo,Office,1070.6,1994,0.9855,0.924,51.0335,1.3299,4.0,230.1381,0.8379,0.3477,0.3481,-0.1921,No
+Cockatoo_office_Margaret,Cockatoo,Office,8572.3,2001,0.9872,,3.2272,0.7808,,,,0.2139,0.2198,-0.0293,Yes
+Cockatoo_office_Nola,Cockatoo,Office,14833.1,1956,,0.9742,,,10.5,14.7977,0.8635,,,,
+Cockatoo_office_Paige,Cockatoo,Office,12151.2,1933,0.9871,0.9127,76.1066,0.5689,10.5,11.446,0.8544,0.1484,0.146,-0.0729,Yes
+Cockatoo_office_Pansy,Cockatoo,Office,8173.3,1947,0.9871,0.9712,58.1722,0.4809,12.0,76.819,0.9144,0.1251,0.1282,-0.0003,Yes
+Cockatoo_office_Rodney,Cockatoo,Office,4364.7,1962,0.9871,0.9719,257.8098,0.4655,12.0,16.3965,0.7315,0.1301,0.1275,-0.0461,Yes
+Cockatoo_office_Roxanna,Cockatoo,Office,2008.4,,0.9866,0.9742,33.181,0.7337,14.0,936.8605,0.9111,0.1943,0.1847,-0.0438,Yes
+Cockatoo_public_Caleb,Cockatoo,Public services,12710.7,1953,0.9861,,117.8328,,,,,0.2334,0.2342,-0.1342,No
+Cockatoo_public_Chiquita,Cockatoo,Public services,9247.7,1993,0.9865,,83.2525,,,,,0.1208,0.1278,0.0071,Yes
+Cockatoo_public_Harland,Cockatoo,Public services,4698.8,1956,0.9864,,93.5952,,,,,0.1314,0.1456,-0.0081,Yes
+Cockatoo_public_Leah,Cockatoo,Public services,22299.1,1960,0.9871,0.6992,66.0181,,,,,0.1341,0.1337,0.0003,Yes
+Cockatoo_public_Shad,Cockatoo,Public services,10345.7,2000,0.9864,,103.4537,,,,,0.2185,0.215,-0.1358,No
+Cockatoo_public_Valerie,Cockatoo,Public services,22582.1,1965,0.9871,0.9717,175.4004,,13.0,89.2057,0.8622,0.1125,0.1141,0.0532,Yes
+Cockatoo_religion_Diedre,Cockatoo,Religious worship,2062.5,,0.9872,0.9743,20.6434,,6.0,29.1137,0.8667,0.6836,0.6895,-0.4493,No
+Cockatoo_science_Rex,Cockatoo,Technology/science,5583.5,1912,0.9869,0.9743,285.08,,12.0,660.4034,0.9178,0.1122,0.1205,-0.0485,Yes
+Cockatoo_utility_Kimiko,Cockatoo,Utility,378.2,1990,0.8045,,,,,,,0.4398,0.4406,-0.1153,No
+Cockatoo_utility_Sherri,Cockatoo,Utility,6960.5,1940,0.9866,,67.2368,,,,,0.2058,0.2028,-0.1147,No
+Crow_education_Kate,Crow,Education,6320.2,,0.7701,0.2508,,,,,,0.1268,0.132,0.0575,Yes
+Crow_education_Keisha,Crow,Education,14173.2,,0.8561,0.3353,,,,,,0.0727,0.0691,0.0106,Yes
+Crow_education_Marlin,Crow,Education,7561.4,,0.8958,0.2292,,,,,,0.5096,0.2341,-0.0489,Yes
+Crow_education_Omer,Crow,Education,11857.4,,0.8561,0.3798,,,,,,0.1599,0.1513,-0.0597,Yes
+Crow_education_Winston,Crow,Education,8659.1,,0.8955,0.4038,,,,,,0.3659,0.191,0.0583,Yes
+Eagle_assembly_Benny,Eagle,Entertainment/public assembly,4642.8,,0.9934,,86.35,,,,,0.3643,0.3503,-0.1586,No
+Eagle_assembly_Candice,Eagle,Entertainment/public assembly,7867.8,,0.9971,0.0,46.1122,,,,,1.1173,1.099,0.0507,No
+Eagle_assembly_Estelle,Eagle,Entertainment/public assembly,1723.4,,0.9969,0.0,57.3731,,,,,0.344,0.3415,-0.0371,No
+Eagle_assembly_Herbert,Eagle,Entertainment/public assembly,7691.3,,0.9913,,77.3578,,,,,0.345,0.319,-0.0244,No
+Eagle_assembly_Ian,Eagle,Entertainment/public assembly,34376.3,,0.9973,0.0,118.3345,,,,,0.3086,0.3005,0.0695,No
+Eagle_assembly_Josie,Eagle,Entertainment/public assembly,6827.3,,0.9947,0.0,286.1547,,,,,0.3623,0.3904,0.279,No
+Eagle_assembly_Lacy,Eagle,Entertainment/public assembly,15467.3,,0.9889,0.0,65.9567,,,,,0.1781,0.1796,-0.096,Yes
+Eagle_assembly_Latrina,Eagle,Entertainment/public assembly,26702.1,,0.8841,0.0,,,,,,0.6245,0.5752,0.2042,No
+Eagle_assembly_Margret,Eagle,Entertainment/public assembly,16797.4,,0.9917,0.0,183.1985,,,,,0.3089,0.3109,-0.2328,No
+Eagle_assembly_Noel,Eagle,Entertainment/public assembly,3972.1,,0.0,,,,,,,,,,
+Eagle_assembly_Portia,Eagle,Entertainment/public assembly,3211.2,,0.9971,,354.1735,,,,,0.3661,0.2272,0.0112,Yes
+Eagle_education_Alberto,Eagle,Education,15894.2,,0.9438,0.0,259.5957,0.8684,,,,0.0575,0.0623,0.0279,Yes
+Eagle_education_April,Eagle,Education,7144.5,,0.0723,0.0,,,,,,,,,
+Eagle_education_Brianne,Eagle,Education,6857.4,,0.9803,,554.8548,0.9907,,,,,,,
+Eagle_education_Brooke,Eagle,Education,25384.3,,0.9852,0.0,314.7758,0.9531,,,,0.0565,0.0578,0.004,Yes
+Eagle_education_Cassie,Eagle,Education,3066.9,,0.2267,0.0,,,,,,,,,
+Eagle_education_Edith,Eagle,Education,7427.5,,0.9963,,206.8375,0.7398,,,,0.2187,0.1685,-0.0014,Yes
+Eagle_education_Eileen,Eagle,Education,2600.8,,0.9285,0.0,148.7005,0.9137,,,,0.1561,0.1553,0.0488,Yes
+Eagle_education_Jewell,Eagle,Education,16845.9,,0.9492,0.0,125.4172,0.964,,,,0.115,0.1063,-0.0236,Yes
+Eagle_education_Lino,Eagle,Education,12911.4,,0.9963,0.0,128.7772,0.8853,,,,0.2134,0.1684,-0.0115,Yes
+Eagle_education_Luther,Eagle,Education,10799.9,,0.9958,0.0,391.6695,0.9815,,,,0.072,0.0745,0.0366,Yes
+Eagle_education_Maragret,Eagle,Education,1228.2,,0.9952,,164.0719,1.0,,,,0.1447,0.1524,0.0544,Yes
+Eagle_education_Norah,Eagle,Education,9089.4,,0.993,0.0,484.3467,0.9842,,,,0.0577,0.0697,0.0249,Yes
+Eagle_education_Paul,Eagle,Education,4008.1,,0.9436,0.0,63.2187,0.8642,,,,,,,
+Eagle_education_Peter,Eagle,Education,41103.8,,0.9737,0.0,324.6191,0.9211,,,,0.0702,0.0763,-0.0417,Yes
+Eagle_education_Petra,Eagle,Education,2320.6,,0.9971,0.0,260.5324,0.9706,,,,0.1247,0.1386,0.0559,Yes
+Eagle_education_Raul,Eagle,Education,15255.2,,0.9969,0.0,380.2623,0.9162,,,,0.053,0.0578,0.0147,Yes
+Eagle_education_Roman,Eagle,Education,18621.7,,0.9887,0.0,328.4573,0.9008,,,,0.0518,0.0578,0.01,Yes
+Eagle_education_Samantha,Eagle,Education,12518.5,,0.9987,0.0,181.5519,0.9714,,,,0.1307,0.135,-0.0627,Yes
+Eagle_education_Shana,Eagle,Education,2359.8,,0.9439,0.0,186.4765,0.88,,,,0.048,0.0746,0.0316,Yes
+Eagle_education_Shanna,Eagle,Education,9718.0,,0.9971,0.0,272.1789,0.9556,,,,0.1757,0.1322,0.0155,Yes
+Eagle_education_Shante,Eagle,Education,21566.4,,0.9965,0.0,256.4605,0.9268,,,,0.0399,0.045,0.0187,Yes
+Eagle_education_Sheena,Eagle,Education,4277.0,,0.9436,0.0,63.2187,0.8642,,,,,,,
+Eagle_education_Sherrill,Eagle,Education,18064.2,,0.9959,0.0,334.4908,0.9093,,,,0.0421,0.0538,-0.0193,Yes
+Eagle_education_Teresa,Eagle,Education,5628.2,,0.9976,0.0,154.3971,0.9148,,,,0.124,0.1432,-0.0476,Yes
+Eagle_education_Wesley,Eagle,Education,6604.3,,0.9971,0.0,156.5994,0.7273,,,,0.312,0.3152,-0.1704,No
+Eagle_education_Will,Eagle,Education,5782.5,,0.9962,0.0,169.8826,0.9157,,,,0.0743,0.0856,-0.0175,Yes
+Eagle_food_Jennifer,Eagle,Food sales and service,3307.8,,0.7313,0.0,,,,,,,,,
+Eagle_food_Kay,Eagle,Food sales and service,6491.7,,0.9539,0.0,255.6998,,,,,0.2834,0.2567,0.0048,Yes
+Eagle_health_Amy,Eagle,Healthcare,5238.6,,0.997,0.0,137.0868,,,,,0.2359,0.2339,0.0514,Yes
+Eagle_health_Athena,Eagle,Healthcare,18040.6,,0.9968,0.0,171.1907,,,,,,,,
+Eagle_health_Gregoria,Eagle,Healthcare,18580.6,,0.6018,0.0,,,,,,,,,
+Eagle_health_Jodi,Eagle,Healthcare,22083.4,,0.9973,0.0,69.4657,,,,,0.1178,0.118,-0.0511,Yes
+Eagle_health_Lucinda,Eagle,Healthcare,1161.3,,0.9927,,4391.7413,,,,,0.11,0.0948,0.0325,Yes
+Eagle_health_Margo,Eagle,Healthcare,2379.2,,0.9424,0.0,216.6801,,,,,0.0514,0.091,0.0321,Yes
+Eagle_health_Reba,Eagle,Healthcare,19089.0,,0.9971,0.0,202.8413,,,,,0.171,0.1687,0.1452,No
+Eagle_health_Reuben,Eagle,Healthcare,12083.6,,0.9687,0.0,154.7487,,,,,0.1311,0.1273,-0.0865,Yes
+Eagle_health_Trisha,Eagle,Healthcare,6376.6,,0.9945,,412.0665,,,,,0.1339,0.1282,-0.0618,Yes
+Eagle_health_Vincenza,Eagle,Healthcare,3284.5,,0.9945,0.0,141.8446,,,,,0.1598,0.1702,-0.004,Yes
+Eagle_lodging_Andy,Eagle,Lodging/residential,6205.4,,0.9983,0.0,75.7593,,,,,0.2944,0.2531,-0.0421,Yes
+Eagle_lodging_Blake,Eagle,Lodging/residential,3512.0,,0.3872,0.0,,,,,,,,,
+Eagle_lodging_Casey,Eagle,Lodging/residential,6132.8,,0.9971,0.0,111.6707,,,,,0.232,0.2025,0.0104,Yes
+Eagle_lodging_Dawn,Eagle,Lodging/residential,5785.9,,0.9971,0.0,111.3229,,,,,0.2253,0.1969,-0.0017,Yes
+Eagle_lodging_Edgardo,Eagle,Lodging/residential,5392.2,,0.9971,0.0,80.7534,,,,,0.266,0.2423,-0.0138,Yes
+Eagle_lodging_Garland,Eagle,Lodging/residential,6700.0,,0.0,,,,,,,,,,
+Eagle_lodging_Stephanie,Eagle,Lodging/residential,6967.7,,0.9951,0.0,99.9415,,,,,0.1746,0.1492,0.0059,Yes
+Eagle_lodging_Terri,Eagle,Lodging/residential,7422.9,,0.9941,0.0,128.475,,,,,0.3087,0.2452,-0.0212,Yes
+Eagle_lodging_Tressa,Eagle,Lodging/residential,5032.7,,0.9971,0.0,104.7036,,,,,0.2458,0.2539,-0.1565,No
+Eagle_lodging_Trina,Eagle,Lodging/residential,5320.9,,0.9971,0.0,77.4387,,,,,0.2933,0.2709,-0.0064,Yes
+Eagle_office_Amanda,Eagle,Office,8487.9,,0.8732,,,,,,,0.2119,0.2054,-0.1312,No
+Eagle_office_Amie,Eagle,Office,9581.8,,0.0056,,,,,,,,,,
+Eagle_office_Bridgett,Eagle,Office,5692.5,,0.9909,,291.0209,0.921,,,,0.1614,0.1249,-0.0611,Yes
+Eagle_office_Chantelle,Eagle,Office,2202.0,,0.8179,0.0,,,,,,0.3153,0.3071,-0.1103,No
+Eagle_office_Chauncey,Eagle,Office,22068.7,,0.945,0.0,222.1724,0.826,,,,0.0795,0.0866,0.0274,Yes
+Eagle_office_Dallas,Eagle,Office,3522.6,,0.9862,,126.1577,0.8801,,,,0.3052,0.2462,-0.0406,Yes
+Eagle_office_Damian,Eagle,Office,10606.4,,0.9934,0.0,152.0986,0.7626,,,,0.1391,0.1458,0.0525,Yes
+Eagle_office_Demetra,Eagle,Office,9670.2,,0.9971,0.0,137.1768,0.9476,,,,0.1802,0.1796,-0.0253,Yes
+Eagle_office_Donovan,Eagle,Office,8031.9,,0.9929,0.0,70.9793,0.4896,,,,0.2007,0.208,-0.0324,Yes
+Eagle_office_Efrain,Eagle,Office,3995.5,,0.9971,0.0,94.0225,0.9348,,,,0.3293,0.3433,-0.2722,No
+Eagle_office_Elia,Eagle,Office,6014.8,,0.9966,,200.9778,0.7398,,,,0.2817,0.235,-0.0375,Yes
+Eagle_office_Elias,Eagle,Office,5003.8,,0.9934,0.0,152.0968,0.7626,,,,0.1391,0.1457,0.0551,Yes
+Eagle_office_Elvis,Eagle,Office,3972.1,,0.9967,0.0,109.9855,0.8814,,,,0.2273,0.2266,0.0577,Yes
+Eagle_office_Flossie,Eagle,Office,3989.4,,0.8725,,,,,,,0.1859,0.1728,-0.0567,Yes
+Eagle_office_Francis,Eagle,Office,14807.3,,0.997,0.0,211.9432,0.9611,,,,0.0763,0.0802,0.0374,Yes
+Eagle_office_Freida,Eagle,Office,7246.6,,0.9723,0.0,64.0814,0.7705,,,,0.3596,0.3623,-0.3016,No
+Eagle_office_Henriette,Eagle,Office,2181.5,,0.9954,0.0,123.8711,0.6668,,,,0.2375,0.2413,0.0664,Yes
+Eagle_office_Isidro,Eagle,Office,2217.7,,0.9715,0.0,97.1445,0.3784,,,,0.2527,0.2599,0.1311,No
+Eagle_office_Jackie,Eagle,Office,5737.3,,0.9942,0.0,99.6787,0.8889,,,,0.2018,0.2134,-0.1441,No
+Eagle_office_Jeff,Eagle,Office,1586.5,,0.9971,0.0,243.9613,0.6825,,,,0.2442,0.2616,-0.02,Yes
+Eagle_office_Joette,Eagle,Office,6414.0,,0.9124,,370.8784,0.7739,,,,,,,
+Eagle_office_Katheleen,Eagle,Office,4202.9,,0.9966,,241.0728,0.7565,,,,0.3905,0.4079,0.1351,No
+Eagle_office_Lamont,Eagle,Office,1453.8,,0.9438,0.0,206.4852,0.771,,,,0.1522,0.1603,0.1055,No
+Eagle_office_Lane,Eagle,Office,4675.5,,0.9939,0.0,86.2954,0.8333,,,,0.1442,0.1459,-0.021,Yes
+Eagle_office_Lillian,Eagle,Office,4844.1,,0.9954,0.0,38.3281,0.7983,,,,2.8677,2.8547,-2.8009,No
+Eagle_office_Mable,Eagle,Office,2568.4,,0.9952,0.0,50.9543,0.6525,,,,0.2911,0.2932,-0.1423,No
+Eagle_office_Mandi,Eagle,Office,820.9,,0.9439,0.0,186.4729,0.88,,,,0.048,0.1037,0.0427,Yes
+Eagle_office_Marisela,Eagle,Office,8399.5,,0.9439,0.0,139.9398,0.7271,,,,0.1448,0.1444,-0.0872,Yes
+Eagle_office_Michele,Eagle,Office,6737.0,,0.9217,,217.4168,0.8983,,,,,,,
+Eagle_office_Nereida,Eagle,Office,10746.6,,0.9466,0.0,136.6486,0.7819,,,,0.0832,0.088,0.0136,Yes
+Eagle_office_Norbert,Eagle,Office,5406.6,,0.9438,0.0,159.6278,0.5911,,,,0.1238,0.1312,0.0311,Yes
+Eagle_office_Patrice,Eagle,Office,12050.2,,0.9971,0.0,61.1155,0.659,,,,0.1607,0.1584,-0.0308,Yes
+Eagle_office_Phyllis,Eagle,Office,1994.5,,0.9439,0.0,186.4756,0.88,,,,0.048,0.0777,0.0319,Yes
+Eagle_office_Randolph,Eagle,Office,6038.7,,0.9953,0.0,160.3514,0.5629,,,,0.1667,0.17,0.0031,Yes
+Eagle_office_Remedios,Eagle,Office,4781.8,,0.9441,0.0,166.1453,0.8009,,,,0.078,0.0856,0.0337,Yes
+Eagle_office_Ryan,Eagle,Office,2092.5,,0.9971,0.0,106.1701,0.625,,,,0.214,0.2236,-0.0887,Yes
+Eagle_office_Sheree,Eagle,Office,2907.9,,0.9631,0.0,123.6021,0.7778,,,,0.2669,0.2633,-0.0568,Yes
+Eagle_office_Sonya,Eagle,Office,8101.1,,0.9971,0.0,193.188,0.8228,,,,0.1054,0.107,-0.0353,Yes
+Eagle_office_Tia,Eagle,Office,11403.5,,0.9285,0.0,148.699,0.9137,,,,0.1561,0.1518,0.0598,Yes
+Eagle_office_Yadira,Eagle,Office,15101.3,,0.9936,0.0,76.6466,0.8334,,,,0.2012,0.1959,0.0058,Yes
+Eagle_public_Alvin,Eagle,Public services,7110.5,,0.9978,0.0,132.2555,,,,,0.1145,0.1312,0.0389,Yes
+Eagle_public_Henry,Eagle,Public services,1251.3,,0.9902,0.0,200.305,,,,,0.6027,0.4113,-0.054,No
+Eagle_public_Minnie,Eagle,Public services,6807.7,,0.9897,0.0,173.5886,,,,,0.2532,0.2732,-0.2386,No
+Eagle_public_Missy,Eagle,Public services,1908.2,,0.966,0.0,145.5333,,,,,0.2192,0.2493,0.0234,Yes
+Eagle_public_Ola,Eagle,Public services,8874.7,,0.9889,0.0,117.0505,,,,,0.3592,0.3615,-0.1989,No
+Eagle_public_Pearle,Eagle,Public services,22990.8,,0.9963,0.0,132.4395,,,,,0.1834,0.1878,-0.0541,Yes
+Eagle_public_Preston,Eagle,Public services,25861.3,,0.987,0.0,106.2452,,,,,0.1235,0.1257,-0.0297,Yes
+Fox_assembly_Adrianne,Fox,Entertainment/public assembly,21391.8,1975,0.9987,1.0,102.1533,,16.5,152.3334,0.6258,0.3521,0.3555,0.1411,No
+Fox_assembly_Audrey,Fox,Entertainment/public assembly,1108.8,1939,0.9999,0.9874,101.6971,,13.0,174.291,0.7823,0.2406,0.289,-0.01,Yes
+Fox_assembly_Boyce,Fox,Entertainment/public assembly,15520.9,1989,0.9983,0.9985,190.0248,,14.0,119.5744,0.9071,0.1851,0.2713,-0.0811,Yes
+Fox_assembly_Bradley,Fox,Entertainment/public assembly,75207.8,1958,0.9994,,14.1715,,,,,0.7057,1.0376,-0.633,No
+Fox_assembly_Carlos,Fox,Entertainment/public assembly,6706.9,2013,0.9977,0.9711,139.9422,,13.5,139.3227,0.9218,0.2779,0.2623,-0.094,Yes
+Fox_assembly_Cathy,Fox,Entertainment/public assembly,13386.0,1989,0.9876,0.9852,37.2346,,14.5,83.6576,0.8004,0.1866,0.182,-0.0193,Yes
+Fox_assembly_Cecelia,Fox,Entertainment/public assembly,1591.6,1918,0.9998,,100.5024,,,,,0.6082,0.412,0.1158,No
+Fox_assembly_Christie,Fox,Entertainment/public assembly,997.1,2005,0.9986,,189.3284,,,,,0.5733,0.4822,0.0448,No
+Fox_assembly_Cindy,Fox,Entertainment/public assembly,3765.5,,0.9999,,110.1629,,,,,0.2534,0.2236,-0.1189,No
+Fox_assembly_Dixie,Fox,Entertainment/public assembly,9801.7,2008,0.9984,,67.2792,,,,,0.5828,0.4657,-0.0128,No
+Fox_assembly_Emma,Fox,Entertainment/public assembly,13293.8,1964,0.9995,1.0,122.9943,,11.5,152.7757,0.8641,0.2304,0.2326,0.176,No
+Fox_assembly_Gary,Fox,Entertainment/public assembly,2261.7,1981,0.9999,,364.505,,,,,0.1596,0.1752,0.0569,Yes
+Fox_assembly_Jerrod,Fox,Entertainment/public assembly,94.9,,0.9372,,165.9652,,,,,2.3504,2.3366,-0.1151,No
+Fox_assembly_Johnnie,Fox,Entertainment/public assembly,23668.5,1989,0.9999,1.0,134.4494,,17.0,130.4493,0.8087,0.228,0.2249,0.153,No
+Fox_assembly_Kathie,Fox,Entertainment/public assembly,1466.6,,0.9854,,71.5538,,,,,0.5835,0.6254,-0.0107,No
+Fox_assembly_Lakeisha,Fox,Entertainment/public assembly,898.0,2005,0.9995,,196.4658,,,,,0.4707,0.4075,0.2288,No
+Fox_assembly_Leeanne,Fox,Entertainment/public assembly,1932.8,1999,0.9998,,80.2209,,,,,0.3885,0.2877,-0.1102,No
+Fox_assembly_Renna,Fox,Entertainment/public assembly,16671.4,1976,0.9999,1.0,198.5615,,13.5,237.0705,0.8861,0.0576,0.0684,0.0171,Yes
+Fox_assembly_Sheldon,Fox,Entertainment/public assembly,4823.5,,0.9998,,190.1067,,,,,0.2348,0.23,0.1112,No
+Fox_assembly_Terrell,Fox,Entertainment/public assembly,4830.9,1974,0.9863,,75.559,,,,,0.581,0.5585,-0.4443,No
+Fox_assembly_Tony,Fox,Entertainment/public assembly,7231.9,,0.9999,1.0,95.9852,,12.5,67.3571,0.2073,0.2093,0.1935,-0.0658,Yes
+Fox_education_Andre,Fox,Education,17044.0,2005,1.0,0.9662,241.0183,0.7942,16.0,393.3564,0.8819,0.082,0.0864,0.0617,Yes
+Fox_education_Ashli,Fox,Education,864.8,1970,0.9999,0.8098,214.2845,0.8862,7.0,254.452,0.3601,0.7919,0.7646,-0.6719,No
+Fox_education_Burton,Fox,Education,7028.1,,0.9994,0.988,57.243,0.8748,17.5,151.7408,0.8315,0.2297,0.2228,-0.0724,Yes
+Fox_education_Carleen,Fox,Education,6635.2,,0.9999,0.9971,147.4036,0.5809,12.5,117.6577,0.5745,0.3444,0.3011,0.0988,No
+Fox_education_Charles,Fox,Education,909.3,,0.9989,,158.8756,0.5471,,,,0.4149,0.2589,0.0504,Yes
+Fox_education_Claire,Fox,Education,8145.1,1960,0.9168,0.9356,61.0801,0.379,20.0,57.6205,0.2551,0.204,0.2123,-0.0829,Yes
+Fox_education_Claude,Fox,Education,17957.6,2006,0.9983,0.9985,477.9897,0.9389,13.5,436.8278,0.8819,0.0442,0.0498,0.02,Yes
+Fox_education_Cynthia,Fox,Education,7197.1,,0.9892,0.8322,264.6929,0.892,18.0,217.0945,0.7483,0.1572,0.1722,0.0877,Yes
+Fox_education_Delma,Fox,Education,9181.5,1968,0.9962,0.0299,72.6729,0.0665,,,,0.9203,0.8965,-0.4352,No
+Fox_education_Dewayne,Fox,Education,8892.4,,0.9998,0.9138,73.9454,0.4201,19.5,133.5785,0.5223,0.1934,0.1729,-0.0627,Yes
+Fox_education_Dominique,Fox,Education,8930.2,1959,0.9995,1.0,180.9908,0.7491,12.5,234.049,0.8214,0.0554,0.0541,0.0076,Yes
+Fox_education_Eddy,Fox,Education,13015.0,,0.9999,1.0,198.5343,1.1108,11.0,116.1479,0.7791,0.1711,0.1505,0.0065,Yes
+Fox_education_Eldon,Fox,Education,4613.7,1964,0.9998,1.0,382.868,0.9239,17.0,315.5932,0.7324,0.0815,0.0963,0.079,Yes
+Fox_education_Elizabeth,Fox,Education,25295.4,1955,0.7255,1.0,,,16.5,95.0384,0.8055,,,,
+Fox_education_Elois,Fox,Education,695.0,1969,0.9998,0.7818,144.0778,0.6024,20.5,223.8811,0.4351,0.3237,0.3457,0.0595,No
+Fox_education_Elvira,Fox,Education,13826.7,2014,0.9981,1.0,111.5942,0.5105,11.5,72.8505,0.9173,0.2557,0.2577,-0.1469,No
+Fox_education_Etta,Fox,Education,4497.5,,0.9981,,394.1721,0.884,,,,0.2934,0.2065,0.0101,Yes
+Fox_education_Gayla,Fox,Education,7271.3,1964,0.887,0.1355,,,,,,0.2116,0.1935,0.0097,Yes
+Fox_education_Geoffrey,Fox,Education,12731.4,1957,0.9997,1.0,80.0032,0.8134,24.0,223.5202,0.7586,0.1095,0.1157,-0.0532,Yes
+Fox_education_Gloria,Fox,Education,14087.5,1983,0.999,0.9356,404.2907,0.9201,17.5,348.4805,0.8078,0.0829,0.0849,-0.0373,Yes
+Fox_education_Henrietta,Fox,Education,425.8,,0.9961,,858.3212,0.7995,,,,0.8835,0.8414,0.5811,No
+Fox_education_Heriberto,Fox,Education,3174.6,,0.9999,0.6106,96.4747,0.3876,,,,0.2817,0.2719,-0.1256,No
+Fox_education_Jaclyn,Fox,Education,6619.2,2004,0.9985,0.9683,254.4923,0.8924,14.5,385.5013,0.8099,0.1115,0.1165,0.0007,Yes
+Fox_education_Jacqueline,Fox,Education,11797.3,1979,0.5784,0.9937,,,13.0,104.6469,0.9048,,,,
+Fox_education_Janina,Fox,Education,8479.5,1951,0.9985,0.9985,128.5039,0.6468,16.5,9.8594,0.7751,0.2106,0.2417,-0.0335,Yes
+Fox_education_John,Fox,Education,4587.9,1967,0.9306,0.9325,112.1497,0.3697,12.5,35.5738,0.4376,0.2581,0.1695,0.0345,Yes
+Fox_education_Kendrick,Fox,Education,1052.5,,0.9997,1.0,115.7381,0.3102,19.0,147.225,0.4625,0.5427,0.5507,0.2154,No
+Fox_education_Kim,Fox,Education,5782.1,1970,0.9994,1.0,85.802,0.53,12.5,85.5819,0.7788,0.2103,0.2038,-0.0101,Yes
+Fox_education_Kris,Fox,Education,2837.5,,0.9992,,358.7793,0.2912,,,,0.3766,0.2764,0.1514,No
+Fox_education_Leona,Fox,Education,26286.5,2003,0.9998,1.0,92.1927,0.6017,15.0,115.8947,0.8149,0.0989,0.0953,0.0375,Yes
+Fox_education_Leota,Fox,Education,12311.3,1992,0.9994,1.0,151.2557,0.5965,14.5,97.901,0.8091,0.1193,0.1021,-0.0262,Yes
+Fox_education_Lesley,Fox,Education,1555.6,,0.9962,1.0,77.837,0.4089,18.5,95.8015,0.4606,0.5414,0.5512,0.0898,No
+Fox_education_Lilly,Fox,Education,12236.3,1991,0.9896,0.9896,131.8107,0.6504,17.5,215.3602,0.8309,0.1331,0.124,-0.0403,Yes
+Fox_education_Long,Fox,Education,12733.7,1964,0.9998,1.0,99.4864,0.4816,19.0,140.4624,0.814,0.1717,0.1634,-0.0159,Yes
+Fox_education_Louie,Fox,Education,16645.2,1971,0.9998,1.0,42.1136,0.7279,0.5,142.0625,0.9257,0.1648,0.17,0.0841,Yes
+Fox_education_Marcelina,Fox,Education,400.8,1907,0.9951,0.8411,90.3712,0.2789,19.5,130.6507,0.6309,0.8915,0.7098,0.0455,No
+Fox_education_Maris,Fox,Education,2284.1,,0.8514,0.8475,,,18.0,141.6421,0.5162,,,,
+Fox_education_Marlana,Fox,Education,5997.8,1965,0.9895,0.9897,271.5581,0.8388,14.0,352.3386,0.8081,0.0984,0.1055,0.0764,Yes
+Fox_education_Maureen,Fox,Education,22757.9,2008,0.9998,0.7869,112.4893,0.7172,16.5,102.9496,0.9181,,,,
+Fox_education_Melinda,Fox,Education,18984.6,1993,0.9999,0.9811,171.6345,0.8383,13.5,275.1038,0.9077,0.213,0.2193,-0.1924,No
+Fox_education_Melvin,Fox,Education,2289.4,1982,0.9896,0.9897,214.4879,0.3657,22.0,267.2152,0.2818,0.3232,0.2947,-0.1502,No
+Fox_education_Miguelina,Fox,Education,7831.7,,0.9994,,102.8511,0.3621,,,,0.2418,0.2126,-0.0479,Yes
+Fox_education_Nilda,Fox,Education,10371.2,1989,0.9999,0.9699,118.262,0.572,10.5,158.2181,0.8908,0.1412,0.1392,0.0623,Yes
+Fox_education_Ollie,Fox,Education,6698.5,1970,0.9999,0.524,142.0464,0.6704,,,,0.1517,0.1559,0.0362,Yes
+Fox_education_Otilia,Fox,Education,30403.1,2012,0.9983,0.9985,271.5517,0.8857,13.0,304.8719,0.7676,0.0441,0.0506,0.0247,Yes
+Fox_education_Ray,Fox,Education,1185.5,1909,0.9999,1.0,391.2131,1.1206,15.5,153.3749,0.8801,0.3499,0.2994,0.2101,No
+Fox_education_Rosie,Fox,Education,8445.2,,0.9998,0.988,135.8517,0.9473,17.5,167.5971,0.8954,0.2053,0.1732,0.048,Yes
+Fox_education_Rudolph,Fox,Education,2335.5,1970,0.9848,0.8598,91.9062,0.5359,0.0,48.3536,0.0444,0.3118,0.3142,0.0841,No
+Fox_education_Shaun,Fox,Education,6616.9,,0.9991,1.0,114.4766,0.678,19.0,190.6234,0.5859,,,,
+Fox_education_Shawanda,Fox,Education,960.1,,0.9997,,84.7141,0.5806,,,,0.8113,0.7221,-0.5279,No
+Fox_education_Shirley,Fox,Education,8220.6,,0.9864,1.0,104.7601,0.6006,17.0,120.7344,0.499,0.2718,0.2708,-0.0085,Yes
+Fox_education_Stacia,Fox,Education,3134.5,1939,0.9953,0.9954,216.8747,0.9119,18.5,80.8932,0.6999,0.0595,0.0997,0.0384,Yes
+Fox_education_Sterling,Fox,Education,4106.6,1950,0.9998,0.9703,47.9086,0.1913,19.0,88.7516,0.4749,0.2697,0.2635,0.0019,Yes
+Fox_education_Suzan,Fox,Education,4559.5,1914,0.987,1.0,89.3609,0.6341,19.5,167.3264,0.8732,0.4565,0.4616,0.2561,No
+Fox_education_Tamika,Fox,Education,8339.9,,0.9993,,153.2029,0.5156,,,,0.2614,0.2256,-0.0762,Yes
+Fox_education_Theodore,Fox,Education,11389.2,1971,0.9997,0.9811,208.4645,0.9138,18.0,153.5674,0.8216,0.0434,0.0518,0.0112,Yes
+Fox_education_Tonya,Fox,Education,8444.9,,1.0,0.9878,178.1604,0.9976,16.5,207.5642,0.9194,0.0938,0.0923,0.0223,Yes
+Fox_education_Vernon,Fox,Education,3825.7,,0.0,0.0,,,,,,,,,
+Fox_education_Virgil,Fox,Education,6123.0,1964,0.9863,0.9865,130.5763,0.7952,17.5,134.5672,0.8398,0.0695,0.1113,0.0386,Yes
+Fox_education_Virginia,Fox,Education,1186.7,,0.9989,,68.9645,0.3895,,,,0.6769,0.633,-0.1638,No
+Fox_education_Wendell,Fox,Education,20402.2,1992,0.9995,0.9408,226.4098,0.8576,14.5,246.664,0.8316,0.0444,0.0408,-0.0078,Yes
+Fox_education_Willis,Fox,Education,24265.1,,0.9999,,855.6387,0.9691,,,,0.0999,0.0828,-0.0497,Yes
+Fox_education_Yolande,Fox,Education,16681.6,2006,0.9999,1.0,274.2089,0.8045,15.0,512.1596,0.915,0.0452,0.0488,0.0059,Yes
+Fox_food_Francesco,Fox,Food sales and service,2310.2,2012,0.9998,1.0,238.1632,,15.0,346.9228,0.7802,0.33,0.261,0.0691,Yes
+Fox_food_Scott,Fox,Food sales and service,2681.4,,0.9984,1.0,244.2258,,20.5,295.2356,0.6717,0.2279,0.2024,0.0276,Yes
+Fox_health_Lorena,Fox,Healthcare,3428.5,1934,0.9999,1.0,102.5435,,16.5,208.4069,0.8879,0.2351,0.2498,-0.1135,No
+Fox_lodging_Alana,Fox,Lodging/residential,6938.2,2006,0.9999,1.0,256.7658,,15.0,382.2018,0.8976,0.1592,0.1136,0.0224,Yes
+Fox_lodging_Angla,Fox,Lodging/residential,20115.9,1967,0.9986,1.0,49.8412,,13.5,84.3663,0.9164,0.2982,0.2128,-0.046,Yes
+Fox_lodging_Frances,Fox,Lodging/residential,10340.5,1964,0.9987,0.9795,83.0645,,0.0,82.1022,0.7786,0.1353,0.1504,-0.0326,Yes
+Fox_lodging_Helen,Fox,Lodging/residential,51394.9,2009,1.0,1.0,53.6509,,13.5,91.2013,0.9124,0.3005,0.2819,-0.2457,No
+Fox_lodging_Isabell,Fox,Lodging/residential,2875.3,1951,0.9999,0.9272,81.4088,,23.0,94.1996,0.1302,0.1545,0.1476,-0.0584,Yes
+Fox_lodging_Jina,Fox,Lodging/residential,9888.6,1963,0.9994,1.0,120.4529,,9.0,156.9685,0.8046,0.1743,0.134,-0.0808,Yes
+Fox_lodging_Morris,Fox,Lodging/residential,3051.0,1935,0.9994,1.0,67.0711,,20.5,136.75,0.8444,0.1796,0.1956,-0.0035,Yes
+Fox_lodging_Stephan,Fox,Lodging/residential,3382.2,1940,0.9981,0.9451,78.8214,,17.0,194.1652,0.8696,0.1417,0.1186,-0.0065,Yes
+Fox_lodging_Stephen,Fox,Lodging/residential,8019.7,1956,0.9998,0.9969,90.9798,,16.5,158.9899,0.9064,0.1725,0.1322,0.031,Yes
+Fox_lodging_Wallace,Fox,Lodging/residential,5885.2,2007,0.9999,0.9969,528.6587,,13.5,655.0768,0.9198,0.1399,0.1073,0.0303,Yes
+Fox_lodging_Warren,Fox,Lodging/residential,4562.3,1951,0.6615,0.8287,,,22.5,190.6362,0.8006,,,,
+Fox_lodging_Winifred,Fox,Lodging/residential,5582.2,2001,0.9999,1.0,128.5952,,14.5,135.7694,0.9003,0.129,0.1273,-0.0625,Yes
+Fox_office_Alice,Fox,Office,18806.8,1967,0.9998,1.0,168.1101,0.7755,18.0,233.7949,0.8729,0.0528,0.0505,0.0089,Yes
+Fox_office_Bernard,Fox,Office,4182.2,,0.9357,0.936,269.2083,0.7473,14.0,111.2877,0.8107,0.1002,0.1148,-0.055,Yes
+Fox_office_Berniece,Fox,Office,2173.2,,0.9986,0.988,126.7962,0.8314,19.5,196.0953,0.7387,0.4244,0.426,0.2266,No
+Fox_office_Brandy,Fox,Office,3921.8,1985,0.9998,,73.9416,0.2878,,,,0.3706,0.2441,-0.005,Yes
+Fox_office_Carson,Fox,Office,6891.5,1930,0.9998,0.9999,64.0218,0.4335,11.5,92.6614,0.8209,0.1933,0.2124,-0.0585,Yes
+Fox_office_Clayton,Fox,Office,488.5,,0.9999,,1560.4569,0.2626,,,,0.2621,0.164,-0.0169,Yes
+Fox_office_Demetrius,Fox,Office,14463.3,,0.9983,1.0,73.391,0.8504,17.5,98.192,0.7044,0.3387,0.2946,-0.0284,Yes
+Fox_office_Easter,Fox,Office,2766.5,,0.9932,0.9161,76.7935,0.4056,12.0,65.5374,0.4293,0.2903,0.2966,0.1187,No
+Fox_office_Edythe,Fox,Office,7772.3,1973,0.9999,0.9223,124.9396,0.6496,12.0,86.7342,0.7531,0.134,0.1265,-0.0389,Yes
+Fox_office_Essie,Fox,Office,12244.3,1968,0.9995,0.9687,12.6684,0.1099,16.0,76.3536,0.7374,2.0237,2.24,-1.978,No
+Fox_office_Gaylord,Fox,Office,13759.0,,0.9999,,103.7476,0.3349,,,,0.2633,0.1628,-0.0306,Yes
+Fox_office_Israel,Fox,Office,11282.1,1983,0.9998,1.0,92.2858,0.5452,13.5,87.6664,0.8943,0.1513,0.1408,-0.0372,Yes
+Fox_office_Joy,Fox,Office,6581.0,2014,0.9999,,232.7051,0.6387,,,,0.1802,0.1596,-0.0931,Yes
+Fox_office_Juana,Fox,Office,2671.0,,0.9887,0.9282,62.3723,0.4254,15.5,74.6158,0.8577,0.35,0.368,-0.0001,No
+Fox_office_Karima,Fox,Office,4806.1,1966,0.9999,1.0,128.6218,0.208,17.0,243.0431,0.7843,0.2596,0.2335,-0.0141,Yes
+Fox_office_Margarita,Fox,Office,2187.8,1941,0.9881,0.82,73.9695,0.6803,11.0,123.4408,0.8824,0.2728,0.242,-0.0924,Yes
+Fox_office_Molly,Fox,Office,576.3,1999,0.9984,,102.6819,0.3936,,,,0.6593,0.5388,-0.1676,No
+Fox_office_Rowena,Fox,Office,3132.0,1956,0.9999,1.0,103.0549,0.5444,18.5,101.161,0.5272,0.2402,0.2034,-0.0117,Yes
+Fox_office_Sheila,Fox,Office,901.4,1940,0.9997,1.0,95.1319,0.5374,1.0,50.0138,0.18,0.4636,0.2998,0.0628,Yes
+Fox_office_Susanne,Fox,Office,941.6,,0.9998,,162.0562,0.5476,,,,0.4608,0.3327,-0.0546,No
+Fox_office_Thelma,Fox,Office,11052.3,1988,0.9999,0.9796,97.3464,0.4222,9.5,114.4015,0.1181,0.1634,0.1622,-0.0186,Yes
+Fox_office_Vicki,Fox,Office,6580.5,2014,0.9997,,196.084,0.6584,,,,0.1535,0.1006,-0.01,Yes
+Fox_office_Yong,Fox,Office,15232.3,2004,0.9999,1.0,71.3107,0.5529,16.0,83.006,0.8125,0.2778,0.2581,-0.1737,No
+Fox_office_Zachary,Fox,Office,13038.5,,0.9983,0.988,111.9412,0.6903,18.5,152.7182,0.8946,0.3138,0.2078,-0.0067,Yes
+Fox_parking_Felipa,Fox,Parking,51767.1,2004,0.995,,10.2601,,,,,0.1156,0.1242,-0.0199,Yes
+Fox_parking_Lynelle,Fox,Parking,14596.3,1987,0.9999,,7.8779,,,,,0.165,0.1676,0.0191,Yes
+Fox_parking_Tommie,Fox,Parking,37633.4,2004,0.9998,,18.5812,,,,,0.1927,0.2146,-0.1873,No
+Fox_public_Bart,Fox,Public services,9407.5,1982,0.9998,1.0,117.9838,,12.5,108.6567,0.7759,0.2967,0.2803,-0.058,Yes
+Fox_public_Belle,Fox,Public services,1524.6,,0.8514,,,,,,,,,,
+Fox_public_Denny,Fox,Public services,4058.1,2007,0.9993,,308.1958,,,,,0.2326,0.1416,-0.0074,Yes
+Fox_public_Lauren,Fox,Public services,9262.4,,1.0,1.0,117.1363,,12.5,88.2087,0.8133,0.1186,0.1269,0.044,Yes
+Fox_public_Martin,Fox,Public services,32129.3,1966,0.9999,1.0,49.7307,,20.0,64.5129,0.8939,0.0869,0.0795,-0.0051,Yes
+Fox_public_Rhonda,Fox,Public services,9555.6,,0.9995,0.988,97.6898,,12.5,89.5801,0.8508,0.2537,0.2103,-0.0196,Yes
+Fox_religion_Maurice,Fox,Religious worship,151.3,1948,0.9628,,114.3675,,,,,0.725,0.5542,0.1098,No
+Fox_retail_Manie,Fox,Retail,4201.4,1982,0.9902,1.0,133.8278,,12.5,133.3264,0.8664,0.2444,0.241,-0.0037,Yes
+Fox_utility_Marian,Fox,Utility,2040.0,,0.9989,0.229,2068.2654,,,,,0.5981,0.3772,0.0553,No
+Fox_warehouse_Lorretta,Fox,Warehouse/storage,360.2,1975,0.936,,431.4268,,,,,1.4084,1.3515,0.0219,No
+Fox_warehouse_Pearl,Fox,Warehouse/storage,1199.2,1979,0.9957,,242.7753,,,,,0.3976,0.2613,0.0038,Yes
+Gator_assembly_Alexa,Gator,Entertainment/public assembly,61.9,,0.0026,,,,,,,,,,
+Gator_assembly_Bailey,Gator,Entertainment/public assembly,34.0,,0.0026,,,,,,,,,,
+Gator_assembly_Beryl,Gator,Entertainment/public assembly,4136.8,,0.0,,,,,,,,,,
+Gator_assembly_Blanca,Gator,Entertainment/public assembly,8573.8,,0.0026,,,,,,,,,,
+Gator_assembly_Daisy,Gator,Entertainment/public assembly,33.1,,0.0,,,,,,,,,,
+Gator_assembly_Elliot,Gator,Entertainment/public assembly,100.3,,0.0,,,,,,,,,,
+Gator_assembly_Enid,Gator,Entertainment/public assembly,499.8,,0.0026,,,,,,,,,,
+Gator_assembly_Erich,Gator,Entertainment/public assembly,645.1,,0.2095,,,,,,,,,,
+Gator_assembly_Gene,Gator,Entertainment/public assembly,864.3,,0.0026,,,,,,,,,,
+Gator_assembly_Hue,Gator,Entertainment/public assembly,371.6,,0.1058,,,,,,,,,,
+Gator_assembly_Joni,Gator,Entertainment/public assembly,346.4,,0.0026,,,,,,,,,,
+Gator_assembly_Kayleigh,Gator,Entertainment/public assembly,142.7,,0.0026,,,,,,,,,,
+Gator_assembly_Kimberly,Gator,Entertainment/public assembly,81290.1,,0.0026,,,,,,,,,,
+Gator_assembly_Lelia,Gator,Entertainment/public assembly,297.3,,0.0,,,,,,,,,,
+Gator_assembly_Lera,Gator,Entertainment/public assembly,91.4,,0.0026,,,,,,,,,,
+Gator_assembly_Lilli,Gator,Entertainment/public assembly,60.2,,0.0026,,,,,,,,,,
+Gator_assembly_Loyce,Gator,Entertainment/public assembly,377.7,,0.0026,,,,,,,,,,
+Gator_assembly_Lucia,Gator,Entertainment/public assembly,70.1,,0.0,,,,,,,,,,
+Gator_assembly_Marjorie,Gator,Entertainment/public assembly,1599.8,,0.0026,,,,,,,,,,
+Gator_assembly_Maurine,Gator,Entertainment/public assembly,278.7,,0.0026,,,,,,,,,,
+Gator_assembly_Milton,Gator,Entertainment/public assembly,48.3,,0.0026,,,,,,,,,,
+Gator_assembly_Regina,Gator,Entertainment/public assembly,919.2,,0.0026,,,,,,,,,,
+Gator_assembly_Roy,Gator,Entertainment/public assembly,2461.5,,0.0,,,,,,,,,,
+Gator_assembly_Selma,Gator,Entertainment/public assembly,274.6,,0.0026,,,,,,,,,,
+Gator_assembly_Stacy,Gator,Entertainment/public assembly,79.9,,0.0,,,,,,,,,,
+Gator_assembly_Virgie,Gator,Entertainment/public assembly,44.7,,0.0026,,,,,,,,,,
+Gator_office_August,Gator,Office,4487.2,,0.0,,,,,,,,,,
+Gator_office_Betty,Gator,Office,542.5,,0.0026,,,,,,,,,,
+Gator_office_Carrie,Gator,Office,24987.5,,0.0026,,,,,,,,,,
+Gator_office_Hunter,Gator,Office,1314.6,,0.0026,,,,,,,,,,
+Gator_office_Julie,Gator,Office,527.7,,0.0026,,,,,,,,,,
+Gator_office_Lisa,Gator,Office,3729.3,,0.0026,,,,,,,,,,
+Gator_office_Lucy,Gator,Office,16315.4,,0.0026,,,,,,,,,,
+Gator_office_Merle,Gator,Office,794.5,,0.0026,,,,,,,,,,
+Gator_other_Cassandra,Gator,Other,2567.8,,0.0026,,,,,,,,,,
+Gator_other_Elfriede,Gator,Other,2665.7,,0.0026,,,,,,,,,,
+Gator_other_Gertrude,Gator,Other,237.4,,0.0026,,,,,,,,,,
+Gator_other_Glen,Gator,Other,1138.9,,0.0,,,,,,,,,,
+Gator_other_Minda,Gator,Other,145.5,,0.0026,,,,,,,,,,
+Gator_other_Refugio,Gator,Other,869.3,,0.0026,,,,,,,,,,
+Gator_other_Reginald,Gator,Other,3889.0,,0.0026,,,,,,,,,,
+Gator_other_Russel,Gator,Other,397.3,,0.0,,,,,,,,,,
+Gator_other_Samuel,Gator,Other,9568.5,,0.2097,,,,,,,,,,
+Gator_public_Alexandra,Gator,Public services,3088.7,,0.0026,,,,,,,,,,
+Gator_public_Beulah,Gator,Public services,338.9,,0.0026,,,,,,,,,,
+Gator_public_Cheri,Gator,Public services,945.2,,0.0026,,,,,,,,,,
+Gator_public_Clara,Gator,Public services,523.0,,0.0026,,,,,,,,,,
+Gator_public_Dale,Gator,Public services,1710.7,,0.0026,,,,,,,,,,
+Gator_public_Dewey,Gator,Public services,333.7,,0.0026,,,,,,,,,,
+Gator_public_Dionna,Gator,Public services,945.2,,0.0026,,,,,,,,,,
+Gator_public_Erika,Gator,Public services,337.0,,0.0,,,,,,,,,,
+Gator_public_Everette,Gator,Public services,1841.6,,0.0026,,,,,,,,,,
+Gator_public_Geraldine,Gator,Public services,1003.4,,0.0026,,,,,,,,,,
+Gator_public_Janna,Gator,Public services,2656.1,,0.0026,,,,,,,,,,
+Gator_public_Jayme,Gator,Public services,1549.8,,0.0026,,,,,,,,,,
+Gator_public_Jolene,Gator,Public services,811.4,,0.0,,,,,,,,,,
+Gator_public_Kendall,Gator,Public services,726.5,,0.0026,,,,,,,,,,
+Gator_public_Kenny,Gator,Public services,1540.7,,0.0026,,,,,,,,,,
+Gator_public_Latasha,Gator,Public services,677.4,,0.0,,,,,,,,,,
+Gator_public_Leroy,Gator,Public services,758.8,,0.0026,,,,,,,,,,
+Gator_public_Lindsey,Gator,Public services,458.4,,0.0026,,,,,,,,,,
+Gator_public_Lona,Gator,Public services,599.0,,0.0026,,,,,,,,,,
+Gator_public_Marcie,Gator,Public services,3275.1,,0.0026,,,,,,,,,,
+Gator_public_Marissa,Gator,Public services,371.6,,0.0026,,,,,,,,,,
+Gator_public_Maude,Gator,Public services,5574.2,,0.0026,,,,,,,,,,
+Gator_public_Natasha,Gator,Public services,6123.5,,0.0,,,,,,,,,,
+Gator_public_Nettie,Gator,Public services,593.8,,0.0026,,,,,,,,,,
+Gator_public_Noe,Gator,Public services,2462.6,,0.0026,,,,,,,,,,
+Gator_public_Philip,Gator,Public services,406.1,,0.0,,,,,,,,,,
+Gator_public_Randall,Gator,Public services,1806.6,,0.0026,,,,,,,,,,
+Gator_public_Ross,Gator,Public services,450.4,,0.0,,,,,,,,,,
+Gator_public_Tiffany,Gator,Public services,590.0,,0.0026,,,,,,,,,,
+Gator_warehouse_Constance,Gator,Warehouse/storage,1404.7,,0.0026,,,,,,,,,,
+Gator_warehouse_Stacie,Gator,Warehouse/storage,1475.2,,0.0026,,,,,,,,,,
+Hog_assembly_Annemarie,Hog,Entertainment/public assembly,7472.9,,0.029,0.7098,,,,,,,,,
+Hog_assembly_Arlie,Hog,Entertainment/public assembly,11058.2,,0.0,0.0,,,,,,,,,
+Hog_assembly_Colette,Hog,Entertainment/public assembly,21783.5,,1.0,,145.0333,,,,,0.4358,0.3149,0.038,No
+Hog_assembly_Dona,Hog,Entertainment/public assembly,15501.4,,1.0,,169.5399,,,,,0.2133,0.2069,0.0373,Yes
+Hog_assembly_Edward,Hog,Entertainment/public assembly,1807.3,,0.7155,0.4756,,,,,,,,,
+Hog_assembly_Jasmine,Hog,Entertainment/public assembly,5314.1,,1.0,0.7164,140.7033,,,,,0.1764,0.1791,0.0363,Yes
+Hog_assembly_Letha,Hog,Entertainment/public assembly,50664.7,,0.9775,,102.1251,,,,,0.2021,0.2025,-0.1044,No
+Hog_assembly_Maribel,Hog,Entertainment/public assembly,13306.3,,1.0,1.0,543.4167,,5.0,145.621,0.7727,0.1815,0.1725,-0.0252,Yes
+Hog_assembly_Marilynn,Hog,Entertainment/public assembly,756.4,,0.0,,,,,,,,,,
+Hog_assembly_Pedro,Hog,Entertainment/public assembly,24942.6,,0.9998,0.534,80.2929,,,,,0.4683,0.4217,0.0029,No
+Hog_assembly_Una,Hog,Entertainment/public assembly,8872.2,,0.0,,,,,,,,,,
+Hog_education_Beth,Hog,Education,13254.7,,1.0,1.0,67.6612,0.4609,11.5,127.6241,0.8606,0.1875,0.1807,-0.0857,Yes
+Hog_education_Bruno,Hog,Education,13972.0,,0.9998,0.2276,165.1628,0.7428,,,,0.0447,0.0473,-0.0005,Yes
+Hog_education_Caridad,Hog,Education,24153.8,,0.9917,0.9568,471.5934,0.8506,12.0,1022.9272,0.7785,0.4283,0.3359,-0.0979,No
+Hog_education_Casandra,Hog,Education,26033.7,,1.0,1.0,328.0787,0.8511,10.5,242.3568,0.8704,0.3921,0.3311,-0.1873,No
+Hog_education_Cathleen,Hog,Education,14440.7,,1.0,1.0,331.9605,0.8941,11.0,206.2121,0.9193,,,,
+Hog_education_Darryl,Hog,Education,994.3,,0.7597,,,,,,,,,,
+Hog_education_Donnie,Hog,Education,6837.4,,1.0,0.4784,104.4304,0.2398,,,,0.6795,0.3785,-0.0136,No
+Hog_education_George,Hog,Education,6719.9,,0.9971,0.0,283.1861,0.7944,,,,0.0906,0.0733,0.0277,Yes
+Hog_education_Hallie,Hog,Education,2996.7,,0.9999,0.4211,194.6993,0.8072,,,,0.0546,0.0776,0.0356,Yes
+Hog_education_Haywood,Hog,Education,3447.4,,0.9986,0.616,356.7242,0.904,,,,0.0481,0.0614,0.0212,Yes
+Hog_education_Janell,Hog,Education,26718.3,,1.0,0.755,1117.7494,0.823,14.0,896.6926,0.8827,0.301,0.1736,0.0184,Yes
+Hog_education_Jared,Hog,Education,1317.8,,0.9998,0.0412,89.7985,0.2916,,,,0.3162,0.314,-0.0538,No
+Hog_education_Jewel,Hog,Education,7912.0,,0.997,0.4961,76.4365,0.5941,,,,0.2141,0.2155,0.1212,No
+Hog_education_Jordan,Hog,Education,12362.8,,1.0,,73.3712,0.4358,,,,0.1798,0.1731,-0.0526,Yes
+Hog_education_Josh,Hog,Education,5630.5,,0.7266,,,,,,,,,,
+Hog_education_Leandro,Hog,Education,19241.6,,1.0,0.5055,220.2508,0.6881,,,,0.1004,0.0901,0.0374,Yes
+Hog_education_Luvenia,Hog,Education,17851.5,,0.9893,0.968,236.3893,0.6707,9.0,461.1997,0.8739,0.1699,0.1699,0.047,Yes
+Hog_education_Madge,Hog,Education,6786.0,,1.0,0.4637,115.7939,0.5247,,,,0.1412,0.1459,0.0086,Yes
+Hog_education_Martha,Hog,Education,8842.7,,,0.7682,,,12.5,137.9804,0.9075,,,,
+Hog_education_Mathilda,Hog,Education,5423.4,,,0.433,,,,,,,,,
+Hog_education_Odell,Hog,Education,14537.7,,0.9998,1.0,321.6073,0.8648,10.5,537.8535,0.9372,0.0791,0.0691,0.0061,Yes
+Hog_education_Rachael,Hog,Education,3715.0,,1.0,,167.181,0.7737,,,,0.3073,0.2364,-0.0877,Yes
+Hog_education_Robert,Hog,Education,30925.9,,0.9998,,152.3118,0.4413,,,,0.2158,0.1513,-0.049,Yes
+Hog_education_Roberto,Hog,Education,9365.8,,0.9953,0.7959,182.862,0.4241,10.5,102.9312,0.3037,0.1593,0.1602,-0.0333,Yes
+Hog_education_Sonia,Hog,Education,17103.3,,0.9999,0.8304,320.9862,0.7219,9.5,371.5099,0.9313,0.0495,0.0535,-0.0009,Yes
+Hog_education_Wayne,Hog,Education,7964.8,,0.9999,0.867,173.7461,0.6006,10.0,46.5538,0.9203,0.1372,0.1213,-0.0804,Yes
+Hog_food_Morgan,Hog,Food sales and service,3085.8,,0.997,,181.6801,,,,,0.3592,0.2648,0.0239,Yes
+Hog_health_Hisako,Hog,Healthcare,11295.6,,0.9999,0.605,156.4261,,,,,0.0677,0.0696,-0.0433,Yes
+Hog_health_Jenny,Hog,Healthcare,6916.0,,0.9995,0.6849,227.4837,,,,,0.0744,0.0728,-0.0225,Yes
+Hog_health_Kesha,Hog,Healthcare,10757.1,,0.9994,,200.4542,,,,,0.0433,0.0439,0.0004,Yes
+Hog_health_May,Hog,Healthcare,28335.4,,,1.0,,,11.5,270.0075,0.9004,,,,
+Hog_industrial_Jay,Hog,Manufacturing/industrial,5931.6,,0.9997,,341.1108,,,,,0.1909,0.1482,-0.0097,Yes
+Hog_industrial_Jeremy,Hog,Manufacturing/industrial,1216.2,,1.0,,306.5257,,,,,0.3638,0.3009,-0.0814,No
+Hog_industrial_Joanne,Hog,Manufacturing/industrial,5281.6,,1.0,,254.3334,,,,,0.2624,0.2599,0.0458,Yes
+Hog_industrial_Mariah,Hog,Manufacturing/industrial,1065.6,,1.0,,141.9644,,,,,0.3747,0.3781,0.0865,No
+Hog_industrial_Quentin,Hog,Manufacturing/industrial,7559.7,,1.0,,119.0987,,,,,0.4591,0.3592,-0.1212,No
+Hog_industrial_Willette,Hog,Manufacturing/industrial,3270.3,,,,,,,,,,,,
+Hog_lodging_Brian,Hog,Lodging/residential,12876.5,,1.0,0.4027,71.4481,,,,,0.2405,0.1916,-0.0272,Yes
+Hog_lodging_Celeste,Hog,Lodging/residential,10874.7,,0.9969,,75.3502,,,,,0.204,0.1793,-0.0647,Yes
+Hog_lodging_Edgar,Hog,Lodging/residential,16494.9,,0.4648,,,,,,,,,,
+Hog_lodging_Francisco,Hog,Lodging/residential,14592.3,,1.0,,93.6919,,,,,0.3068,0.2684,-0.0639,Yes
+Hog_lodging_Hal,Hog,Lodging/residential,14241.9,,0.9971,,81.4565,,,,,0.4896,0.4625,-0.1793,No
+Hog_lodging_Mauricio,Hog,Lodging/residential,16251.0,,1.0,,118.0815,,,,,0.3113,0.2023,-0.0256,Yes
+Hog_lodging_Nikki,Hog,Lodging/residential,6929.1,,1.0,,71.7273,,,,,0.2761,0.2358,-0.0679,Yes
+Hog_lodging_Ora,Hog,Lodging/residential,21678.1,,1.0,0.4027,97.7156,,,,,0.2774,0.2521,0.1636,No
+Hog_lodging_Retha,Hog,Lodging/residential,17389.0,,0.9994,,182.4951,,,,,0.1615,0.1443,-0.0015,Yes
+Hog_lodging_Shanti,Hog,Lodging/residential,24355.1,,1.0,0.4621,96.1757,,,,,0.2397,0.2209,-0.0043,Yes
+Hog_lodging_Shonda,Hog,Lodging/residential,21437.1,,1.0,1.0,44.4058,,5.0,20.386,0.921,0.1614,0.1413,-0.0021,Yes
+Hog_office_Alexis,Hog,Office,2693.4,,1.0,,63.4663,0.2985,,,,0.397,0.3544,-0.004,No
+Hog_office_Alisha,Hog,Office,3103.1,,1.0,,33.9383,0.9062,,,,,,,
+Hog_office_Almeda,Hog,Office,6683.1,,1.0,0.5731,78.7207,0.4341,,,,0.217,0.219,-0.0366,Yes
+Hog_office_Bessie,Hog,Office,8975.5,,1.0,1.0,74.6282,0.4286,11.5,29.1547,0.626,0.1687,0.1594,-0.0373,Yes
+Hog_office_Betsy,Hog,Office,23175.3,,1.0,1.0,237.5833,0.6701,12.0,153.495,0.9206,0.7282,0.3773,-0.0297,No
+Hog_office_Bill,Hog,Office,13375.5,,1.0,,186.6316,0.9581,,,,0.2983,0.1824,-0.0103,Yes
+Hog_office_Bryan,Hog,Office,9655.0,,0.9901,0.8506,89.4778,0.4917,4.5,17.5712,0.1801,,,,
+Hog_office_Buford,Hog,Office,2521.9,,0.9839,,5.5122,1.0102,,,,0.5158,0.5118,0.0102,No
+Hog_office_Byron,Hog,Office,80038.2,,1.0,1.0,102.1571,0.6354,9.5,160.0452,0.9472,0.1264,0.1267,-0.0368,Yes
+Hog_office_Candi,Hog,Office,18156.7,,1.0,0.9309,144.7261,0.5734,13.5,499.4521,0.8736,0.1877,0.1943,-0.0578,Yes
+Hog_office_Carri,Hog,Office,2365.6,,0.9987,,127.4379,0.5304,,,,0.2444,0.214,-0.0225,Yes
+Hog_office_Catalina,Hog,Office,4900.4,,1.0,0.3908,95.6358,0.3881,,,,0.7819,0.7639,-0.0214,No
+Hog_office_Catharine,Hog,Office,11042.3,,0.9817,0.8691,343.3473,0.7515,7.0,187.3504,0.6825,0.2793,0.2638,-0.0328,Yes
+Hog_office_Charla,Hog,Office,9493.9,,0.9999,0.9612,173.2752,0.7672,13.0,92.9379,0.8444,0.0946,0.1022,0.0715,Yes
+Hog_office_Clemencia,Hog,Office,5453.7,,0.9985,,124.4362,0.7233,,,,0.0952,0.1036,-0.0126,Yes
+Hog_office_Concetta,Hog,Office,2699.9,,1.0,,48.9881,0.2692,,,,,,,
+Hog_office_Cordelia,Hog,Office,4420.1,,1.0,0.285,49.4288,0.2844,,,,0.3029,0.2746,-0.0747,Yes
+Hog_office_Corey,Hog,Office,12033.9,,0.9993,0.4273,84.7098,0.6705,,,,0.1671,0.1572,-0.0082,Yes
+Hog_office_Corie,Hog,Office,11102.7,,0.9916,0.9916,69.2233,0.4015,10.5,83.4859,0.7906,0.1487,0.1415,-0.0117,Yes
+Hog_office_Cornell,Hog,Office,62385.0,,1.0,0.9973,205.756,0.6071,9.5,217.1739,0.959,0.2574,0.1688,0.0449,Yes
+Hog_office_Cortney,Hog,Office,9895.2,,0.7567,0.8934,,,2.5,14.8046,0.1277,0.21,0.2088,-0.0883,Yes
+Hog_office_Darlene,Hog,Office,11307.6,,,1.0,,,11.5,91.4712,0.6898,,,,
+Hog_office_Darline,Hog,Office,1561.2,,1.0,0.8627,1125.5564,0.9774,0.0,48.7683,0.0478,0.1671,0.1691,0.0873,Yes
+Hog_office_Denita,Hog,Office,8824.7,,1.0,0.4344,54.8248,0.2792,,,,0.2072,0.2057,-0.1012,No
+Hog_office_Elizbeth,Hog,Office,8593.5,,0.9995,1.0,139.2519,0.6963,13.5,73.5194,0.9487,0.0627,0.0609,-0.0289,Yes
+Hog_office_Elke,Hog,Office,9635.7,,0.9989,0.6356,56.9542,0.3423,,,,0.1677,0.1658,-0.0671,Yes
+Hog_office_Elnora,Hog,Office,9770.3,,1.0,0.9854,617.7741,0.9375,0.0,32.5661,0.1822,0.1729,0.1074,0.0181,Yes
+Hog_office_Eloise,Hog,Office,11419.8,,1.0,0.5904,254.8436,0.6784,,,,0.064,0.0626,0.0398,Yes
+Hog_office_Elsy,Hog,Office,3698.2,,0.9998,,62.896,0.6387,,,,0.1647,0.1383,-0.0466,Yes
+Hog_office_Emmanuel,Hog,Office,1899.3,,0.9987,0.4813,127.1296,0.5659,,,,0.0927,0.0904,-0.0306,Yes
+Hog_office_Ervin,Hog,Office,3565.8,,,,,,,,,,,,
+Hog_office_Eugene,Hog,Office,4049.4,,,,,,,,,,,,
+Hog_office_Garrett,Hog,Office,28339.8,,0.9631,0.9699,115.2821,0.4313,10.5,54.7696,0.8686,0.3552,0.3296,-0.0762,No
+Hog_office_Guadalupe,Hog,Office,6778.0,,1.0,0.9997,58.8032,0.3875,12.5,66.2928,0.5928,0.2782,0.2719,-0.0905,Yes
+Hog_office_Gustavo,Hog,Office,6582.4,,1.0,0.4634,1005.6356,0.5805,,,,0.61,0.7263,0.5951,No
+Hog_office_Jillian,Hog,Office,17695.3,,,,,,,,,,,,
+Hog_office_Joey,Hog,Office,31275.8,,1.0,1.0,325.1656,0.7508,8.0,331.7441,0.884,0.3466,0.369,-0.0378,No
+Hog_office_Josefina,Hog,Office,14636.4,,1.0,0.6978,108.1504,0.6479,,,,0.072,0.073,-0.0017,Yes
+Hog_office_Judith,Hog,Office,18626.2,,0.3599,,,,,,,,,,
+Hog_office_Lanell,Hog,Office,14209.1,,0.9998,0.4071,84.3199,0.3096,,,,0.1945,0.1953,-0.0737,Yes
+Hog_office_Lavon,Hog,Office,1530.3,,0.9713,,1179.2439,1.0596,,,,1.6362,1.2011,-0.0727,No
+Hog_office_Leanne,Hog,Office,7646.1,,0.9999,0.5204,153.0974,0.6622,,,,0.0535,0.058,0.0208,Yes
+Hog_office_Leon,Hog,Office,1938.3,,1.0,,30.7269,0.3491,,,,0.283,0.2795,0.05,Yes
+Hog_office_Lizzie,Hog,Office,10351.6,,1.0,,77.7153,0.3478,,,,0.182,0.1815,0.0589,Yes
+Hog_office_Mack,Hog,Office,5332.1,,0.9986,,149.54,0.7078,,,,0.1445,0.1406,0.0997,Yes
+Hog_office_Man,Hog,Office,8099.9,,0.9998,,67.2288,0.8047,,,,0.1277,0.1275,-0.0054,Yes
+Hog_office_Mari,Hog,Office,6302.4,,1.0,,69.8824,0.4286,,,,0.4888,0.3722,-0.1243,No
+Hog_office_Marilyn,Hog,Office,5525.5,,1.0,,53.7248,0.6578,,,,0.4067,0.3782,-0.2058,No
+Hog_office_Marlena,Hog,Office,12239.5,,0.9991,0.287,58.2508,0.1582,,,,0.1829,0.1826,-0.0195,Yes
+Hog_office_Marlene,Hog,Office,7451.3,,1.0,1.0,53.3081,0.3125,5.5,16.0558,0.7665,0.2523,0.2003,0.016,Yes
+Hog_office_Mary,Hog,Office,4931.0,,1.0,0.4006,56.2328,0.3544,,,,0.1698,0.1741,-0.0179,Yes
+Hog_office_Merilyn,Hog,Office,3446.3,,0.9614,,74.8694,0.808,,,,0.2636,0.243,-0.0141,Yes
+Hog_office_Migdalia,Hog,Office,6754.9,,1.0,,41.9248,0.4662,,,,0.2392,0.2105,-0.0684,Yes
+Hog_office_Mike,Hog,Office,5924.5,,1.0,,99.3404,0.6117,,,,0.1936,0.1984,0.0705,Yes
+Hog_office_Miriam,Hog,Office,1418.5,,1.0,0.4596,140.4284,0.489,,,,0.1681,0.1686,-0.023,Yes
+Hog_office_Myles,Hog,Office,7412.0,,0.9773,1.0,60.6108,0.4049,9.5,31.505,0.6218,0.1539,0.1489,-0.0466,Yes
+Hog_office_Nancie,Hog,Office,8348.1,,0.9989,0.5622,67.4304,0.3617,,,,0.218,0.2159,0.0596,Yes
+Hog_office_Napoleon,Hog,Office,12365.4,,1.0,0.9902,90.8743,0.5164,9.0,58.7267,0.8747,0.1155,0.114,-0.0065,Yes
+Hog_office_Nia,Hog,Office,53614.4,,1.0,0.8987,272.3477,0.6444,7.5,229.4056,0.9312,0.4926,0.2555,-0.1436,No
+Hog_office_Patrick,Hog,Office,964.8,,1.0,,89.5283,0.474,,,,0.2944,0.2881,-0.2106,No
+Hog_office_Randi,Hog,Office,8556.3,,1.0,,90.9041,0.4558,,,,0.3729,0.3002,-0.1062,No
+Hog_office_Richelle,Hog,Office,9285.3,,1.0,0.9639,78.4725,0.4694,9.5,142.6018,0.8911,0.0933,0.1006,-0.0606,Yes
+Hog_office_Roger,Hog,Office,9124.2,,0.9984,0.5332,239.6576,0.8553,,,,0.2426,0.2402,-0.1054,No
+Hog_office_Rolando,Hog,Office,18033.5,,1.0,1.0,214.1443,0.8667,10.5,368.1699,0.8827,0.6019,0.6285,0.5687,No
+Hog_office_Sarah,Hog,Office,14150.2,,0.9999,0.679,279.7449,0.8393,,,,0.037,0.039,0.0023,Yes
+Hog_office_Shawna,Hog,Office,18213.0,,1.0,0.5914,66.9812,0.2654,,,,0.1786,0.1696,-0.0357,Yes
+Hog_office_Shawnna,Hog,Office,27312.6,,1.0,,127.1575,0.4045,,,,0.2175,0.1746,-0.0764,Yes
+Hog_office_Sherrie,Hog,Office,8639.4,,1.0,,40.9834,0.3919,,,,0.2776,0.2006,-0.0158,Yes
+Hog_office_Shon,Hog,Office,7837.8,,1.0,0.3798,81.6667,0.5259,,,,0.2043,0.1988,-0.1336,No
+Hog_office_Simon,Hog,Office,2550.4,,1.0,0.5814,66.4217,0.3429,,,,0.1995,0.2063,0.0017,Yes
+Hog_office_Sonny,Hog,Office,5837.7,,0.9932,,374.9351,0.7646,,,,0.2041,0.1185,0.0231,Yes
+Hog_office_Sung,Hog,Office,3328.6,,0.9903,,121.9506,0.7079,,,,0.2186,0.1771,-0.0287,Yes
+Hog_office_Sydney,Hog,Office,8094.7,,1.0,0.5314,139.6942,0.6093,,,,0.0972,0.1065,0.0473,Yes
+Hog_office_Terry,Hog,Office,24854.9,,0.9999,1.0,275.6843,0.6962,11.0,204.8328,0.9346,0.6871,0.3769,0.1964,No
+Hog_office_Thomas,Hog,Office,2092.9,,0.8912,,,,,,,1.2433,0.9559,-0.3409,No
+Hog_office_Valda,Hog,Office,5255.4,,1.0,,47.7025,0.3237,,,,0.2279,0.2033,-0.0093,Yes
+Hog_office_Vera,Hog,Office,8483.5,,1.0,0.3844,114.5264,0.3855,,,,0.1722,0.1489,-0.0446,Yes
+Hog_other_Lynette,Hog,Other,6021.0,,0.9994,,3.9476,,,,,0.4288,0.4108,-0.2415,No
+Hog_other_Noma,Hog,Other,2568.6,,1.0,,87.5499,,,,,0.1423,0.174,-0.0201,Yes
+Hog_other_Tobias,Hog,Other,2220.7,,0.9903,,135.9194,,,,,0.3098,0.2836,-0.1691,No
+Hog_parking_Antoinette,Hog,Parking,1949.7,,1.0,,81.3407,,,,,0.2445,0.1995,-0.0814,Yes
+Hog_parking_Bernardo,Hog,Parking,7796.3,,0.9912,1.0,65.361,,16.0,19.7015,0.6418,0.2894,0.2802,-0.1983,No
+Hog_parking_Cliff,Hog,Parking,9320.8,,0.9983,,94.0662,,,,,0.208,0.1493,-0.0476,Yes
+Hog_parking_Jean,Hog,Parking,16561.8,,1.0,,30.4603,,,,,0.7771,0.2839,-0.0261,Yes
+Hog_parking_Jeana,Hog,Parking,7782.7,,1.0,,31.8652,,,,,0.4048,0.3011,-0.0509,No
+Hog_parking_Joan,Hog,Parking,49007.2,,0.0001,,,,,,,,,,
+Hog_parking_Marcus,Hog,Parking,25222.4,,1.0,,31.4875,,,,,0.4404,0.2091,0.0962,Yes
+Hog_parking_Shannon,Hog,Parking,63138.2,,1.0,,16.1222,,,,,0.4177,0.2957,0.0643,Yes
+Hog_public_Brad,Hog,Public services,22066.1,,0.9772,1.0,390.7493,,6.0,140.9699,0.7879,0.0679,0.0743,-0.0345,Yes
+Hog_public_Crystal,Hog,Public services,27388.9,,1.0,0.468,93.5689,,,,,0.2692,0.1714,-0.0419,Yes
+Hog_public_Gerard,Hog,Public services,7725.3,,1.0,0.5124,57.8968,,,,,0.3025,0.3015,-0.2063,No
+Hog_public_Kevin,Hog,Public services,35416.6,,1.0,0.997,136.9887,,9.0,101.3404,0.7824,0.5579,0.3016,0.0371,No
+Hog_public_Octavia,Hog,Public services,18554.8,,1.0,0.6227,90.7009,,,,,0.138,0.1421,-0.0381,Yes
+Hog_science_Max,Hog,Technology/science,8310.7,,1.0,,164.6506,,,,,0.1048,0.097,0.0889,Yes
+Hog_services_Adrianna,Hog,Services,4696.4,,1.0,,504.6445,,,,,0.4364,0.3524,0.142,No
+Hog_services_Cory,Hog,Services,7290.9,,,,,,,,,,,,
+Hog_services_Danny,Hog,Services,1085.2,,,,,,,,,,,,
+Hog_services_Joe,Hog,Services,3904.5,,0.9997,,60.9044,,,,,0.3324,0.2594,-0.0597,Yes
+Hog_services_Kerrie,Hog,Services,2501.5,,1.0,,68.9361,,,,,0.1673,0.1943,0.0077,Yes
+Hog_services_Marshall,Hog,Services,6506.9,,0.9986,,106.8666,,,,,0.2224,0.1386,0.0227,Yes
+Hog_warehouse_Kaye,Hog,Warehouse/storage,1770.6,,,,,,,,,,,,
+Hog_warehouse_Louise,Hog,Warehouse/storage,6185.9,,1.0,,16.7633,,,,,0.3919,0.3611,-0.0021,No
+Hog_warehouse_Porsha,Hog,Warehouse/storage,3666.3,,1.0,,28.2023,,,,,0.4609,0.3605,0.0166,No
+Hog_warehouse_Rosanna,Hog,Warehouse/storage,981.0,,0.9834,,194.7719,,,,,0.4116,0.3893,0.1057,No
+Lamb_assembly_Alden,Lamb,Entertainment/public assembly,811.0,1976,0.2143,,,,,,,,,,
+Lamb_assembly_Bertie,Lamb,Entertainment/public assembly,13908.0,1976,0.6176,,,,,,,,,,
+Lamb_assembly_Cesar,Lamb,Entertainment/public assembly,1422.0,1976,0.2139,,,,,,,,,,
+Lamb_assembly_Cherie,Lamb,Entertainment/public assembly,4392.0,1976,0.4797,,,,,,,,,,
+Lamb_assembly_Corliss,Lamb,Entertainment/public assembly,2887.0,1976,0.2605,,,,,,,,,,
+Lamb_assembly_Delilah,Lamb,Entertainment/public assembly,2887.0,1976,0.1208,,,,,,,,,,
+Lamb_assembly_Dillon,Lamb,Entertainment/public assembly,5313.0,1976,0.4795,,,,,,,,,,
+Lamb_assembly_Dorathy,Lamb,Entertainment/public assembly,815.0,1966,0.3733,,,,,,,,,,
+Lamb_assembly_Dorothy,Lamb,Entertainment/public assembly,5960.0,,0.625,,,,,,,,,,
+Lamb_assembly_Dudley,Lamb,Entertainment/public assembly,2588.0,1976,0.118,,,,,,,,,,
+Lamb_assembly_Elinor,Lamb,Entertainment/public assembly,4598.0,1976,0.4797,,,,,,,,,,
+Lamb_assembly_Ethel,Lamb,Entertainment/public assembly,3854.0,1976,0.0824,,,,,,,,,,
+Lamb_assembly_Eugenia,Lamb,Entertainment/public assembly,1187.0,1976,0.1732,,,,,,,,,,
+Lamb_assembly_Isa,Lamb,Entertainment/public assembly,690.0,1976,0.3708,,,,,,,,,,
+Lamb_assembly_Jerry,Lamb,Entertainment/public assembly,1037.0,1919,0.5118,,,,,,,,,,
+Lamb_assembly_Katelyn,Lamb,Entertainment/public assembly,4519.0,1919,0.6196,,,,,,,,,,
+Lamb_assembly_Kurt,Lamb,Entertainment/public assembly,683.0,1945,0.3231,,,,,,,,,,
+Lamb_assembly_Librada,Lamb,Entertainment/public assembly,2957.0,1976,0.625,,,,,,,,,,
+Lamb_assembly_Louis,Lamb,Entertainment/public assembly,3373.0,1976,0.7401,,,,,,,,,,
+Lamb_assembly_Nicole,Lamb,Entertainment/public assembly,642.0,1945,0.3006,,,,,,,,,,
+Lamb_assembly_Ossie,Lamb,Entertainment/public assembly,1119.0,1976,0.2605,,,,,,,,,,
+Lamb_assembly_Queen,Lamb,Entertainment/public assembly,522.0,1976,0.2058,,,,,,,,,,
+Lamb_assembly_Rosa,Lamb,Entertainment/public assembly,1132.0,1976,0.6991,,,,,,,,,,
+Lamb_assembly_Steven,Lamb,Entertainment/public assembly,506.0,1976,0.3785,,,,,,,,,,
+Lamb_assembly_Tasha,Lamb,Entertainment/public assembly,443.0,1976,0.2605,,,,,,,,,,
+Lamb_assembly_Tawana,Lamb,Entertainment/public assembly,882.0,1945,0.3734,,,,,,,,,,
+Lamb_assembly_Theresa,Lamb,Entertainment/public assembly,990.0,1976,0.3734,,,,,,,,,,
+Lamb_assembly_Walter,Lamb,Entertainment/public assembly,1460.0,1966,0.2605,,,,,,,,,,
+Lamb_assembly_Zita,Lamb,Entertainment/public assembly,642.0,1966,0.0001,,,,,,,,,,
+Lamb_education_Aldo,Lamb,Education,736.0,1966,0.3074,,,,,,,,,,
+Lamb_education_Alina,Lamb,Education,1877.0,1976,0.1201,,,,,,,,,,
+Lamb_education_Antonio,Lamb,Education,9516.0,1945,0.5929,,,,,,,,,,
+Lamb_education_Armando,Lamb,Education,11200.9,1945,0.7259,,,,,,,,,,
+Lamb_education_Augustine,Lamb,Education,2939.0,1966,0.2139,,,,,,,,,,
+Lamb_education_Bert,Lamb,Education,2403.0,1919,0.7295,,,,,,,,,,
+Lamb_education_Bettye,Lamb,Education,2692.0,1919,0.3953,,,,,,,,,,
+Lamb_education_Camille,Lamb,Education,6382.0,1966,0.1213,,,,,,,,,,
+Lamb_education_Carlton,Lamb,Education,3323.0,1966,0.7049,,,,,,,,,,
+Lamb_education_Chet,Lamb,Education,1078.0,1945,0.362,,,,,,,,,,
+Lamb_education_Daniel,Lamb,Education,1432.0,1976,0.7539,,,,,,,0.571,0.5095,-0.0964,No
+Lamb_education_Darrel,Lamb,Education,11954.9,1966,0.5982,,,,,,,,,,
+Lamb_education_Debby,Lamb,Education,2961.0,1919,0.4145,,,,,,,,,,
+Lamb_education_Dolly,Lamb,Education,2154.0,1966,0.557,,,,,,,,,,
+Lamb_education_Domitila,Lamb,Education,12924.0,1976,0.5876,,,,,,,,,,
+Lamb_education_Dwayne,Lamb,Education,1391.0,1976,0.7539,,,,,,,0.531,0.4877,-0.0644,No
+Lamb_education_Ellen,Lamb,Education,2061.0,1919,0.3734,,,,,,,,,,
+Lamb_education_Emery,Lamb,Education,10133.0,1966,0.5249,,,,,,,,,,
+Lamb_education_Emilie,Lamb,Education,1303.0,1966,0.7268,,,,,,,,,,
+Lamb_education_Eula,Lamb,Education,2927.0,1919,0.1894,,,,,,,,,,
+Lamb_education_Faith,Lamb,Education,1597.0,1919,0.7295,,,,,,,,,,
+Lamb_education_Felicia,Lamb,Education,2182.0,1966,0.557,,,,,,,,,,
+Lamb_education_Felipe,Lamb,Education,9005.0,1966,0.5929,,,,,,,,,,
+Lamb_education_Fred,Lamb,Education,2708.0,1919,0.7295,,,,,,,,,,
+Lamb_education_Freddy,Lamb,Education,1205.0,1976,0.2142,,,,,,,,,,
+Lamb_education_Gabriel,Lamb,Education,2193.0,1976,0.2112,,,,,,,,,,
+Lamb_education_Gabrielle,Lamb,Education,2572.0,1919,0.7402,,,,,,,,,,
+Lamb_education_Garry,Lamb,Education,3157.0,1976,0.1208,,,,,,,,,,
+Lamb_education_Harold,Lamb,Education,1188.0,1966,0.1208,,,,,,,,,,
+Lamb_education_Heidi,Lamb,Education,2164.0,1976,0.5434,,,,,,,,,,
+Lamb_education_Hellen,Lamb,Education,1123.0,1919,0.7237,,,,,,,,,,
+Lamb_education_Hilary,Lamb,Education,1281.0,1919,0.2139,,,,,,,,,,
+Lamb_education_Hillary,Lamb,Education,2238.0,1976,0.1184,,,,,,,,,,
+Lamb_education_Hubert,Lamb,Education,1047.0,1976,0.2224,,,,,,,,,,
+Lamb_education_Hui,Lamb,Education,3462.0,1919,0.2139,,,,,,,,,,
+Lamb_education_Ira,Lamb,Education,1048.0,1976,0.3291,,,,,,,,,,
+Lamb_education_Isabelle,Lamb,Education,2253.0,1966,0.2139,,,,,,,,,,
+Lamb_education_Jane,Lamb,Education,2777.0,1966,0.5434,,,,,,,,,,
+Lamb_education_Junior,Lamb,Education,11285.0,1966,0.5929,,,,,,,,,,
+Lamb_education_Kasha,Lamb,Education,2335.0,1966,0.3731,,,,,,,,,,
+Lamb_education_Kayla,Lamb,Education,2418.0,1919,0.5571,,,,,,,,,,
+Lamb_education_Larissa,Lamb,Education,2555.0,1976,0.3682,,,,,,,,,,
+Lamb_education_Lawrence,Lamb,Education,2143.0,1976,0.5874,,,,,,,,,,
+Lamb_education_Lazaro,Lamb,Education,8866.0,1966,0.4417,,,,,,,,,,
+Lamb_education_Lemuel,Lamb,Education,1589.0,1966,0.3734,,,,,,,,,,
+Lamb_education_Leopoldo,Lamb,Education,3984.0,1976,0.3759,,,,,,,,,,
+Lamb_education_Logan,Lamb,Education,2152.0,1976,0.5051,,,,,,,,,,
+Lamb_education_Lucas,Lamb,Education,1737.0,1919,0.7565,,,,,,,2.6429,2.5156,-1.6146,No
+Lamb_education_Luz,Lamb,Education,14474.9,2013,0.6807,,,,,,,,,,
+Lamb_education_Mae,Lamb,Education,11247.0,1976,0.5892,,,,,,,,,,
+Lamb_education_Manuel,Lamb,Education,2844.0,1976,0.2139,,,,,,,,,,
+Lamb_education_Marc,Lamb,Education,811.0,1976,0.4966,,,,,,,,,,
+Lamb_education_Maritza,Lamb,Education,2815.0,1966,0.7295,,,,,,,,,,
+Lamb_education_Marty,Lamb,Education,1201.0,1976,0.3674,,,,,,,,,,
+Lamb_education_Maxwell,Lamb,Education,2635.0,1919,0.2139,,,,,,,,,,
+Lamb_education_Mckenzie,Lamb,Education,11710.0,1966,0.6092,,,,,,,,,,
+Lamb_education_Moses,Lamb,Education,1295.0,1976,0.7295,,,,,,,,,,
+Lamb_education_Nathan,Lamb,Education,2937.0,1976,0.3734,,,,,,,,,,
+Lamb_education_Nichol,Lamb,Education,4373.0,1945,0.2046,,,,,,,,,,
+Lamb_education_Norris,Lamb,Education,3211.0,1966,0.7321,,,,,,,,,,
+Lamb_education_Patsy,Lamb,Education,2991.0,1919,0.1208,,,,,,,,,,
+Lamb_education_Phil,Lamb,Education,1014.0,1976,0.3678,,,,,,,,,,
+Lamb_education_Philomena,Lamb,Education,12732.0,1966,0.593,,,,,,,,,,
+Lamb_education_Princess,Lamb,Education,1769.0,1976,0.2139,,,,,,,,,,
+Lamb_education_Randal,Lamb,Education,2678.0,1976,0.7295,,,,,,,,,,
+Lamb_education_Renae,Lamb,Education,6993.0,1966,0.0,,,,,,,,,,
+Lamb_education_Rick,Lamb,Education,1584.0,1966,0.2139,,,,,,,,,,
+Lamb_education_Robin,Lamb,Education,8794.0,1976,0.5927,,,,,,,,,,
+Lamb_education_Rodrigo,Lamb,Education,6149.0,1976,0.5874,,,,,,,,,,
+Lamb_education_Ruben,Lamb,Education,1578.0,1976,0.3734,,,,,,,,,,
+Lamb_education_Sabrina,Lamb,Education,1065.0,1976,0.725,,,,,,,,,,
+Lamb_education_Salvador,Lamb,Education,2570.0,1966,0.5571,,,,,,,,,,
+Lamb_education_Sara,Lamb,Education,8711.0,1945,0.6,,,,,,,,,,
+Lamb_education_Stefan,Lamb,Education,2151.0,1976,0.2139,,,,,,,,,,
+Lamb_education_Sunny,Lamb,Education,1691.0,1919,0.7511,,,,,,,0.6774,0.6087,-0.0218,No
+Lamb_education_Sylvester,Lamb,Education,2132.0,1976,0.7284,,,,,,,,,,
+Lamb_education_Terina,Lamb,Education,14868.0,1966,0.5971,,,,,,,,,,
+Lamb_education_Traci,Lamb,Education,1374.0,1976,0.6808,,,,,,,,,,
+Lamb_education_Vaughn,Lamb,Education,2619.0,1919,0.7321,,,,,,,,,,
+Lamb_education_Wanda,Lamb,Education,1086.0,1976,0.3731,,,,,,,,,,
+Lamb_education_Wilbert,Lamb,Education,2215.0,1945,0.3679,,,,,,,,,,
+Lamb_education_Willetta,Lamb,Education,3528.0,1976,0.0001,,,,,,,,,,
+Lamb_education_Williams,Lamb,Education,8255.0,1976,0.5928,,,,,,,,,,
+Lamb_food_Sylvia,Lamb,Food sales and service,3280.0,1919,0.3759,,,,,,,,,,
+Lamb_health_Ken,Lamb,Healthcare,1716.0,1966,0.625,,,,,,,,,,
+Lamb_industrial_Carla,Lamb,Manufacturing/industrial,8426.0,1976,0.6196,,,,,,,,,,
+Lamb_industrial_Enrique,Lamb,Manufacturing/industrial,358.0,1976,0.625,,,,,,,,,,
+Lamb_industrial_Venessa,Lamb,Manufacturing/industrial,588.0,1919,0.3952,,,,,,,,,,
+Lamb_industrial_Willard,Lamb,Manufacturing/industrial,965.0,1976,0.3667,,,,,,,,,,
+Lamb_lodging_Burt,Lamb,Lodging/residential,705.0,1976,0.2605,,,,,,,,,,
+Lamb_lodging_Harley,Lamb,Lodging/residential,1587.0,1919,0.3734,,,,,,,,,,
+Lamb_office_Anthony,Lamb,Office,633.0,1976,,,,,,,,,,,
+Lamb_office_Bertha,Lamb,Office,5336.0,1976,0.4306,,,,,,,,,,
+Lamb_office_Caitlin,Lamb,Office,3365.0,1976,0.458,,,,,,,,,,
+Lamb_office_Callie,Lamb,Office,689.0,1976,0.3979,,,,,,,,,,
+Lamb_office_Corine,Lamb,Office,501.0,1919,0.2452,,,,,,,,,,
+Lamb_office_Donita,Lamb,Office,972.0,1976,0.3727,,,,,,,,,,
+Lamb_office_Gerardo,Lamb,Office,4859.0,1966,0.2139,,,,,,,,,,
+Lamb_office_Jo,Lamb,Office,1542.0,1976,0.1208,,,,,,,,,,
+Lamb_office_Joanna,Lamb,Office,1103.0,1966,0.0,,,,,,,,,,
+Lamb_office_Kent,Lamb,Office,1200.0,1919,0.3369,,,,,,,,,,
+Lamb_office_Kerry,Lamb,Office,3962.0,1976,0.2074,,,,,,,,,,
+Lamb_office_Maggie,Lamb,Office,1134.0,1976,0.2081,,,,,,,,,,
+Lamb_office_Peggy,Lamb,Office,432.0,1976,0.1809,,,,,,,,,,
+Lamb_office_Raymond,Lamb,Office,1805.0,1945,0.2139,,,,,,,,,,
+Lamb_office_Stefani,Lamb,Office,1063.0,1976,0.3953,,,,,,,,,,
+Lamb_office_Vasiliki,Lamb,Office,25087.0,1976,0.6247,,,,,,,,,,
+Lamb_office_Velma,Lamb,Office,14165.0,1919,0.6248,,,,,,,,,,
+Lamb_office_William,Lamb,Office,732.0,1919,0.3703,,,,,,,,,,
+Lamb_other_Katharina,Lamb,Other,536.0,1976,0.2605,,,,,,,,,,
+Lamb_other_Minerva,Lamb,Other,522.0,1976,0.5571,,,,,,,,,,
+Lamb_public_Angeline,Lamb,Public services,3889.0,1919,0.2139,,,,,,,,,,
+Lamb_public_Bradly,Lamb,Public services,1892.0,1976,0.118,,,,,,,,,,
+Lamb_public_Grace,Lamb,Public services,5664.9,1976,0.4477,,,,,,,,,,
+Lamb_public_Gracie,Lamb,Public services,915.0,1976,0.2605,,,,,,,,,,
+Lamb_public_Nyla,Lamb,Public services,657.0,1919,0.4305,,,,,,,,,,
+Lamb_public_Vania,Lamb,Public services,4032.0,1976,0.6183,,,,,,,,,,
+Lamb_warehouse_Allan,Lamb,Warehouse/storage,1457.0,1966,0.5621,,,,,,,,,,
+Moose_education_Abbie,Moose,Education,45000.0,1952,0.9965,0.987,234.7593,0.6643,13.5,18.5149,0.3249,0.1066,0.118,-0.0752,Yes
+Moose_education_Clark,Moose,Education,70999.9,1979,0.9966,0.4233,102.1144,0.4757,,,,0.1339,0.1382,-0.0489,Yes
+Moose_education_Dennis,Moose,Education,6000.0,1923,,0.9967,,,7.0,19.9362,0.9506,,,,
+Moose_education_Diane,Moose,Education,16999.9,1962,0.4373,0.5095,,,,,,,,,
+Moose_education_Florence,Moose,Education,26999.9,1995,0.9963,0.9966,107.0266,0.3742,7.0,30.1519,0.624,,,,
+Moose_education_Gladys,Moose,Education,67999.9,1969,0.9898,0.2862,140.4719,0.5447,,,,0.1124,0.1167,-0.0495,Yes
+Moose_education_Leland,Moose,Education,48999.9,1976,0.9966,0.3938,255.9156,0.6315,,,,,,,
+Moose_education_Lori,Moose,Education,14000.0,1964,0.9898,0.4394,129.9052,1.0464,,,,0.1502,0.0797,0.0245,Yes
+Moose_education_Maria,Moose,Education,35999.9,1960,0.9897,0.4062,204.7988,0.9927,,,,0.295,0.2987,0.1914,No
+Moose_education_Marina,Moose,Education,6000.0,1955,0.9966,0.4339,58.7324,0.6182,,,,0.1091,0.1058,-0.0175,Yes
+Moose_education_Marlon,Moose,Education,21000.0,1965,0.9927,0.7219,79.5483,0.4654,,,,0.1626,0.1599,0.0408,Yes
+Moose_education_Omar,Moose,Education,31000.0,1938,,0.9967,,,10.5,20.5231,0.7424,,,,
+Moose_education_Rene,Moose,Education,37999.9,1970,0.9966,0.9966,108.9176,0.2568,12.0,31.7617,0.4773,0.2074,0.2122,-0.0356,Yes
+Moose_education_Ricardo,Moose,Education,14000.0,,1.0,0.9878,197.726,0.756,2.5,19.4278,0.8662,0.1213,0.1038,0.034,Yes
+Moose_education_Sasha,Moose,Education,8000.0,1911,0.0,0.9967,,,8.5,21.8596,0.8419,,,,
+Mouse_health_Buddy,Mouse,Healthcare,1749.0,,0.0003,,,,,,,,,,
+Mouse_health_Estela,Mouse,Healthcare,17193.0,1936,0.7725,,,,,,,0.0913,0.0947,-0.0109,Yes
+Mouse_health_Ileana,Mouse,Healthcare,5399.0,1954,0.7716,,,,,,,0.2646,0.2529,-0.2022,No
+Mouse_health_Justin,Mouse,Healthcare,17735.0,2012,0.7711,,,,,,,0.1728,0.1484,0.0814,Yes
+Mouse_health_Modesto,Mouse,Healthcare,17993.0,1994,0.7724,,,,,,,0.6247,0.8796,-0.7539,No
+Mouse_lodging_Vicente,Mouse,Lodging/residential,3489.0,2006,0.7727,,,,,,,0.1787,0.2002,0.0163,Yes
+Mouse_science_Micheal,Mouse,Technology/science,5931.0,1996,0.0205,,,,,,,,,,
+Panther_assembly_Carrol,Panther,Entertainment/public assembly,595.7,2006,0.9987,,388.9027,,,,,,,,
+Panther_assembly_David,Panther,Entertainment/public assembly,2503.2,2001,0.9987,,239.6141,,,,,,,,
+Panther_assembly_Denice,Panther,Entertainment/public assembly,34445.9,1991,0.9987,,121.3002,,,,,,,,
+Panther_assembly_Gwyneth,Panther,Entertainment/public assembly,7109.6,2007,0.9989,,294.6932,,,,,,,,
+Panther_assembly_Pamella,Panther,Entertainment/public assembly,7556.5,2005,0.9985,,119.2347,,,,,,,,
+Panther_education_Alecia,Panther,Education,9805.4,2001,0.9986,,185.6183,0.582,,,,,,,
+Panther_education_Annetta,Panther,Education,9232.7,2000,0.9989,0.7248,101.9919,0.5912,,,,,,,
+Panther_education_Aurora,Panther,Education,8012.9,2013,0.9989,0.9965,136.5559,0.3813,15.5,169.3429,0.388,,,,
+Panther_education_Cleopatra,Panther,Education,2012.0,2016,0.9986,0.9808,120.3302,0.3019,10.0,89.8318,0.325,,,,
+Panther_education_Diann,Panther,Education,2200.4,2002,0.9985,,301.2864,0.2395,,,,,,,
+Panther_education_Edna,Panther,Education,9896.3,1970,0.9981,,118.1227,0.5654,,,,,,,
+Panther_education_Emily,Panther,Education,6326.1,2003,0.9986,0.9989,184.879,0.572,19.0,237.8651,0.8052,,,,
+Panther_education_Enriqueta,Panther,Education,7084.5,2007,0.9953,0.9694,122.6277,0.4935,16.0,102.9943,0.726,,,,
+Panther_education_Genevieve,Panther,Education,12159.6,1985,0.9558,,191.2476,0.8106,,,,,,,
+Panther_education_Gina,Panther,Education,10833.1,1975,0.9987,,314.3814,0.8523,,,,,,,
+Panther_education_Guillermina,Panther,Education,2064.3,2002,,,,,,,,,,,
+Panther_education_Hugh,Panther,Education,10395.0,1996,0.9986,,511.7675,0.9665,,,,,,,
+Panther_education_Ivan,Panther,Education,5751.1,2001,0.9986,0.7709,197.8614,0.6955,18.0,443.8716,0.8786,,,,
+Panther_education_Janis,Panther,Education,1015.6,1986,0.9984,,234.9957,0.4647,,,,,,,
+Panther_education_Jarrett,Panther,Education,249.4,1968,,,,,,,,,,,
+Panther_education_Jerome,Panther,Education,11974.0,2009,0.9989,0.9993,357.808,0.847,17.0,525.4272,0.8447,,,,
+Panther_education_Jonathan,Panther,Education,331.6,1996,0.9261,,214.8723,0.8444,,,,,,,
+Panther_education_Joyce,Panther,Education,7896.8,1991,,,,,,,,,,,
+Panther_education_Karri,Panther,Education,5076.6,1996,0.962,,671.3382,0.9781,,,,,,,
+Panther_education_Lacey,Panther,Education,337.0,1995,,,,,,,,,,,
+Panther_education_Mattie,Panther,Education,499.4,1991,0.9986,,114.7324,0.2588,,,,,,,
+Panther_education_Misty,Panther,Education,252.7,2004,0.9977,,1130.1539,1.0044,,,,,,,
+Panther_education_Mohammad,Panther,Education,10244.6,1977,0.9987,,124.9084,0.5922,,,,,,,
+Panther_education_Neal,Panther,Education,7578.7,1997,0.9989,0.862,272.2626,0.8764,18.0,221.2065,0.7419,,,,
+Panther_education_Quintin,Panther,Education,10578.5,2006,0.9986,0.947,253.4472,0.6442,19.0,341.7698,0.5769,,,,
+Panther_education_Richard,Panther,Education,534.3,1976,,,,,,,,,,,
+Panther_education_Rosalie,Panther,Education,690.5,2008,0.9977,,787.4257,1.0229,,,,,,,
+Panther_education_Scarlett,Panther,Education,2737.8,1968,0.9989,,69.2442,0.5453,,,,,,,
+Panther_education_Shelton,Panther,Education,5649.3,2003,0.9986,,189.0672,0.8281,,,,,,,
+Panther_education_Sophia,Panther,Education,4559.0,1968,0.9989,,272.7359,0.9464,,,,,,,
+Panther_education_Teofila,Panther,Education,8723.3,1999,0.9987,0.7323,158.6082,0.5588,,,,,,,
+Panther_education_Tina,Panther,Education,743.2,2000,0.9989,,81.658,0.5114,,,,,,,
+Panther_education_Vincent,Panther,Education,11248.1,1989,0.9986,0.9855,110.974,0.4071,13.0,139.0727,0.7252,,,,
+Panther_education_Violet,Panther,Education,730.9,2011,0.9986,,1762.451,0.9131,,,,,,,
+Panther_education_Zelda,Panther,Education,7519.8,2010,0.9986,0.9796,95.961,0.3741,7.5,40.467,0.2732,,,,
+Panther_lodging_Aaron,Panther,Lodging/residential,526.0,2013,,,,,,,,,,,
+Panther_lodging_Alita,Panther,Lodging/residential,5582.4,2013,0.9987,,117.3101,,,,,,,,
+Panther_lodging_Alyssa,Panther,Lodging/residential,1361.2,1994,,,,,,,,,,,
+Panther_lodging_Amos,Panther,Lodging/residential,1337.2,1997,,,,,,,,,,,
+Panther_lodging_Anastasia,Panther,Lodging/residential,2272.0,1968,0.9986,,202.144,,,,,,,,
+Panther_lodging_Arlene,Panther,Lodging/residential,879.8,1988,,,,,,,,,,,
+Panther_lodging_Awilda,Panther,Lodging/residential,5499.9,1999,0.9986,,151.1666,,,,,,,,
+Panther_lodging_Blaine,Panther,Lodging/residential,3594.0,2001,0.9986,,183.5545,,,,,,,,
+Panther_lodging_Bonnie,Panther,Lodging/residential,1290.4,2013,,,,,,,,,,,
+Panther_lodging_Carroll,Panther,Lodging/residential,1361.2,1994,,,,,,,,,,,
+Panther_lodging_Cora,Panther,Lodging/residential,17433.0,2007,0.9987,0.7989,69.423,,22.5,260.3192,0.584,,,,
+Panther_lodging_Cornelia,Panther,Lodging/residential,4935.9,2002,0.9987,,74.5489,,,,,,,,
+Panther_lodging_Dean,Panther,Lodging/residential,508.8,1989,,,,,,,,,,,
+Panther_lodging_Dianna,Panther,Lodging/residential,2272.0,1968,0.9986,,210.9625,,,,,,,,
+Panther_lodging_Drew,Panther,Lodging/residential,785.0,1988,,,,,,,,,,,
+Panther_lodging_Edison,Panther,Lodging/residential,6072.0,2013,0.9987,,147.3257,,,,,,,,
+Panther_lodging_Edmond,Panther,Lodging/residential,4935.9,2001,0.9987,,74.2157,,,,,,,,
+Panther_lodging_Else,Panther,Lodging/residential,3459.8,1981,0.9989,,112.9321,,,,,,,,
+Panther_lodging_Fausto,Panther,Lodging/residential,3459.8,1981,0.9989,,130.3179,,,,,,,,
+Panther_lodging_Floyd,Panther,Lodging/residential,3969.8,2001,0.9987,,352.7647,,,,,,,,
+Panther_lodging_Gale,Panther,Lodging/residential,5499.9,1999,0.9987,,169.3359,,,,,,,,
+Panther_lodging_Georgie,Panther,Lodging/residential,1221.8,1990,,,,,,,,,,,
+Panther_lodging_Hattie,Panther,Lodging/residential,3594.0,2002,0.9986,,329.09,,,,,,,,
+Panther_lodging_Heather,Panther,Lodging/residential,1070.1,1991,,,,,,,,,,,
+Panther_lodging_Jacquelyn,Panther,Lodging/residential,1290.4,2013,,,,,,,,,,,
+Panther_lodging_Jana,Panther,Lodging/residential,3969.8,2002,0.9989,,178.0234,,,,,,,,
+Panther_lodging_Janice,Panther,Lodging/residential,2272.0,1968,0.9986,,212.227,,,,,,,,
+Panther_lodging_Jorge,Panther,Lodging/residential,3866.3,2001,0.9987,,151.0021,,,,,,,,
+Panther_lodging_Juliet,Panther,Lodging/residential,557.4,1993,,,,,,,,,,,
+Panther_lodging_Kaitlin,Panther,Lodging/residential,4935.9,2001,0.9986,,84.2155,,,,,,,,
+Panther_lodging_Kara,Panther,Lodging/residential,18667.3,2006,0.9986,0.9994,81.7759,,15.0,142.6722,0.904,,,,
+Panther_lodging_Kirk,Panther,Lodging/residential,18667.3,2006,0.9986,0.8938,72.992,,16.0,153.3383,0.8459,,,,
+Panther_lodging_Marisol,Panther,Lodging/residential,18667.3,2007,0.9989,0.9215,75.8745,,18.5,209.0109,0.8181,,,,
+Panther_lodging_Marlyn,Panther,Lodging/residential,950.4,1968,,,,,,,,,,,
+Panther_lodging_Myrtle,Panther,Lodging/residential,2272.0,1968,0.9986,,205.2463,,,,,,,,
+Panther_lodging_Otis,Panther,Lodging/residential,461.6,1989,,,,,,,,,,,
+Panther_lodging_Paulette,Panther,Lodging/residential,351.9,1994,,,,,,,,,,,
+Panther_lodging_Ricky,Panther,Lodging/residential,483.1,2016,,,,,,,,,,,
+Panther_lodging_Russell,Panther,Lodging/residential,2594.4,1981,0.9989,,134.5376,,,,,,,,
+Panther_lodging_Shelia,Panther,Lodging/residential,929.0,1992,,,,,,,,,,,
+Panther_lodging_Sonja,Panther,Lodging/residential,7746.2,2013,0.9986,,128.9394,,,,,,,,
+Panther_lodging_Teresita,Panther,Lodging/residential,3866.3,2002,0.9986,,144.232,,,,,,,,
+Panther_lodging_Tracie,Panther,Lodging/residential,4935.9,2002,0.9987,,96.2206,,,,,,,,
+Panther_lodging_Willa,Panther,Lodging/residential,3446.7,1999,0.9987,,184.3198,,,,,,,,
+Panther_office_Antonette,Panther,Office,1752.2,1986,0.9987,,164.5052,1.6543,,,,,,,
+Panther_office_Brent,Panther,Office,998.1,1974,0.9438,0.9224,110.4313,0.2995,17.0,118.786,0.7438,,,,
+Panther_office_Bryce,Panther,Office,620.1,1998,,,,,,,,,,,
+Panther_office_Catherine,Panther,Office,2504.0,2005,0.9986,,147.2129,0.3676,,,,,,,
+Panther_office_Christian,Panther,Office,1553.9,2011,0.9986,0.9987,197.6187,1.4105,14.0,149.7144,0.5638,,,,
+Panther_office_Christin,Panther,Office,1474.9,1983,0.9227,,30.0455,1.0,,,,,,,
+Panther_office_Clementine,Panther,Office,3100.2,1982,0.9989,0.5702,131.4436,0.6253,,,,,,,
+Panther_office_Daina,Panther,Office,133.8,1983,,,,,,,,,,,
+Panther_office_Danica,Panther,Office,210.0,2016,0.9989,,208.8518,0.5129,,,,,,,
+Panther_office_Garth,Panther,Office,4919.9,2016,0.9987,0.9995,102.4346,0.8452,14.5,132.6057,0.48,,,,
+Panther_office_Gino,Panther,Office,78.0,2000,,,,,,,,,,,
+Panther_office_Graham,Panther,Office,7799.9,1974,0.9825,0.9608,81.5499,0.4147,18.5,222.014,0.8485,,,,
+Panther_office_Hannah,Panther,Office,375.1,1986,0.9986,,139.8279,0.4127,,,,,,,
+Panther_office_Jeane,Panther,Office,654.3,1990,0.9987,,260.7597,0.4634,,,,,,,
+Panther_office_Jesus,Panther,Office,9595.6,1969,0.9987,,88.0497,0.4399,,,,,,,
+Panther_office_Karla,Panther,Office,2508.4,2010,0.9987,0.984,125.0833,0.4286,16.5,77.6292,0.0905,,,,
+Panther_office_Kristen,Panther,Office,8719.9,1968,0.9987,,46.5352,0.8575,,,,,,,
+Panther_office_Larry,Panther,Office,1738.9,2004,0.9986,,239.9021,0.4573,,,,,,,
+Panther_office_Lauretta,Panther,Office,3366.8,2010,0.9987,,443.4402,0.8694,,,,,,,
+Panther_office_Lavinia,Panther,Office,1001.4,1970,0.9987,0.9984,197.384,0.7421,20.5,135.482,0.6594,,,,
+Panther_office_Lois,Panther,Office,1186.3,2013,0.9986,,1102.4372,0.9929,,,,,,,
+Panther_office_Otto,Panther,Office,8151.5,1971,0.9967,,234.8524,0.5462,,,,,,,
+Panther_office_Patti,Panther,Office,14503.2,2001,0.9986,,281.6936,0.6496,,,,,,,
+Panther_office_Ruthie,Panther,Office,4211.3,2003,0.9989,,247.5239,0.7796,,,,,,,
+Panther_office_Shauna,Panther,Office,4495.8,2005,0.9986,,184.7874,0.431,,,,,,,
+Panther_office_Taryn,Panther,Office,6003.3,1969,0.9987,,131.3043,0.6132,,,,,,,
+Panther_office_Valarie,Panther,Office,1416.8,1980,0.9986,,219.8008,0.902,,,,,,,
+Panther_office_Woodrow,Panther,Office,537.8,1996,,,,,,,,,,,
+Panther_other_Bethel,Panther,Other,281.0,1979,0.9986,,124.8869,,,,,,,,
+Panther_other_Bettie,Panther,Other,436.5,1981,0.9986,0.0184,292.1907,,,,,,,,
+Panther_other_Ismael,Panther,Other,364.0,2008,,,,,,,,,,,
+Panther_other_Iva,Panther,Other,255.5,2011,,,,,,,,,,,
+Panther_other_Lucina,Panther,Other,21043.1,1968,0.9701,,154.6404,,,,,,,,
+Panther_other_Luis,Panther,Other,494.8,2005,,,,,,,,,,,
+Panther_other_Lula,Panther,Other,192.3,1996,0.9986,,50.6437,,,,,,,,
+Panther_other_Tyrone,Panther,Other,889.0,1989,0.9986,,250.1329,,,,,,,,
+Panther_parking_Adela,Panther,Parking,36012.7,2002,0.9987,,11.4324,,,,,,,,
+Panther_parking_Alaina,Panther,Parking,36012.7,1997,0.9986,,9.0297,,,,,,,,
+Panther_parking_Asia,Panther,Parking,36012.7,2014,0.9987,,6.542,,,,,,,,
+Panther_parking_Charlene,Panther,Parking,45284.0,2007,0.9986,,8.3005,,,,,,,,
+Panther_parking_Clarence,Panther,Parking,37179.8,2011,,,,,,,,,,,
+Panther_parking_Jody,Panther,Parking,36012.7,2000,0.9307,,7.7313,,,,,,,,
+Panther_parking_Lorriane,Panther,Parking,36012.7,2008,0.9987,,2.4861,,,,,,,,
+Panther_parking_Mellissa,Panther,Parking,36012.7,2007,0.9987,,3.7139,,,,,,,,
+Panther_parking_Stanley,Panther,Parking,36012.7,1998,0.9986,,10.8049,,,,,,,,
+Panther_retail_Felix,Panther,Retail,2941.9,2008,0.9989,,336.3605,,,,,,,,
+Panther_retail_Gilbert,Panther,Retail,1421.8,2016,0.9987,,4.3452,,,,,,,,
+Panther_retail_Jeanette,Panther,Retail,1162.7,1976,,,,,,,,,,,
+Panther_retail_Kristina,Panther,Retail,5487.9,1980,0.9987,0.536,51.4368,,,,,,,,
+Panther_retail_Lester,Panther,Retail,840.3,2016,0.9987,,70.0699,,,,,0.7516,0.7464,0.2981,No
+Panther_retail_Rachel,Panther,Retail,26.3,1985,0.9986,,1174.6279,,,,,,,,
+Panther_retail_Romeo,Panther,Retail,15027.5,1996,0.9989,,255.1168,,,,,,,,
+Peacock_assembly_Dena,Peacock,Entertainment/public assembly,10065.0,,0.9966,0.833,206.9271,,12.5,132.2627,0.4909,0.1038,0.1079,-0.0146,Yes
+Peacock_assembly_Mamie,Peacock,Entertainment/public assembly,13295.3,,0.8627,0.0474,,,,,,,,,
+Peacock_assembly_Russ,Peacock,Entertainment/public assembly,5440.6,,0.9959,0.4541,225.0649,,,,,0.1137,0.1236,0.016,Yes
+Peacock_assembly_Socorro,Peacock,Entertainment/public assembly,4880.6,,0.9998,,64.5562,,,,,0.8768,0.8802,0.7715,No
+Peacock_education_Anita,Peacock,Education,1255.3,,0.9963,0.6596,74.6442,0.4258,,,,0.3306,0.3236,-0.177,No
+Peacock_education_Bianca,Peacock,Education,4349.1,,0.8607,,,,,,,,,,
+Peacock_education_Dustin,Peacock,Education,7462.4,,0.9965,0.8573,52.509,0.4698,13.5,195.5088,0.8116,0.1263,0.1405,-0.0597,Yes
+Peacock_education_Forest,Peacock,Education,7178.0,,0.9971,0.7221,105.7828,0.6701,,,,0.1367,0.1594,-0.0411,Yes
+Peacock_education_Gilberto,Peacock,Education,23225.8,,0.9998,,391.3069,0.8317,,,,0.0507,0.0566,0.0182,Yes
+Peacock_education_Joshua,Peacock,Education,7054.0,,0.9966,,572.3001,0.8692,,,,0.0416,0.0522,-0.0168,Yes
+Peacock_education_Karl,Peacock,Education,44381.9,,0.8642,,,,,,,,,,
+Peacock_education_Karyn,Peacock,Education,12016.4,,0.9974,,348.6882,0.9251,,,,0.044,0.0481,0.0221,Yes
+Peacock_education_Lucie,Peacock,Education,23876.1,,0.8462,0.9963,,,13.0,699.6637,0.8776,,,,
+Peacock_education_Lyle,Peacock,Education,17727.5,,0.9999,0.3901,323.7701,0.6067,,,,0.1081,0.1142,-0.0475,Yes
+Peacock_education_Ophelia,Peacock,Education,11226.0,,0.9998,0.3959,558.1128,0.9036,,,,0.0549,0.0584,0.0432,Yes
+Peacock_education_Pasquale,Peacock,Education,3343.6,,0.9984,0.9468,485.0963,0.8794,14.5,1276.2519,0.7467,0.0592,0.0688,-0.0109,Yes
+Peacock_education_Patience,Peacock,Education,2836.4,,0.9998,0.5774,81.7682,0.5131,,,,0.1752,0.1727,-0.0566,Yes
+Peacock_education_Robbie,Peacock,Education,5416.9,,0.9998,,60.7271,0.5319,,,,0.4185,0.4355,-0.3405,No
+Peacock_education_Shelly,Peacock,Education,4984.3,,0.9938,,199.215,0.8522,,,,0.0459,0.0576,-0.0067,Yes
+Peacock_education_Weldon,Peacock,Education,22419.7,,0.8647,0.2622,,,,,,,,,
+Peacock_education_Yolanda,Peacock,Education,3675.1,,0.9998,0.693,85.2585,0.6018,,,,0.1329,0.1307,-0.0931,Yes
+Peacock_lodging_Chloe,Peacock,Lodging/residential,4120.4,,0.9966,,64.6155,,,,,0.3349,0.2914,-0.1029,No
+Peacock_lodging_Erica,Peacock,Lodging/residential,8144.0,,,,,,,,,,,,
+Peacock_lodging_Francesca,Peacock,Lodging/residential,3338.6,,0.9998,,92.9957,,,,,0.3147,0.3084,-0.1857,No
+Peacock_lodging_Jamaal,Peacock,Lodging/residential,25900.9,,0.9998,0.566,68.2727,,,,,0.2279,0.2157,-0.1371,No
+Peacock_lodging_James,Peacock,Lodging/residential,7702.7,,0.9999,0.9932,61.4415,,15.5,1.265,0.6562,0.2901,0.2857,-0.2368,No
+Peacock_lodging_Lou,Peacock,Lodging/residential,11895.7,,0.9998,,83.7574,,,,,0.14,0.1546,-0.0854,Yes
+Peacock_lodging_Mathew,Peacock,Lodging/residential,8669.1,,0.9966,,51.4434,,,,,0.2658,0.2292,-0.1421,No
+Peacock_lodging_Matthew,Peacock,Lodging/residential,8686.4,,0.9999,0.5521,58.8677,,,,,0.1401,0.1297,-0.0393,Yes
+Peacock_lodging_Nova,Peacock,Lodging/residential,4507.6,,0.9994,,34.6205,,,,,0.3749,0.3389,-0.1324,No
+Peacock_lodging_Sergio,Peacock,Lodging/residential,10498.0,,0.9998,0.3871,76.722,,,,,0.2079,0.1966,-0.0978,Yes
+Peacock_lodging_Terrie,Peacock,Lodging/residential,4367.1,,0.9966,,76.68,,,,,0.2351,0.2373,-0.0951,Yes
+Peacock_lodging_Wes,Peacock,Lodging/residential,9828.3,,0.9998,0.6378,134.2952,,,,,0.2046,0.1967,-0.1482,No
+Peacock_office_Annie,Peacock,Office,6021.8,,0.9999,,109.0218,0.4481,,,,0.2085,0.179,-0.048,Yes
+Peacock_office_Burl,Peacock,Office,1661.0,,0.9999,,300.9907,0.8392,,,,0.1717,0.1695,-0.0997,Yes
+Peacock_office_Dara,Peacock,Office,4644.2,,0.9966,0.0,303.8607,0.3311,,,,0.2153,0.2136,-0.0147,Yes
+Peacock_office_Effie,Peacock,Office,9723.9,,0.9999,0.9946,79.0325,0.4626,15.5,124.4678,0.7096,0.1621,0.1626,0.0058,Yes
+Peacock_office_Elton,Peacock,Office,9694.9,,0.9998,,138.0932,0.7742,,,,0.1151,0.1135,-0.0635,Yes
+Peacock_office_Glenn,Peacock,Office,2179.3,,0.8517,,,,,,,,,,
+Peacock_office_Jonathon,Peacock,Office,3482.5,,0.8458,0.7153,,,,,,,,,
+Peacock_office_Julian,Peacock,Office,3913.9,,0.9998,0.9876,49.8761,0.3608,15.5,94.0189,0.526,0.3153,0.3382,-0.2272,No
+Peacock_office_Major,Peacock,Office,6507.1,,0.9965,0.9054,268.6892,0.818,15.5,115.1324,0.5812,0.0772,0.0792,-0.0401,Yes
+Peacock_office_Naomi,Peacock,Office,5072.2,,0.6495,0.4674,,,,,,,,,
+Peacock_office_Norman,Peacock,Office,3044.1,,0.9997,0.9866,99.7267,0.7633,11.5,112.4545,0.7439,0.2174,0.2314,-0.0956,Yes
+Peacock_office_Ronda,Peacock,Office,3840.3,,,,,,,,,,,,
+Peacock_public_Kelvin,Peacock,Public services,37324.1,,0.9998,0.3894,64.9157,,,,,0.1371,0.1477,-0.0581,Yes
+Peacock_public_Linda,Peacock,Public services,3592.7,,0.3142,0.9962,,,14.0,429.2105,0.8499,,,,
+Rat_assembly_Adolfo,Rat,Entertainment/public assembly,1482.7,2005,0.997,,186.5703,,,,,0.4753,0.3707,-0.1893,No
+Rat_assembly_Aisha,Rat,Entertainment/public assembly,2211.4,1969,0.9911,,323.6332,,,,,0.4421,0.3542,-0.0095,No
+Rat_assembly_Alex,Rat,Entertainment/public assembly,129.7,,0.9779,,430.8072,,,,,0.6484,0.5612,-0.02,No
+Rat_assembly_Archie,Rat,Entertainment/public assembly,74.4,,0.9922,,422.3392,,,,,0.547,0.4857,0.2537,No
+Rat_assembly_Aubrey,Rat,Entertainment/public assembly,570.3,,0.996,,267.3737,,,,,0.793,0.761,0.0635,No
+Rat_assembly_Cristina,Rat,Entertainment/public assembly,1176.2,,0.9944,,433.7251,,,,,0.5606,0.5365,0.283,No
+Rat_assembly_Damaris,Rat,Entertainment/public assembly,1495.6,1929,0.9916,,26.0525,,,,,0.4483,0.4318,-0.2029,No
+Rat_assembly_Deandre,Rat,Entertainment/public assembly,1106.5,,0.9943,,244.5076,,,,,0.3826,0.2984,0.1725,No
+Rat_assembly_Don,Rat,Entertainment/public assembly,183.7,,0.0,,,,,,,,,,
+Rat_assembly_Donny,Rat,Entertainment/public assembly,102.4,,0.9774,,186.2193,,,,,0.5834,0.581,-0.2349,No
+Rat_assembly_Dovie,Rat,Entertainment/public assembly,1481.8,,0.997,,138.0888,,,,,0.4557,0.2939,-0.0309,Yes
+Rat_assembly_Erwin,Rat,Entertainment/public assembly,218.0,,0.9943,,729.3945,,,,,0.5075,0.4526,0.1965,No
+Rat_assembly_Ezequiel,Rat,Entertainment/public assembly,1385.5,,0.9969,,264.6056,,,,,0.7,0.5072,0.0236,No
+Rat_assembly_Francine,Rat,Entertainment/public assembly,1603.7,2003,0.9943,,209.3635,,,,,0.271,0.1936,-0.0669,Yes
+Rat_assembly_Frieda,Rat,Entertainment/public assembly,3413.6,2004,0.9943,,299.6064,,,,,0.3206,0.2248,-0.1287,No
+Rat_assembly_Gerald,Rat,Entertainment/public assembly,615.5,,0.8895,,,,,,,2.59,2.653,-2.4979,No
+Rat_assembly_Gwen,Rat,Entertainment/public assembly,136.8,,0.9913,,377.2689,,,,,0.3337,0.3551,0.1535,No
+Rat_assembly_Horace,Rat,Entertainment/public assembly,426.3,,0.997,,580.2658,,,,,0.5051,0.4702,0.141,No
+Rat_assembly_Ida,Rat,Entertainment/public assembly,1378.9,,0.9914,,160.3253,,,,,0.3409,0.2524,-0.0627,Yes
+Rat_assembly_Jamie,Rat,Entertainment/public assembly,1047.4,,0.9942,,233.8083,,,,,0.6877,0.5287,-0.0708,No
+Rat_assembly_Jannie,Rat,Entertainment/public assembly,18051.1,1900,0.7376,,,,,,,,,,
+Rat_assembly_Jennie,Rat,Entertainment/public assembly,192.0,,0.9801,,63.6034,,,,,2.0244,2.0302,-1.7388,No
+Rat_assembly_Kaitlyn,Rat,Entertainment/public assembly,2432.9,,0.9916,,349.6789,,,,,0.236,0.1703,-0.0326,Yes
+Rat_assembly_Karen,Rat,Entertainment/public assembly,5852.9,,0.0,,,,,,,,,,
+Rat_assembly_Kelley,Rat,Entertainment/public assembly,83.4,,0.9877,,334.1712,,,,,0.7071,0.7461,0.305,No
+Rat_assembly_Kenya,Rat,Entertainment/public assembly,2141.9,,0.9969,,254.5134,,,,,0.3619,0.2575,-0.0882,Yes
+Rat_assembly_Kimberley,Rat,Entertainment/public assembly,1912.3,,0.9969,,291.7614,,,,,0.2214,0.1241,-0.0561,Yes
+Rat_assembly_Kristine,Rat,Entertainment/public assembly,3673.5,,0.9797,,53.4287,,,,,0.2921,0.2342,-0.1239,No
+Rat_assembly_Kristy,Rat,Entertainment/public assembly,1082.4,,0.9945,,459.665,,,,,0.537,0.5827,0.2447,No
+Rat_assembly_Lillie,Rat,Entertainment/public assembly,171.2,,0.9959,,659.2864,,,,,0.7073,0.7002,-0.0935,No
+Rat_assembly_Michel,Rat,Entertainment/public assembly,713.0,,0.997,,177.9155,,,,,0.7751,0.4954,-0.0236,No
+Rat_assembly_Mirta,Rat,Entertainment/public assembly,8000.8,1926,0.9967,,191.54,,,,,0.296,0.2298,0.0695,Yes
+Rat_assembly_Monica,Rat,Entertainment/public assembly,4231.5,,0.9917,,149.3363,,,,,0.2832,0.2671,0.1756,No
+Rat_assembly_Myrna,Rat,Entertainment/public assembly,223.6,,0.0008,,,,,,,,,,
+Rat_assembly_Pam,Rat,Entertainment/public assembly,516.0,,0.9949,,57.177,,,,,3.0461,3.2436,-2.8527,No
+Rat_assembly_Pauline,Rat,Entertainment/public assembly,90.0,,0.9656,,136.1088,,,,,1.0863,0.8613,-0.5485,No
+Rat_assembly_Rolland,Rat,Entertainment/public assembly,662.7,,0.9966,,602.3105,,,,,0.5071,0.4927,0.2381,No
+Rat_assembly_Rosemarie,Rat,Entertainment/public assembly,465.7,,0.9917,,201.0923,,,,,0.5299,0.342,-0.1052,No
+Rat_assembly_Ruth,Rat,Entertainment/public assembly,903.6,,0.9937,,57.482,,,,,0.6141,0.515,-0.1286,No
+Rat_assembly_Silvia,Rat,Entertainment/public assembly,172.6,,0.997,,586.3835,,,,,0.3614,0.3284,0.049,No
+Rat_assembly_Suzanne,Rat,Entertainment/public assembly,182.3,,0.9898,,143.1476,,,,,0.3903,0.3068,-0.062,No
+Rat_assembly_Teddy,Rat,Entertainment/public assembly,2074.9,1977,0.9916,,350.0557,,,,,0.2685,0.1992,-0.0517,Yes
+Rat_assembly_Teodoro,Rat,Entertainment/public assembly,1645.2,,0.9146,,109.7116,,,,,0.7436,0.6609,-0.5396,No
+Rat_assembly_Trent,Rat,Entertainment/public assembly,329.3,2000,0.9941,,609.8438,,,,,0.3163,0.2915,0.0582,Yes
+Rat_assembly_Trudy,Rat,Entertainment/public assembly,1917.9,,0.9914,,169.2692,,,,,0.4418,0.3857,-0.0105,No
+Rat_assembly_Victorina,Rat,Entertainment/public assembly,291.1,,0.9656,,55.3021,,,,,0.6501,0.4963,0.0683,No
+Rat_assembly_Viola,Rat,Entertainment/public assembly,3380.5,,0.997,,138.2877,,,,,0.429,0.2828,-0.0137,Yes
+Rat_education_Abigail,Rat,Education,8825.8,1976,0.0,,,,,,,,,,
+Rat_education_Adell,Rat,Education,9689.2,1976,0.9796,,132.6002,0.3325,,,,0.2527,0.257,-0.0422,Yes
+Rat_education_Adrian,Rat,Education,5956.3,1924,0.9916,,110.6823,0.4559,,,,0.3824,0.2651,-0.0701,Yes
+Rat_education_Alfonso,Rat,Education,7900.4,1925,0.9912,,319.3947,0.6236,,,,0.5348,0.5711,-0.3397,No
+Rat_education_Alfred,Rat,Education,19230.9,1935,0.9677,,119.5017,0.8209,,,,0.8626,0.8409,-0.7288,No
+Rat_education_Alonzo,Rat,Education,6015.5,1932,0.0,,,,,,,,,,
+Rat_education_Alyson,Rat,Education,15561.3,,0.1097,,,,,,,,,,
+Rat_education_Angelica,Rat,Education,5202.6,1964,0.0,,,,,,,,,,
+Rat_education_Barbara,Rat,Education,20903.2,,0.9081,,0.6266,70.0,,,,0.3589,0.3855,-0.0892,No
+Rat_education_Barney,Rat,Education,7200.0,,0.9887,,34.5183,0.6236,,,,0.4003,0.271,-0.0482,Yes
+Rat_education_Beverly,Rat,Education,36603.8,2013,0.9998,,144.5289,0.52,,,,0.3885,0.4234,-0.1803,No
+Rat_education_Brett,Rat,Education,10126.4,1940,0.9938,,41.844,1.2354,,,,1.127,1.2068,-0.7292,No
+Rat_education_Bryant,Rat,Education,6466.0,1949,0.9943,,73.6677,0.6835,,,,0.1632,0.1907,-0.0556,Yes
+Rat_education_Calvin,Rat,Education,5304.8,2015,0.997,,58.9223,0.7478,,,,0.4892,0.4886,-0.0878,No
+Rat_education_Candida,Rat,Education,3576.8,2016,0.9943,,361.8269,0.6441,,,,0.2522,0.2339,0.0899,Yes
+Rat_education_Carmela,Rat,Education,4457.9,2002,0.9943,,170.315,0.4024,,,,0.2,0.1762,0.0066,Yes
+Rat_education_Cecil,Rat,Education,5681.1,,0.9913,,96.4906,0.6538,,,,0.415,0.2953,0.0119,Yes
+Rat_education_Cedric,Rat,Education,6169.1,,0.997,,131.0405,0.6029,,,,0.187,0.1611,-0.0374,Yes
+Rat_education_Chance,Rat,Education,5592.8,1964,0.0355,,,,,,,,,,
+Rat_education_Cinthia,Rat,Education,6438.2,2017,0.3686,,,,,,,,,,
+Rat_education_Colin,Rat,Education,7748.1,1942,0.9916,,53.8801,0.5247,,,,0.6287,0.6011,-0.3062,No
+Rat_education_Conrad,Rat,Education,33073.5,2014,0.9887,,45.4187,0.2272,,,,0.7332,0.4813,0.0488,No
+Rat_education_Dana,Rat,Education,6577.5,1964,0.9969,,128.127,0.6023,,,,0.3052,0.232,-0.0314,Yes
+Rat_education_Dann,Rat,Education,16954.8,1970,0.997,,101.9355,0.8114,,,,0.2679,0.2073,0.0176,Yes
+Rat_education_Davis,Rat,Education,8092.5,,0.9889,,79.8239,0.7508,,,,0.3998,0.3275,-0.1492,No
+Rat_education_Deanna,Rat,Education,6215.2,1969,0.9943,,125.74,0.6594,,,,0.258,0.167,0.0043,Yes
+Rat_education_Debra,Rat,Education,4784.5,1931,0.9917,,196.7015,0.7399,,,,0.2409,0.1832,0.0279,Yes
+Rat_education_Denise,Rat,Education,6085.1,1971,0.0,,,,,,,,,,
+Rat_education_Dianne,Rat,Education,6800.5,1959,0.4382,,,,,,,,,,
+Rat_education_Donnell,Rat,Education,7413.7,1924,0.0494,,,,,,,,,,
+Rat_education_Dreama,Rat,Education,9801.3,,0.9553,,74.6723,0.9002,,,,0.4103,0.4009,-0.2119,No
+Rat_education_Earl,Rat,Education,7051.3,1974,0.9916,,200.8973,0.6458,,,,0.3065,0.199,0.0314,Yes
+Rat_education_Earnest,Rat,Education,5564.9,1962,0.9943,,93.8844,0.5757,,,,0.2294,0.1942,-0.0236,Yes
+Rat_education_Edmund,Rat,Education,6187.3,1959,0.159,,,,,,,,,,
+Rat_education_Eleonora,Rat,Education,10683.8,2004,0.0,,,,,,,,,,
+Rat_education_Elisa,Rat,Education,3994.8,1923,0.997,,90.6148,0.387,,,,0.3475,0.3389,0.0943,No
+Rat_education_Elsie,Rat,Education,34978.6,2011,0.9808,,3.1365,0.2489,,,,17.8747,22.76,-15.7539,No
+Rat_education_Esther,Rat,Education,6466.0,1908,0.9943,,131.2631,0.5973,,,,0.2389,0.2196,0.0329,Yes
+Rat_education_Everett,Rat,Education,8024.5,1903,0.9968,,178.7341,0.4962,,,,0.2871,0.2921,-0.1861,No
+Rat_education_Fernando,Rat,Education,5472.7,1910,0.9942,,100.7661,0.5249,,,,0.3096,0.2259,0.0016,Yes
+Rat_education_Francisca,Rat,Education,6605.4,,0.945,,75.1118,0.7847,,,,0.9269,0.9125,0.7212,No
+Rat_education_Gricelda,Rat,Education,2081.0,,0.9969,,134.6473,0.6196,,,,,,,
+Rat_education_Guillermo,Rat,Education,7404.4,1932,0.9914,,130.2472,0.758,,,,0.1756,0.1542,0.0279,Yes
+Rat_education_Humberto,Rat,Education,9288.0,1968,0.9699,,85.4928,0.951,,,,2.0612,2.2145,-1.9179,No
+Rat_education_Imelda,Rat,Education,3669.7,,0.9943,,6.1502,1.0312,,,,0.254,0.2835,-0.2472,No
+Rat_education_Irma,Rat,Education,6763.3,1959,0.9943,,96.9796,0.5802,,,,0.2501,0.177,-0.0081,Yes
+Rat_education_Jacob,Rat,Education,5310.8,2014,0.9943,,79.0181,0.8863,,,,0.392,0.3857,-0.3209,No
+Rat_education_Jame,Rat,Education,3511.7,,0.9935,,163.3247,0.7117,,,,0.1818,0.1732,0.0238,Yes
+Rat_education_Jeanne,Rat,Education,4598.7,1962,0.9916,,107.4455,0.61,,,,,,,
+Rat_education_Jena,Rat,Education,3804.4,1910,0.9916,,372.5294,0.5054,,,,0.1722,0.1341,-0.0313,Yes
+Rat_education_Jesse,Rat,Education,3839.6,,0.997,,58.4062,0.7522,,,,0.4591,0.4436,-0.3082,No
+Rat_education_Kandice,Rat,Education,9643.3,,0.9971,,56.4884,0.8598,,,,0.6692,0.6697,-0.1732,No
+Rat_education_Kathryn,Rat,Education,30213.6,2006,0.9999,,145.8594,0.3925,,,,0.2659,0.268,-0.0649,Yes
+Rat_education_Keith,Rat,Education,9420.4,1930,0.997,,95.9804,0.5665,,,,0.2042,0.182,-0.0318,Yes
+Rat_education_Kelsey,Rat,Education,9227.6,1927,0.997,,149.8171,0.7785,,,,0.2555,0.2279,-0.0089,Yes
+Rat_education_Kristie,Rat,Education,5778.6,2004,0.0,,,,,,,,,,
+Rat_education_Lee,Rat,Education,26291.5,2014,0.9999,,140.4913,0.6498,,,,0.2168,0.1885,0.0805,Yes
+Rat_education_Leonardo,Rat,Education,4385.0,1935,0.9405,,99.4373,0.4098,,,,0.6117,0.6352,0.0257,No
+Rat_education_Lincoln,Rat,Education,10857.8,1931,0.9938,,128.251,0.4892,,,,0.3181,0.2579,-0.0399,Yes
+Rat_education_Liz,Rat,Education,6447.5,1911,0.9943,,123.8873,0.4848,,,,0.345,0.3375,-0.0219,No
+Rat_education_Lonnie,Rat,Education,4645.2,1928,0.9943,,110.6995,0.4024,,,,0.38,0.3105,-0.0943,No
+Rat_education_Lynn,Rat,Education,7785.3,,0.997,,115.4117,0.6924,,,,0.246,0.2194,-0.107,No
+Rat_education_Mac,Rat,Education,6108.5,,0.0,,,,,,,,,,
+Rat_education_Marcos,Rat,Education,8398.4,,0.9769,,331.9009,0.7041,,,,0.4574,0.4897,-0.3268,No
+Rat_education_Marianna,Rat,Education,5936.5,1921,0.9916,,112.3616,0.5018,,,,0.2967,0.2447,-0.1015,No
+Rat_education_Maricela,Rat,Education,6466.0,1978,0.9439,,180.8187,0.7416,,,,0.4284,0.3092,-0.145,No
+Rat_education_Marvin,Rat,Education,5518.4,1900,0.9888,,82.3906,0.3335,,,,0.35,0.3358,-0.0553,No
+Rat_education_Matt,Rat,Education,10405.1,,0.1015,,,,,,,,,,
+Rat_education_Mavis,Rat,Education,14678.7,1959,0.1449,,,,,,,,,,
+Rat_education_Meghan,Rat,Education,4561.5,1911,0.997,,99.923,0.4887,,,,0.3712,0.2826,-0.052,Yes
+Rat_education_Milagros,Rat,Education,9262.4,1955,0.9501,,95.4464,0.4126,,,,0.3742,0.3041,-0.201,No
+Rat_education_Moises,Rat,Education,7794.6,1950,0.0,,,,,,,,,,
+Rat_education_Mona,Rat,Education,4923.9,1912,0.9943,,136.029,0.4412,,,,0.2014,0.1888,-0.0478,Yes
+Rat_education_Morton,Rat,Education,14409.3,1931,0.997,,85.5041,0.6199,,,,0.332,0.3586,-0.1639,No
+Rat_education_Mose,Rat,Education,10219.3,,0.9942,,61.9971,0.4271,,,,0.5406,0.4984,-0.3209,No
+Rat_education_Nellie,Rat,Education,26217.2,1928,0.9969,,143.6237,0.507,,,,0.2655,0.2093,-0.0228,Yes
+Rat_education_Nona,Rat,Education,25204.6,1940,0.9917,,34.355,0.9272,,,,0.5035,0.4892,0.0129,No
+Rat_education_Nydia,Rat,Education,7785.3,1944,0.983,,178.2634,0.7791,,,,0.2242,0.2077,0.0597,Yes
+Rat_education_Pat,Rat,Education,13461.6,,0.9789,,60.7549,1.0271,,,,1.5494,1.6786,-1.4834,No
+Rat_education_Patty,Rat,Education,15793.5,1956,0.9917,,56.9577,0.6436,,,,0.8236,0.8663,-0.7073,No
+Rat_education_Paula,Rat,Education,7200.0,1942,0.9806,,149.3203,0.6816,,,,0.2244,0.1964,-0.032,Yes
+Rat_education_Penny,Rat,Education,7014.2,2007,0.0,,,,,,,,,,
+Rat_education_Renee,Rat,Education,3445.1,1908,0.9943,,80.1454,0.8063,,,,0.4237,0.3883,-0.1783,No
+Rat_education_Robyn,Rat,Education,9188.1,1961,0.997,,152.9475,0.6187,,,,0.3561,0.224,0.0486,Yes
+Rat_education_Rogelio,Rat,Education,5834.3,2014,0.9943,,187.1518,0.5,,,,0.2594,0.2361,-0.0463,Yes
+Rat_education_Romana,Rat,Education,4403.6,1929,0.0027,,,,,,,,,,
+Rat_education_Rosalyn,Rat,Education,6038.7,,0.9943,,94.0825,0.6136,,,,0.3043,0.2995,-0.2102,No
+Rat_education_Roxanne,Rat,Education,15115.3,1977,0.0,,,,,,,,,,
+Rat_education_Royal,Rat,Education,7218.6,,0.997,,86.51,0.6971,,,,0.2193,0.166,-0.0606,Yes
+Rat_education_Salvatore,Rat,Education,4551.7,2015,0.9943,,175.162,0.6023,,,,0.4053,0.3539,0.2791,No
+Rat_education_Shellie,Rat,Education,5778.6,,0.9943,,119.9237,0.6209,,,,0.4051,0.305,0.1088,No
+Rat_education_Sherwood,Rat,Education,8835.1,1927,0.9916,,101.974,0.5556,,,,0.2443,0.1859,-0.0188,Yes
+Rat_education_Sina,Rat,Education,8203.3,1909,0.9916,,184.7935,0.5621,,,,0.2991,0.2706,0.0529,Yes
+Rat_education_Stuart,Rat,Education,7636.6,1916,0.9916,,50.8151,0.7244,,,,0.4327,0.4052,-0.1781,No
+Rat_education_Susana,Rat,Education,28056.7,,0.0961,,,,,,,,,,
+Rat_education_Tania,Rat,Education,21832.2,2013,0.9769,,90.5411,1.5453,,,,1.0838,1.0949,-0.7456,No
+Rat_education_Terese,Rat,Education,16722.5,1939,0.9942,,59.6755,0.6188,,,,0.2229,0.1727,-0.0441,Yes
+Rat_education_Theo,Rat,Education,26830.4,1923,0.9999,,154.9628,0.6216,,,,0.5444,0.6845,-0.3176,No
+Rat_education_Tim,Rat,Education,4412.9,1968,0.997,,115.7801,0.6759,,,,0.3286,0.2966,-0.1595,No
+Rat_education_Tristan,Rat,Education,10228.6,1907,0.7834,,,,,,,0.4479,0.3618,-0.1628,No
+Rat_education_Ulrike,Rat,Education,4318.5,1932,0.9943,,204.659,0.5836,,,,0.2042,0.1795,-0.0716,Yes
+Rat_education_Verna,Rat,Education,6187.3,1970,0.9912,,118.466,0.6123,,,,0.2631,0.1811,-0.0145,Yes
+Rat_education_Veronica,Rat,Education,14307.1,2015,0.0,,,,,,,,,,
+Rat_education_Vicky,Rat,Education,18004.6,,0.8438,,,,,,,0.4586,0.4616,-0.0777,No
+Rat_education_Willie,Rat,Education,9680.5,2009,0.9943,,218.8287,0.4067,,,,0.3594,0.2389,0.0171,Yes
+Rat_education_Willy,Rat,Education,8138.3,1946,0.3634,,,,,,,,,,
+Rat_education_Wilmer,Rat,Education,6150.2,1950,0.9916,,140.092,0.5948,,,,0.2718,0.2192,-0.0933,Yes
+Rat_education_Winnie,Rat,Education,5499.9,1959,0.9941,,90.6515,0.5501,,,,0.4643,0.4906,0.0618,No
+Rat_education_Yu,Rat,Education,2034.9,1931,0.9943,,361.4763,0.6442,,,,0.245,0.2027,0.06,Yes
+Rat_education_Zina,Rat,Education,5304.8,1960,0.9888,,81.0798,0.4378,,,,0.3436,0.2976,-0.0058,Yes
+Rat_education_Zoe,Rat,Education,6447.5,1959,0.9943,,128.2549,0.5284,,,,0.2005,0.1903,-0.0049,Yes
+Rat_health_Ann,Rat,Healthcare,7478.7,1958,0.0,,,,,,,,,,
+Rat_health_Gaye,Rat,Healthcare,2220.7,,0.9916,,151.856,,,,,0.2289,0.1605,0.0421,Yes
+Rat_health_Guy,Rat,Healthcare,76141.2,1922,0.9799,,154.4834,,,,,0.2534,0.2382,-0.1734,No
+Rat_health_Mildred,Rat,Healthcare,911.7,2010,0.9967,,170.6081,,,,,0.3858,0.3206,-0.0276,No
+Rat_health_Rosaria,Rat,Healthcare,1393.5,2010,0.997,,200.2922,,,,,0.4178,0.2958,0.0343,Yes
+Rat_health_Shane,Rat,Healthcare,41806.4,2012,0.9772,,216.4182,,,,,0.2669,0.2484,-0.2152,No
+Rat_health_Tanya,Rat,Healthcare,2712.0,2014,0.997,,183.5633,,,,,0.3048,0.3585,0.2007,No
+Rat_lodging_Ardell,Rat,Lodging/residential,1446.9,,0.9916,,96.5605,,,,,0.3049,0.2552,0.0185,Yes
+Rat_lodging_Ben,Rat,Lodging/residential,32516.0,1949,0.9797,,87.6435,,,,,0.3262,0.1559,-0.0171,Yes
+Rat_lodging_Christine,Rat,Lodging/residential,2906.3,1935,0.9943,,173.2192,,,,,0.4522,0.3414,-0.1789,No
+Rat_lodging_Dwight,Rat,Lodging/residential,1432.6,,0.997,,141.5513,,,,,0.5577,0.434,-0.1139,No
+Rat_lodging_Jeannette,Rat,Lodging/residential,464.5,2010,0.9969,,86.1415,,,,,0.5183,0.5067,-0.2797,No
+Rat_lodging_Lakisha,Rat,Lodging/residential,673.5,,0.3451,,,,,,,,,,
+Rat_lodging_Lorenzo,Rat,Lodging/residential,239.9,,0.9872,,109.7512,,,,,0.5976,0.4373,0.0867,No
+Rat_lodging_Lucille,Rat,Lodging/residential,205.3,,0.2098,,,,,,,,,,
+Rat_lodging_Marguerite,Rat,Lodging/residential,1703.8,1900,0.9905,,117.8495,,,,,0.3518,0.3132,0.03,No
+Rat_lodging_Marion,Rat,Lodging/residential,1105.5,,0.9942,,276.8268,,,,,0.3318,0.2106,-0.0966,Yes
+Rat_lodging_Ted,Rat,Lodging/residential,185.8,,0.9777,,115.0202,,,,,0.5999,0.5251,-0.0731,No
+Rat_office_Adele,Rat,Office,37904.4,2010,0.9969,,111.8063,0.701,,,,0.6604,0.6937,-0.4697,No
+Rat_office_Annis,Rat,Office,594.6,,0.9943,,488.0601,0.7293,,,,0.3091,0.1636,0.0178,Yes
+Rat_office_Arron,Rat,Office,3716.1,,0.9925,,137.903,0.5681,,,,0.2691,0.2247,-0.0403,Yes
+Rat_office_Ashlee,Rat,Office,2186.9,,0.2437,,,,,,,,,,
+Rat_office_Avis,Rat,Office,44099.2,1986,0.9684,,174.0284,0.7813,,,,0.2558,0.227,-0.0779,Yes
+Rat_office_Chris,Rat,Office,54437.0,1942,0.6465,,,,,,,,,,
+Rat_office_Colby,Rat,Office,79000.4,1989,0.9998,,244.9658,0.9033,,,,0.1968,0.1932,0.0722,Yes
+Rat_office_Craig,Rat,Office,9754.8,,0.9916,,204.9308,1.0055,,,,0.248,0.1698,-0.0719,Yes
+Rat_office_Jacinta,Rat,Office,2835.9,,0.9916,,675.4777,0.8516,,,,0.192,0.1258,-0.0245,Yes
+Rat_office_Jamal,Rat,Office,27406.4,,0.9998,,255.7421,0.3488,,,,0.5356,0.5103,-0.3426,No
+Rat_office_Jeannie,Rat,Office,1495.6,,0.9943,,271.8003,0.5769,,,,0.3302,0.2873,0.1293,No
+Rat_office_Jessica,Rat,Office,30542.8,1904,0.9769,,191.5505,0.6618,,,,0.1502,0.1732,-0.1008,No
+Rat_office_Jill,Rat,Office,31587.0,2010,0.9751,,162.0555,0.2955,,,,0.4672,0.4488,-0.2145,No
+Rat_office_Kasey,Rat,Office,3195.9,,0.9916,,232.0135,0.3816,,,,0.3289,0.2999,-0.0551,Yes
+Rat_office_Lora,Rat,Office,21274.8,2010,0.9971,,165.6668,0.29,,,,0.3557,0.3748,-0.1353,No
+Rat_office_Loyd,Rat,Office,2779.3,2002,0.997,,167.9403,0.4545,,,,0.2313,0.2148,-0.098,Yes
+Rat_office_Mei,Rat,Office,743.2,,0.9943,,233.8124,0.7367,,,,0.2277,0.1848,-0.0464,Yes
+Rat_office_Olivia,Rat,Office,2564.1,,0.9943,,195.5586,0.4139,,,,0.3071,0.281,0.1431,No
+Rat_office_Ramiro,Rat,Office,8297.6,,0.9769,,31.6827,0.9298,,,,0.4013,0.5024,-0.3416,No
+Rat_office_Randy,Rat,Office,5779.0,,0.9943,,148.703,0.4429,,,,0.2751,0.2223,-0.1052,No
+Rat_office_Ronald,Rat,Office,802.4,,0.9966,,578.4295,0.6373,,,,0.2784,0.2084,-0.0059,Yes
+Rat_office_Rosemary,Rat,Office,2787.1,,0.9943,,50.5303,0.5191,,,,0.2642,0.2379,-0.0585,Yes
+Rat_office_Sammy,Rat,Office,2912.1,,0.9966,,175.985,0.6683,,,,0.3706,0.3255,0.1494,No
+Rat_office_Tracy,Rat,Office,1275.4,,0.9942,,142.0165,0.8271,,,,0.2462,0.2008,0.016,Yes
+Rat_other_Al,Rat,Other,982.7,,0.993,,453.8958,,,,,0.4031,0.2464,-0.0649,Yes
+Rat_other_Daphne,Rat,Other,10431.4,,0.9955,,9.9811,,,,,0.4384,0.3428,0.0435,No
+Rat_other_Hazel,Rat,Other,3195.9,,0.9943,,988.1014,,,,,0.093,0.1013,-0.0705,Yes
+Rat_other_Lan,Rat,Other,999.8,,0.997,,123.7925,,,,,0.1544,0.1993,0.0552,Yes
+Rat_parking_Ronnie,Rat,Parking,163.5,,0.9942,,903.0557,,,,,0.4461,0.3013,0.0155,No
+Rat_public_Alanna,Rat,Public services,42888.4,1976,0.9807,,226.0393,,,,,0.3351,0.2486,-0.1054,No
+Rat_public_Alexander,Rat,Public services,2787.1,,0.0,,,,,,,,,,
+Rat_public_Allie,Rat,Public services,810.7,,0.997,,129.6274,,,,,0.4308,0.284,0.0979,Yes
+Rat_public_Allyson,Rat,Public services,1672.3,,0.9913,,280.5701,,,,,0.2732,0.2427,-0.0372,Yes
+Rat_public_Amber,Rat,Public services,1985.2,,0.9943,,45.695,,,,,0.3947,0.3884,0.0043,No
+Rat_public_Andrea,Rat,Public services,12792.7,,0.0,,,,,,,,,,
+Rat_public_Angelina,Rat,Public services,1794.4,,0.9916,,157.933,,,,,0.3507,0.204,-0.0029,Yes
+Rat_public_Angle,Rat,Public services,7562.0,2004,0.5669,,,,,,,,,,
+Rat_public_Becky,Rat,Public services,911.9,,0.9914,,200.6864,,,,,0.2808,0.1699,0.005,Yes
+Rat_public_Berry,Rat,Public services,4083.6,1978,0.9943,,202.8329,,,,,0.2234,0.1371,-0.0545,Yes
+Rat_public_Bronwyn,Rat,Public services,51583.7,1941,0.9695,,75.6594,,,,,0.1573,0.1329,0.0027,Yes
+Rat_public_Carole,Rat,Public services,923.5,1963,0.9939,,172.8899,,,,,0.2846,0.1822,-0.0574,Yes
+Rat_public_Caroline,Rat,Public services,4407.2,,0.9969,,296.8244,,,,,0.297,0.1969,-0.0068,Yes
+Rat_public_Chrissy,Rat,Public services,2043.9,,0.9943,,238.1642,,,,,0.2353,0.1727,0.0082,Yes
+Rat_public_Clyde,Rat,Public services,1478.4,,0.9933,,195.2293,,,,,0.2626,0.2081,-0.0714,Yes
+Rat_public_Corinne,Rat,Public services,2311.0,1984,0.9943,,94.2154,,,,,0.3505,0.1555,-0.0357,Yes
+Rat_public_Courtney,Rat,Public services,1665.5,,0.9942,,162.9666,,,,,0.3644,0.2218,0.033,Yes
+Rat_public_Dalia,Rat,Public services,8420.3,2011,0.9943,,187.2952,,,,,0.2299,0.137,-0.0781,Yes
+Rat_public_Damon,Rat,Public services,1228.5,1965,0.9912,,149.8349,,,,,0.3184,0.1875,0.0341,Yes
+Rat_public_Darren,Rat,Public services,261.8,,0.9877,,143.9318,,,,,0.0806,0.1667,-0.0243,Yes
+Rat_public_Deidre,Rat,Public services,657.7,,0.997,,120.2748,,,,,0.2875,0.2081,0.0154,Yes
+Rat_public_Desiree,Rat,Public services,841.9,,0.9932,,133.7364,,,,,0.2329,0.1645,-0.0053,Yes
+Rat_public_Dexter,Rat,Public services,718.3,,0.9916,,156.3151,,,,,0.2273,0.1841,-0.059,Yes
+Rat_public_Duane,Rat,Public services,10431.4,,0.9969,,68.0686,,,,,0.6557,0.5355,0.0389,No
+Rat_public_Elmira,Rat,Public services,1035.2,,0.997,,185.4577,,,,,,,,
+Rat_public_Emilee,Rat,Public services,2090.3,,0.9888,,160.8207,,,,,0.3644,0.2902,0.0331,Yes
+Rat_public_Faye,Rat,Public services,1712.4,1973,0.9916,,146.1698,,,,,0.3948,0.2912,-0.1676,No
+Rat_public_Fern,Rat,Public services,3274.0,1978,0.9782,,129.5452,,,,,0.3218,0.2182,-0.0178,Yes
+Rat_public_Frank,Rat,Public services,425.6,,0.9889,,173.9027,,,,,0.7041,0.781,0.1189,No
+Rat_public_Frederick,Rat,Public services,1312.3,,0.9943,,137.6058,,,,,0.3076,0.1766,0.0292,Yes
+Rat_public_Fredrick,Rat,Public services,1202.6,1960,0.9313,,119.5691,,,,,0.8132,0.8376,0.3463,No
+Rat_public_Grover,Rat,Public services,1144.2,,0.9943,,134.2412,,,,,0.2246,0.1233,-0.0247,Yes
+Rat_public_Helena,Rat,Public services,1184.9,1968,0.9913,,179.0369,,,,,0.339,0.2852,0.0159,Yes
+Rat_public_Hortencia,Rat,Public services,13378.0,,0.9916,,40.3861,,,,,0.2363,0.2128,0.0668,Yes
+Rat_public_Isabel,Rat,Public services,1540.0,1932,0.9943,,312.9836,,,,,0.2206,0.1722,0.0656,Yes
+Rat_public_Jason,Rat,Public services,3021.9,,0.9943,,74.1404,,,,,0.366,0.2904,0.017,Yes
+Rat_public_Joann,Rat,Public services,597.5,,0.997,,253.2237,,,,,0.2076,0.1514,-0.0205,Yes
+Rat_public_Johnna,Rat,Public services,1465.5,,0.7269,,,,,,,,,,
+Rat_public_Johnny,Rat,Public services,709.4,,0.9943,,231.1386,,,,,0.277,0.2731,-0.1971,No
+Rat_public_Josiah,Rat,Public services,4274.2,1950,0.9943,,172.6234,,,,,0.3625,0.2499,-0.0882,Yes
+Rat_public_Julieann,Rat,Public services,402.8,,0.9945,,98.7101,,,,,1.0852,0.6797,0.0767,No
+Rat_public_Kathleen,Rat,Public services,1114.8,,0.9856,,230.6059,,,,,0.3318,0.3002,0.0737,No
+Rat_public_Kelle,Rat,Public services,1868.3,1936,0.9725,,66.2845,,,,,1.8274,1.9774,-1.4983,No
+Rat_public_Kelly,Rat,Public services,982.6,1969,0.9917,,191.7668,,,,,0.2133,0.1298,0.0561,Yes
+Rat_public_Kermit,Rat,Public services,2322.6,,0.9449,,38.5409,,,,,1.5792,1.7996,-1.4391,No
+Rat_public_Kimber,Rat,Public services,9587.6,,0.9998,,110.7271,,,,,1.9756,2.0083,-1.7445,No
+Rat_public_Laura,Rat,Public services,1184.5,,0.9941,,93.484,,,,,0.2967,0.2299,-0.0769,Yes
+Rat_public_Laurie,Rat,Public services,12459.6,,0.9913,,113.1202,,,,,0.273,0.1982,0.0237,Yes
+Rat_public_Laverne,Rat,Public services,1108.7,1930,0.9947,,96.6775,,,,,0.3284,0.2021,-0.098,Yes
+Rat_public_Lea,Rat,Public services,10293.7,1972,0.5366,,,,,,,,,,
+Rat_public_Leo,Rat,Public services,1217.0,1929,0.997,,123.1178,,,,,0.2574,0.197,-0.1214,No
+Rat_public_Leta,Rat,Public services,943.1,1966,0.9969,,156.1917,,,,,0.281,0.1557,-0.0133,Yes
+Rat_public_Lloyd,Rat,Public services,5022.4,2006,0.9943,,117.4988,,,,,0.3518,0.2517,-0.1371,No
+Rat_public_Loretta,Rat,Public services,4087.0,,0.9769,,362.6064,,,,,0.5131,0.5636,-0.4122,No
+Rat_public_Lynda,Rat,Public services,467.6,,0.9943,,226.7263,,,,,0.2979,0.1982,0.0439,Yes
+Rat_public_Mabel,Rat,Public services,4189.7,,0.9888,,208.9946,,,,,0.2522,0.1334,-0.023,Yes
+Rat_public_Marcellus,Rat,Public services,6336.3,,0.9966,,14.3851,,,,,0.3955,0.3144,0.1492,No
+Rat_public_Margart,Rat,Public services,2043.9,,0.9943,,187.727,,,,,0.3366,0.2845,0.072,Yes
+Rat_public_Mark,Rat,Public services,303.5,,0.997,,424.016,,,,,1.2554,1.2174,-1.0734,No
+Rat_public_Maxine,Rat,Public services,9519.4,,0.1618,,,,,,,,,,
+Rat_public_Michael,Rat,Public services,2287.1,,0.9916,,164.5795,,,,,0.2548,0.1503,0.009,Yes
+Rat_public_Michelle,Rat,Public services,3254.7,1962,0.9943,,170.6678,,,,,0.3042,0.3135,-0.175,No
+Rat_public_Muriel,Rat,Public services,3134.8,,0.9971,,184.3149,,,,,0.7222,0.7813,-0.5861,No
+Rat_public_Nancy,Rat,Public services,829.2,1912,0.9913,,194.8725,,,,,0.2355,0.1484,-0.0407,Yes
+Rat_public_Neil,Rat,Public services,1325.6,,0.9914,,153.9991,,,,,0.5056,0.33,-0.0883,No
+Rat_public_Nell,Rat,Public services,4754.4,,0.997,,111.3679,,,,,0.5767,0.5745,0.4054,No
+Rat_public_Nelson,Rat,Public services,1486.4,2014,0.9943,,255.212,,,,,0.2607,0.1637,-0.0575,Yes
+Rat_public_Norene,Rat,Public services,1211.8,1913,0.8532,,,,,,,0.3118,0.2768,0.1916,No
+Rat_public_Percy,Rat,Public services,3945.6,,0.0,,,,,,,,,,
+Rat_public_Ramon,Rat,Public services,2043.9,,0.9943,,123.8695,,,,,0.4451,0.4021,-0.1133,No
+Rat_public_Ramona,Rat,Public services,1348.9,1908,0.9943,,167.8386,,,,,0.3054,0.1836,-0.0682,Yes
+Rat_public_Roberta,Rat,Public services,1010.1,,0.9916,,126.0756,,,,,0.3083,0.1657,-0.0423,Yes
+Rat_public_Roma,Rat,Public services,1994.8,2011,0.9943,,195.5785,,,,,0.529,0.533,-0.3928,No
+Rat_public_Sade,Rat,Public services,2006.7,,0.9916,,146.2126,,,,,0.3126,0.1756,0.0654,Yes
+Rat_public_Sana,Rat,Public services,37161.2,1971,0.7341,,,,,,,,,,
+Rat_public_Sean,Rat,Public services,7297.5,,0.9943,,27.2965,,,,,0.5429,0.3815,0.0633,No
+Rat_public_Shanta,Rat,Public services,1161.8,,0.9916,,95.9872,,,,,0.5012,0.3534,0.0824,No
+Rat_public_Sharonda,Rat,Public services,2222.1,,0.997,,136.6941,,,,,0.2709,0.215,-0.0849,Yes
+Rat_public_Sharron,Rat,Public services,2862.3,,0.9951,,135.0857,,,,,0.2154,0.2159,0.0151,Yes
+Rat_public_Stacey,Rat,Public services,8297.6,,0.9943,,16.8893,,,,,0.4105,0.2313,-0.0586,Yes
+Rat_public_Stella,Rat,Public services,3396.7,,0.9943,,250.6122,,,,,0.1159,0.1032,0.0135,Yes
+Rat_public_Sue,Rat,Public services,1765.2,,0.9942,,150.1266,,,,,0.2586,0.206,0.0782,Yes
+Rat_public_Tammara,Rat,Public services,457.5,,0.9969,,143.0676,,,,,0.5075,0.3311,-0.0064,No
+Rat_public_Tamra,Rat,Public services,872.5,,0.9943,,205.3306,,,,,0.2098,0.1308,-0.0357,Yes
+Rat_public_Tommy,Rat,Public services,857.1,,0.9943,,179.6724,,,,,0.2546,0.1628,0.1002,No
+Rat_public_Toya,Rat,Public services,1557.8,1980,0.9861,,149.9851,,,,,0.627,0.6348,-0.0101,No
+Rat_public_Tricia,Rat,Public services,558.3,,0.997,,587.2843,,,,,0.4037,0.2353,-0.0039,Yes
+Rat_public_Ulysses,Rat,Public services,1152.8,,0.0,,,,,,,,,,
+Rat_public_Vickie,Rat,Public services,836.1,,0.9943,,443.9409,,,,,0.9226,0.6139,-0.1778,No
+Rat_public_Wilbur,Rat,Public services,537.3,,0.997,,2828.4656,,,,,0.1766,0.1682,-0.0348,Yes
+Rat_public_Wilma,Rat,Public services,1505.0,,0.9943,,343.7706,,,,,0.1938,0.161,0.0892,Yes
+Rat_public_Yessenia,Rat,Public services,2043.9,2007,0.9943,,448.5176,,,,,0.3213,0.3381,-0.1792,No
+Rat_public_Yetta,Rat,Public services,1980.5,1954,0.0,,,,,,,,,,
+Rat_religion_Kathy,Rat,Religious worship,929.0,2010,0.9937,,44.694,,,,,0.4546,0.4155,-0.1721,No
+Rat_retail_Jeffrey,Rat,Retail,1532.9,,0.9971,,417.8776,,,,,0.367,0.3358,-0.0899,No
+Rat_warehouse_Breanna,Rat,Warehouse/storage,4795.8,1975,0.9916,,140.1981,,,,,0.5087,0.4929,-0.3512,No
+Rat_warehouse_Doretta,Rat,Warehouse/storage,10454.9,,0.9971,,129.8325,,,,,0.1582,0.1097,-0.0299,Yes
+Rat_warehouse_Eloisa,Rat,Warehouse/storage,18843.4,1983,0.997,,11.1588,,,,,5.6657,5.6695,-5.5466,No
+Rat_warehouse_Maegan,Rat,Warehouse/storage,1378.6,2005,0.9916,,42.8881,,,,,0.3238,0.2748,-0.0545,Yes
+Rat_warehouse_Shari,Rat,Warehouse/storage,2537.9,,0.9916,,131.7252,,,,,0.5092,0.6181,-0.3619,No
+Robin_assembly_Colleen,Robin,Entertainment/public assembly,5948.0,1967,0.9473,,69.6238,,,,,0.1629,0.168,0.025,Yes
+Robin_education_Audrea,Robin,Education,2584.0,2006,0.9474,,900.567,0.8689,,,,,,,
+Robin_education_Billi,Robin,Education,3560.0,1900,0.9863,,89.6379,0.2893,,,,0.2659,0.2596,-0.0676,Yes
+Robin_education_Cecilia,Robin,Education,1439.0,2004,0.9471,,334.1113,0.5734,,,,0.2314,0.2376,0.1018,No
+Robin_education_Della,Robin,Education,499.3,,0.8971,,,,,,,,,,
+Robin_education_Derick,Robin,Education,13965.0,1906,0.9863,,312.5571,0.7326,,,,0.3104,0.3076,-0.1383,No
+Robin_education_Derrick,Robin,Education,10994.0,1909,0.9527,,313.885,0.6731,,,,0.084,0.0805,-0.0386,Yes
+Robin_education_Jasper,Robin,Education,3462.0,,0.9863,,418.3578,0.7444,,,,0.0919,0.1013,0.0041,Yes
+Robin_education_Julius,Robin,Education,12850.0,1960,0.9863,,240.0639,0.5029,,,,0.1376,0.1373,0.0175,Yes
+Robin_education_Karyl,Robin,Education,2992.0,,0.9474,,287.7141,0.6019,,,,,,,
+Robin_education_Kiera,Robin,Education,4703.0,,0.95,,144.6178,0.3728,,,,0.17,0.1732,0.0272,Yes
+Robin_education_Kristopher,Robin,Education,5686.0,1989,0.9863,,195.516,0.706,,,,0.1977,0.1975,0.0394,Yes
+Robin_education_Lashandra,Robin,Education,9061.0,2005,0.9282,,96.9704,0.5022,,,,,,,
+Robin_education_Leslie,Robin,Education,12977.0,1958,0.9527,,609.3306,0.6902,,,,0.094,0.0949,0.0358,Yes
+Robin_education_Lizbeth,Robin,Education,2001.0,2004,0.9863,,523.4647,0.8143,,,,0.1505,0.1309,-0.032,Yes
+Robin_education_Madeline,Robin,Education,9335.0,1958,0.9445,,337.2189,0.7624,,,,0.053,0.0521,0.0014,Yes
+Robin_education_Margarito,Robin,Education,8468.0,2007,1.0,,540.607,0.7721,,,,0.1118,0.0831,-0.0168,Yes
+Robin_education_Megan,Robin,Education,7579.0,1913,0.9445,,302.5186,0.7294,,,,0.1206,0.1357,0.0715,Yes
+Robin_education_Mercedes,Robin,Education,5295.0,1953,0.95,,422.9451,0.6954,,,,0.2067,0.157,0.0047,Yes
+Robin_education_So,Robin,Education,12051.0,1968,1.0,,357.7603,0.7559,,,,0.0747,0.0737,0.0026,Yes
+Robin_education_Takako,Robin,Education,1561.0,1995,0.9863,,875.1252,0.7197,,,,0.5071,0.5216,-0.0566,No
+Robin_education_Terrance,Robin,Education,7714.9,1991,0.9863,,285.1791,0.7036,,,,0.1639,0.1627,-0.1035,No
+Robin_education_Zenia,Robin,Education,6337.0,1976,1.0,,319.1029,0.6638,,,,0.2678,0.2926,0.256,No
+Robin_lodging_Armand,Robin,Lodging/residential,5246.0,1960,1.0,,62.9279,,,,,0.2133,0.1848,-0.0362,Yes
+Robin_lodging_Celia,Robin,Lodging/residential,7721.0,1995,0.9863,,57.543,,,,,0.2594,0.2362,-0.0307,Yes
+Robin_lodging_Donna,Robin,Lodging/residential,2515.0,,0.9471,,73.1115,,,,,0.1994,0.1936,-0.0061,Yes
+Robin_lodging_Dorthy,Robin,Lodging/residential,5842.9,1960,0.9863,,47.4771,,,,,0.1939,0.1597,0.0236,Yes
+Robin_lodging_Elmer,Robin,Lodging/residential,9565.0,1968,0.9863,,87.0814,,,,,0.259,0.2309,0.0206,Yes
+Robin_lodging_Janie,Robin,Lodging/residential,6193.0,1930,1.0,,157.7497,,,,,0.5584,0.3354,-0.1517,No
+Robin_lodging_Oliva,Robin,Lodging/residential,6013.0,1960,0.9863,,79.3916,,,,,0.2831,0.2495,-0.0209,Yes
+Robin_lodging_Phillip,Robin,Lodging/residential,6181.0,1967,0.9735,,45.97,,,,,0.7833,0.7326,-0.4087,No
+Robin_lodging_Pricilla,Robin,Lodging/residential,4607.0,1998,0.9861,,121.8432,,,,,0.4679,0.3498,0.0083,No
+Robin_lodging_Renea,Robin,Lodging/residential,9548.0,1956,0.9863,,82.8926,,,,,0.2112,0.2012,0.0,Yes
+Robin_office_Addie,Robin,Office,1495.0,1965,0.9863,,124.5102,0.6254,,,,0.227,0.2362,0.0844,Yes
+Robin_office_Adolph,Robin,Office,1321.0,,0.9446,,176.3986,0.6069,,,,0.2081,0.2049,-0.0213,Yes
+Robin_office_Antonina,Robin,Office,6099.7,1955,0.9863,,589.7717,0.6428,,,,0.1282,0.1224,-0.0374,Yes
+Robin_office_Dina,Robin,Office,4213.0,,0.9473,,74.1703,0.5354,,,,,,,
+Robin_office_Donald,Robin,Office,7669.0,1977,0.942,,186.8371,0.6275,,,,,,,
+Robin_office_Erma,Robin,Office,4434.0,1928,0.0,,,,,,,,,,
+Robin_office_Gayle,Robin,Office,4161.0,1919,0.95,,124.6476,0.4292,,,,0.2115,0.2079,0.0091,Yes
+Robin_office_Lindsay,Robin,Office,5358.0,,0.9418,,98.9917,0.5746,,,,,,,
+Robin_office_Maryann,Robin,Office,3201.0,1907,0.9863,,608.8324,0.6735,,,,0.1944,0.1987,-0.0853,Yes
+Robin_office_Sammie,Robin,Office,4802.0,1930,1.0,,150.8734,0.5139,,,,0.1907,0.1924,0.0357,Yes
+Robin_office_Saul,Robin,Office,2937.0,1956,0.9858,,60.4003,0.7658,,,,0.651,0.6632,0.2751,No
+Robin_office_Serena,Robin,Office,2833.1,1997,0.9863,,166.9864,0.4075,,,,0.2592,0.2606,0.0961,Yes
+Robin_office_Shirlene,Robin,Office,4647.0,,0.8268,,,,,,,0.1926,0.1874,-0.0222,Yes
+Robin_office_Soledad,Robin,Office,957.0,1970,0.9524,,122.6662,0.5185,,,,0.2828,0.295,0.0822,Yes
+Robin_office_Victor,Robin,Office,3724.0,,0.9473,,126.0419,0.3808,,,,,,,
+Robin_office_Wai,Robin,Office,16221.0,1960,0.9733,,72.9603,0.4193,,,,0.8841,0.8855,-0.4932,No
+Robin_office_Zelma,Robin,Office,7607.0,1960,1.0,,111.0522,0.4646,,,,0.3015,0.2965,-0.2476,No
+Robin_public_Cami,Robin,Public services,5261.0,1900,0.9446,,100.3833,,,,,0.3697,0.3119,-0.2592,No
+Robin_public_Carolina,Robin,Public services,10984.0,,0.95,,116.4588,,,,,,,,
+Shrew_office_Doris,Shrew,Office,22568.9,,0.0685,,,,,,,,,,
+Shrew_office_Doug,Shrew,Office,5630.0,1906,0.0685,,,,,,,,,,
+Shrew_office_Ila,Shrew,Office,10905.0,,0.0685,,,,,,,,,,
+Shrew_office_Katherine,Shrew,Office,3410.0,1902,0.0658,,,,,,,,,,
+Shrew_office_Kenneth,Shrew,Office,1719.0,1937,0.0658,,,,,,,,,,
+Shrew_office_Lin,Shrew,Office,13995.0,1915,0.0685,,,,,,,,,,
+Shrew_office_Nora,Shrew,Office,10203.0,1906,0.0685,,,,,,,,,,
+Shrew_office_Rose,Shrew,Office,1058.0,,0.2385,,,,,,,,,,
+Shrew_office_Sherill,Shrew,Office,18098.0,2000,0.0685,,,,,,,,,,
+Swan_unknown_Allison,Swan,Unknown,1699.8,1900,0.9734,0.9886,39.8556,,8.5,85.367,0.2589,,,,
+Swan_unknown_Andres,Swan,Unknown,11538.7,1998,0.9869,0.9922,102.2373,,11.5,244.2524,0.6365,,,,
+Swan_unknown_Bette,Swan,Unknown,5777.3,2017,0.9742,,55.8706,,,,,,,,
+Swan_unknown_Christoper,Swan,Unknown,8636.6,1940,0.9736,0.988,29.8892,,8.5,64.7937,0.4938,,,,
+Swan_unknown_Darrin,Swan,Unknown,6319.8,1901,,0.9922,,,9.5,51.7188,0.6201,,,,
+Swan_unknown_Douglas,Swan,Unknown,7736.2,1989,0.8934,0.9927,,,13.5,338.4963,0.9374,,,,
+Swan_unknown_Esteban,Swan,Unknown,6976.4,1990,0.9481,0.929,145.9083,,20.0,40.9376,0.0024,,,,
+Swan_unknown_Fabian,Swan,Unknown,4233.6,2009,0.9736,0.9922,68.8782,,12.5,87.783,0.766,,,,
+Swan_unknown_Ike,Swan,Unknown,6928.1,1903,0.9739,0.768,46.4558,,13.0,74.3319,0.6194,,,,
+Swan_unknown_Isaiah,Swan,Unknown,14806.3,2000,0.9733,0.9927,65.2528,,11.5,81.9958,0.4925,,,,
+Swan_unknown_Jan,Swan,Unknown,14952.0,1996,0.9733,0.992,189.0048,,13.0,161.9434,0.8426,,,,
+Swan_unknown_Jerold,Swan,Unknown,7746.6,1965,0.8913,0.9918,,,13.0,464.6807,0.9147,,,,
+Swan_unknown_Noelia,Swan,Unknown,943.9,1993,0.9733,0.9731,174.9818,,12.5,116.7144,0.4455,,,,
+Swan_unknown_Raquel,Swan,Unknown,11381.5,1998,0.9735,0.9924,105.3749,,13.0,98.5718,0.8437,,,,
+Swan_unknown_Reyna,Swan,Unknown,6154.5,1972,0.9734,0.9925,120.6484,,11.0,129.5842,0.5034,,,,
+Swan_unknown_Rocco,Swan,Unknown,4779.2,1999,0.8936,0.9929,,,14.0,751.5297,0.918,,,,
+Swan_unknown_Rudy,Swan,Unknown,6394.6,2006,0.8933,0.9922,,,12.5,276.2517,0.9238,,,,
+Swan_unknown_Tom,Swan,Unknown,4645.0,1986,0.9739,0.9936,69.5132,,12.0,93.7254,0.4166,,,,
+Swan_unknown_Valeria,Swan,Unknown,1238.3,1975,0.9742,0.8791,403.9246,,14.5,605.857,0.9179,,,,
+Swan_unknown_Wendy,Swan,Unknown,7149.1,2005,0.9737,0.9356,90.4851,,10.0,45.9958,0.627,,,,
+Swan_unknown_Yoshiko,Swan,Unknown,1465.4,1952,,0.5532,,,,,,,,,
+Wolf_assembly_Elaine,Wolf,Entertainment/public assembly,6671.0,,0.9769,,47.2294,,,,,0.6113,0.5969,-0.0928,No
+Wolf_assembly_Sallie,Wolf,Entertainment/public assembly,10794.0,,0.9999,,207.8799,,,,,0.1611,0.1597,-0.0542,Yes
+Wolf_education_Anisa,Wolf,Education,11008.0,,0.9998,,182.6241,0.385,,,,0.54,0.5193,-0.0926,No
+Wolf_education_Arnulfo,Wolf,Education,5184.0,,0.9998,,61.7395,0.4796,,,,0.392,0.3868,0.0449,No
+Wolf_education_Bobby,Wolf,Education,10494.0,,0.9998,,84.2068,0.4267,,,,0.331,0.3324,0.0572,No
+Wolf_education_Cheryl,Wolf,Education,25605.0,,0.9999,,43.5252,0.3691,,,,0.3372,0.3302,-0.0462,No
+Wolf_education_Clarissa,Wolf,Education,6778.0,,0.9998,,66.8709,0.5758,,,,0.1897,0.1871,0.0033,Yes
+Wolf_education_Cody,Wolf,Education,2639.0,,0.9981,,76.968,0.277,,,,0.8898,0.8854,-0.0769,No
+Wolf_education_Dolores,Wolf,Education,6117.0,,0.9989,,51.4456,0.3661,,,,0.3781,0.3771,0.0455,No
+Wolf_education_Dorris,Wolf,Education,11678.0,,0.9999,,245.2089,0.6264,,,,0.141,0.1432,0.0548,Yes
+Wolf_education_Eulalia,Wolf,Education,8056.0,,0.9998,,75.3015,0.2347,,,,0.371,0.372,0.0266,No
+Wolf_education_Joaquin,Wolf,Education,2450.0,,0.9998,,258.951,0.8131,,,,0.1131,0.1196,0.0476,Yes
+Wolf_education_Josefa,Wolf,Education,750.0,,0.9998,,90.8258,0.3246,,,,0.4533,0.4487,-0.0037,No
+Wolf_education_Katie,Wolf,Education,2803.0,,0.9998,,80.328,0.4249,,,,0.2952,0.2865,-0.0557,Yes
+Wolf_education_Laurinda,Wolf,Education,18706.0,,0.9999,,96.0737,0.3533,,,,0.3404,0.3355,-0.1078,No
+Wolf_education_Loren,Wolf,Education,12190.0,,0.9999,,161.3768,0.4789,,,,0.2387,0.2346,-0.0512,Yes
+Wolf_education_Miguel,Wolf,Education,5403.0,,0.9999,,57.1736,0.4024,,,,0.3307,0.332,0.0294,No
+Wolf_education_Roderick,Wolf,Education,818.0,,0.9938,,51.0997,1.5312,,,,0.5041,0.499,-0.1288,No
+Wolf_education_Tammie,Wolf,Education,7836.0,,0.9998,,93.3314,0.5383,,,,0.1554,0.1662,0.0508,Yes
+Wolf_education_Tori,Wolf,Education,19044.9,,0.9998,,165.1973,0.4912,,,,0.2276,0.2195,-0.085,Yes
+Wolf_education_Ursula,Wolf,Education,13998.0,,0.9944,,82.0002,0.4684,,,,0.3195,0.3067,-0.1337,No
+Wolf_education_Vivian,Wolf,Education,8770.0,,0.9998,,71.5777,0.3793,,,,0.3583,0.3588,0.0426,No
+Wolf_office_Bobbie,Wolf,Office,4691.0,,0.9999,,49.9376,0.4347,,,,0.2819,0.2771,-0.0072,Yes
+Wolf_office_Cary,Wolf,Office,11795.0,,0.9991,,179.5937,0.4921,,,,0.1856,0.1847,-0.0227,Yes
+Wolf_office_Darleen,Wolf,Office,5036.0,,0.9999,,72.6157,0.3944,,,,0.2746,0.2687,-0.0539,Yes
+Wolf_office_Elisabeth,Wolf,Office,2591.0,,0.9999,,446.4904,0.8493,,,,0.0859,0.0809,-0.0371,Yes
+Wolf_office_Emanuel,Wolf,Office,2005.0,,0.9998,,65.144,0.5674,,,,0.349,0.3461,0.0107,No
+Wolf_office_Haydee,Wolf,Office,1129.0,,0.9999,,65.132,0.2813,,,,0.543,0.5287,-0.0313,No
+Wolf_office_Joana,Wolf,Office,1355.0,,0.9998,,90.689,0.8878,,,,0.3348,0.3171,-0.0712,No
+Wolf_office_Nadia,Wolf,Office,2745.0,,0.9999,,239.6388,0.5523,,,,0.1821,0.1845,0.0318,Yes
+Wolf_office_Rochelle,Wolf,Office,3115.0,,0.9982,,44.9345,0.2924,,,,0.3915,0.3902,0.0128,No
+Wolf_public_Norma,Wolf,Public services,23500.0,,0.9999,,52.0117,,,,,0.3502,0.3438,-0.0921,No
+Wolf_retail_Harriett,Wolf,Retail,4108.0,,0.9747,,94.6447,,,,,0.3292,0.3213,-0.0194,No
+Wolf_retail_Marcella,Wolf,Retail,363.0,,0.9999,,163.0025,,,,,0.3704,0.3554,-0.0284,No
+Wolf_retail_Toshia,Wolf,Retail,4209.0,,0.9999,,147.0168,,,,,0.4493,0.444,0.011,No
+Wolf_science_Alfreda,Wolf,Technology/science,914.0,,0.9998,,743.379,,,,,0.1565,0.1503,-0.094,Yes

@@ -10,10 +10,10 @@ Rat_education_Brett,Education,51.584999999999994,41.754999999999995,1.2354209076
 Bull_office_Nicolas,Office,22.0,18.0,1.2222222222222223
 Fox_education_Ray,Education,53.455,47.7,1.120649895178197
 Fox_education_Eddy,Education,337.68,304.0,1.1107894736842105
+Hog_office_Lavon,Office,18.538,17.4955,1.0595867508787975
 Cockatoo_education_Claudine,Education,40.1875,38.25,1.0506535947712419
 Moose_education_Lori,Education,207.4154,198.21265,1.0464286714293967
 Bull_office_Ella,Office,71.0,68.0,1.0441176470588236
-Hog_office_Lavon,Office,18.55,17.97,1.032276015581525
 Rat_education_Imelda,Education,2.64,2.56,1.03125
 Rat_education_Pat,Education,55.7,54.23,1.0271067674718792
 Panther_education_Rosalie,Education,62.6121,61.2118,1.0228763081628052
@@ -21,8 +21,8 @@ Bear_education_Millie,Education,3.39625,3.3325,1.0191297824456114
 Hog_office_Buford,Office,1.289,1.276,1.0101880877742946
 Rat_office_Craig,Office,212.01,210.85,1.005501541380128
 Panther_education_Misty,Education,36.486999999999995,36.327,1.0044044374707517
-Eagle_education_Maragret,Education,23.0,23.0,1.0
 Panther_office_Christin,Office,0.5001,0.5001,1.0
+Eagle_education_Maragret,Education,23.0,23.0,1.0
 Fox_education_Tonya,Education,174.7,175.115,0.9976301287725208
 Panther_office_Lois,Office,152.6695,153.7597,0.9929097156146897
 Moose_education_Maria,Education,922.3132499999999,929.1146,0.992679751238437
@@ -234,8 +234,8 @@ Rat_education_Jesse,Education,23.41,31.12,0.7522493573264781
 Hog_office_Catharine,Office,351.34450000000004,467.555,0.7514506314765108
 Hog_office_Joey,Office,887.2360000000001,1181.692,0.7508183181404292
 Rat_education_Davis,Education,62.775,83.61500000000001,0.7507624230102253
-Bull_office_Hilton,Office,6.0,8.0,0.75
 Bear_education_Sandy,Education,6.48,8.64,0.75
+Bull_office_Hilton,Office,6.0,8.0,0.75
 Fox_education_Dominique,Education,164.20999999999998,219.2,0.7491332116788321
 Cockatoo_office_Laila,Office,195.8125,261.475,0.7488765656372501
 Rat_education_Calvin,Education,34.7,46.4,0.747844827586207
@@ -330,8 +330,8 @@ Rat_education_Deanna,Education,70.67,107.18,0.6593580891957455
 Eagle_office_Patrice,Office,69.0,104.7,0.6590257879656161
 Fox_office_Vicki,Office,126.565,192.24,0.658369746150645
 Hog_office_Marilyn,Office,32.022,48.683499999999995,0.6577587889120544
-Bull_education_Nichole,Education,178.0,272.0,0.6544117647058824
 Cockatoo_education_Joel,Education,4.45,6.8,0.6544117647058824
+Bull_education_Nichole,Education,178.0,272.0,0.6544117647058824
 Rat_education_Cecil,Education,43.519999999999996,66.56,0.6538461538461537
 Eagle_office_Mable,Office,12.3191,18.87925,0.6525206244951468
 Fox_education_Lilly,Education,152.21,234.025,0.6504005982266852
@@ -498,8 +498,8 @@ Robin_education_Lashandra,Education,70.3039,140.0,0.5021707142857142
 Rat_education_Marianna,Education,54.96,109.53,0.501780334155026
 Bear_education_Katy,Education,96.3,192.45,0.5003897116134061
 Rat_education_Rogelio,Education,78.45,156.895,0.5000159342235253
-Bear_education_Alfredo,Education,0.1275,0.255,0.5
 Bull_office_Myron,Office,45.0,90.0,0.5
+Bear_education_Alfredo,Education,0.1275,0.255,0.5
 Cockatoo_education_Jack,Education,5.475,11.0,0.4977272727272727
 Rat_education_Everett,Education,119.34,240.51,0.4961955843831858
 Bull_office_Yvonne,Office,119.0,240.0,0.49583333333333335

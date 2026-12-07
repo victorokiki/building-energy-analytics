@@ -1,0 +1,4 @@
+expression DataFolder = "C:\Users\victo\Desktop\PORTFOLIO-handoff-2026-12-05\PORTFOLIO\building-energy-analytics\powerbi\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: f3c58aa5-55c9-a9f8-d443-553b72045466
+
+	annotation PBI_ResultType = Text

@@ -1,0 +1,148 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "7b9eef88f78f6efd0cd6",
+  "position": {
+    "x": 40,
+    "y": 290,
+    "z": 5000,
+    "height": 750,
+    "width": 1840,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "excess_runs"
+                    }
+                  },
+                  "Property": "building_id"
+                }
+              },
+              "queryRef": "excess_runs.building_id",
+              "nativeQueryRef": "building_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "excess_runs"
+                    }
+                  },
+                  "Property": "start"
+                }
+              },
+              "queryRef": "excess_runs.start",
+              "nativeQueryRef": "start"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "excess_runs"
+                    }
+                  },
+                  "Property": "end"
+                }
+              },
+              "queryRef": "excess_runs.end",
+              "nativeQueryRef": "end"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "excess_runs"
+                    }
+                  },
+                  "Property": "days"
+                }
+              },
+              "queryRef": "excess_runs.days",
+              "nativeQueryRef": "days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "excess_runs"
+                    }
+                  },
+                  "Property": "ratio"
+                }
+              },
+              "queryRef": "excess_runs.ratio",
+              "nativeQueryRef": "ratio"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "excess_runs"
+                    }
+                  },
+                  "Property": "excess_kwh"
+                }
+              },
+              "queryRef": "excess_runs.excess_kwh",
+              "nativeQueryRef": "excess_kwh"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "excess_runs"
+                  }
+                },
+                "Property": "excess_kwh"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Each stretch'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
