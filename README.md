@@ -1,6 +1,6 @@
 # Building energy analytics
 
-A data pipeline, quality checks, a warehouse and analysis for two years of real hourly meter data: electricity from 1,578 buildings and chilled water from 555, at 19 sites, 2016 and 2017. The data are the Building Data Genome 2 set (Miller et al., 2020).
+A data pipeline, quality checks, a warehouse, analysis and an AI data analyst for two years of real hourly meter data: electricity from 1,578 buildings and chilled water from 555, at 19 sites, 2016 and 2017. The data are the Building Data Genome 2 set (Miller et al., 2020).
 
 > **Measured data, not simulated.** The readings come from real meters, with all their gaps and faults. Building names are the data set's codes; it does not say where the buildings are.
 
@@ -58,6 +58,28 @@ A data pipeline, quality checks, a warehouse and analysis for two years of real 
   - A three-parameter cooling change-point model, E = base + slope × max(0, T − balance point), fitted to daily chilled water against the daily mean outdoor temperature. This is the form used in ASHRAE Guideline 14.
   - A 2017 forecast trained only on 2016: gradient-boosted trees with a Poisson loss on hour, weekday, month, temperature, dew point, use type, floor area, and each building's 2016 weekly profile and mean. It is scored against that 2016 weekly profile, per building, with the Guideline 14 measures.
   - Stretches of seven days or more well above the forecast.
+
+## AI data analyst
+
+[`agent.py`](bea/agent.py) answers questions about the warehouse in plain English. Claude (`claude-opus-5-5`) works in a loop: it writes SQL, runs it through a tool, reads the result, checks it, and answers with the numbers and how it got them. It can also draw charts.
+
+```bash
+.venv/bin/python -m bea.agent "Which building types use the most electricity per square metre?"
+```
+
+What the model can and cannot do is set in code, not left to the prompt:
+
+- **Read-only:** SQL runs on a DuckDB connection opened read-only, with access to other files switched off and the settings locked. A query can't change the warehouse or read anything outside it; the tests check writes, `COPY`, `ATTACH`, file readers and settings changes.
+- **Bounded:** one statement per call, a 30-second limit per query, at most 100 rows and 8,000 characters back (it is told when a result was cut), and at most 12 model calls per question.
+- **No code execution here:** charts are drawn by this code from a query's result; the model never runs code of its own on this machine.
+- **Recorded:** every tool call, its input, result, timing and the token use go to `runs/<time>/trace.json`.
+
+The loop runs on the Messages API next to the data. Failed queries go back to the model as errors so it can correct them. Thinking stays on (it can't be turned off on this model), and its blocks are passed back unchanged. If a safety classifier declines a request, the API's server-side fallback re-runs it on another model.
+
+- **Tests:** 16 offline tests drive the loop with a scripted stand-in for the model, so they need no key and cost nothing.
+- **Evaluation:** [`agent_eval.py`](bea/agent_eval.py) asks six questions whose answers are computed straight from the warehouse and checks the agent's numbers within 2 %. It calls the API, so it is billed. **It has not been run yet.**
+
+Credentials: `ant auth login`, or set `ANTHROPIC_API_KEY`.
 
 ## Run it
 
