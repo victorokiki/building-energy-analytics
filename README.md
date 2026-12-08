@@ -133,4 +133,8 @@ The data are not in this repository. Put these four files from [the BDG2 reposit
 
 ## Data and credit
 
-Clayton Miller, Anjukan Kathirgamanathan, Bianca Picchetti, Pandarasamy Arjunan, June Young Park, Zoltan Nagy, Paul Raftery, Brodie W. Hobson, Zixiao Shi and Forrest Meggers, "The Building Data Genome Project 2, energy meter data from the ASHRAE Great Energy Predictor III competition", *Scientific Data* 7, 368 (2020). The data are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The raw data are not in this repository. The per-building results in `results/` are derived from the data set, so they are shared under the same CC BY-SA 4.0 licence; the code is separate from that licence.
+Clayton Miller, Anjukan Kathirgamanathan, Bianca Picchetti, Pandarasamy Arjunan, June Young Park, Zoltan Nagy, Paul Raftery, Brodie W. Hobson, Zixiao Shi and Forrest Meggers, "The Building Data Genome Project 2, energy meter data from the ASHRAE Great Energy Predictor III competition", *Scientific Data* 7, 368 (2020). The data are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The raw data are not in this repository. The per-building results in `results/` and the Power BI data in `powerbi/data/` are derived from the data set, so they are shared under the same CC BY-SA 4.0 licence. The code is under the MIT licence in `LICENSE`.
+
+## Licence
+
+Code: MIT, see [LICENSE](LICENSE).
